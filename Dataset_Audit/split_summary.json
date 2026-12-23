@@ -1,0 +1,43 @@
+{
+  "seed": 42,
+  "target_proportions": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "grouping_column": "strict_cluster",
+  "stratification_column": "label",
+  "excluded_label_conflict_clusters": 35,
+  "excluded_label_conflict_images": 305,
+  "total_clean_images": 11479,
+  "total_clean_clusters": 3234,
+  "splits": {
+    "train": {
+      "total": 8038,
+      "pct_of_clean": 70.02,
+      "infected": 4723,
+      "non_infected": 3315,
+      "infected_pct": 58.76,
+      "unique_pixel_hashes": 2778,
+      "unique_clusters": 2265
+    },
+    "val": {
+      "total": 1720,
+      "pct_of_clean": 14.98,
+      "infected": 1012,
+      "non_infected": 708,
+      "infected_pct": 58.84,
+      "unique_pixel_hashes": 556,
+      "unique_clusters": 486
+    },
+    "test": {
+      "total": 1721,
+      "pct_of_clean": 14.99,
+      "infected": 1011,
+      "non_infected": 710,
+      "infected_pct": 58.74,
+      "unique_pixel_hashes": 589,
+      "unique_clusters": 483
+    }
+  }
+}

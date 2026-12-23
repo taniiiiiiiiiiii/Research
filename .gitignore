@@ -1,0 +1,40 @@
+# Python dependencies
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Large binary model weights (exceeding GitHub 100 MB limit or excluded per policy)
+*.keras
+*.h5
+*.hdf5
+*.pb
+*.onnx
+*.pt
+*.pth
+*.zip
+
+# Raw dataset images (never commit medical/ultrasound images)
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+!Training_Graphs/*.png
+!Confusion_Matrices/*.png
+!ROC_Curves/*.png
+!XAI_Visualizations/**/*.png
+!Comparative_Analysis/*.png
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+*.log
