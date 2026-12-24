@@ -1,0 +1,1722 @@
+rel_path,filename,orig_class,label,strict_cluster,y_prob,y_pred,correct
+train\infected\image11700.jpg,image11700.jpg,infected,1,3,0.9999976,1,1
+train\infected\image11710.jpg,image11710.jpg,infected,1,10,1.0,1,1
+train\infected\image11725.jpg,image11725.jpg,infected,1,24,0.9999999,1,1
+train\infected\image11730.jpg,image11730.jpg,infected,1,27,0.99999976,1,1
+train\infected\image11824.jpg,image11824.jpg,infected,1,51,0.99999964,1,1
+train\infected\image11830.jpg,image11830.jpg,infected,1,57,1.0,1,1
+train\infected\image11853.jpg,image11853.jpg,infected,1,75,0.99999964,1,1
+train\infected\image11860.jpg,image11860.jpg,infected,1,80,1.0,1,1
+train\infected\image11874.jpg,image11874.jpg,infected,1,92,0.99999994,1,1
+train\infected\image11885.jpg,image11885.jpg,infected,1,99,1.0,1,1
+train\infected\image11900.jpg,image11900.jpg,infected,1,110,0.99999917,1,1
+train\infected\image11912.jpg,image11912.jpg,infected,1,121,0.9999996,1,1
+train\infected\image11913.jpg,image11913.jpg,infected,1,122,0.9999974,1,1
+train\infected\image11914.jpg,image11914.jpg,infected,1,123,1.0,1,1
+train\infected\image11921.jpg,image11921.jpg,infected,1,130,0.9999993,1,1
+train\infected\image11923.jpg,image11923.jpg,infected,1,132,1.0,1,1
+train\infected\image11936.jpg,image11936.jpg,infected,1,144,0.99999946,1,1
+train\infected\image11938.jpg,image11938.jpg,infected,1,146,1.0,1,1
+train\infected\image11943.jpg,image11943.jpg,infected,1,151,1.0,1,1
+train\infected\image11956.jpg,image11956.jpg,infected,1,160,0.9999996,1,1
+train\infected\image11963.jpg,image11963.jpg,infected,1,167,0.9999989,1,1
+train\infected\image11973.jpg,image11973.jpg,infected,1,175,1.0,1,1
+train\infected\image11976.jpg,image11976.jpg,infected,1,177,0.9999993,1,1
+train\infected\image11985.jpg,image11985.jpg,infected,1,183,0.9999999,1,1
+train\infected\image12013.jpg,image12013.jpg,infected,1,201,0.99999964,1,1
+train\infected\image12019.jpg,image12019.jpg,infected,1,206,0.99984986,1,1
+train\infected\image12023.jpg,image12023.jpg,infected,1,208,0.9999999,1,1
+train\infected\image12025.jpg,image12025.jpg,infected,1,3,0.99999815,1,1
+train\infected\image12069.jpg,image12069.jpg,infected,1,240,0.99999994,1,1
+train\infected\image12080.jpg,image12080.jpg,infected,1,248,1.0,1,1
+train\infected\image12088.jpg,image12088.jpg,infected,1,254,1.0,1,1
+train\infected\image12099.jpg,image12099.jpg,infected,1,260,0.99999917,1,1
+train\infected\image12128.jpg,image12128.jpg,infected,1,282,1.0,1,1
+train\infected\image12133.jpg,image12133.jpg,infected,1,285,0.999997,1,1
+train\infected\image12134.jpg,image12134.jpg,infected,1,24,0.9999998,1,1
+train\infected\image12135.jpg,image12135.jpg,infected,1,287,0.99999964,1,1
+train\infected\image12161.jpg,image12161.jpg,infected,1,309,1.0,1,1
+train\infected\image12166.jpg,image12166.jpg,infected,1,312,0.99999994,1,1
+train\infected\image12197.jpg,image12197.jpg,infected,1,325,0.9202595,1,1
+train\infected\image12256.jpg,image12256.jpg,infected,1,328,0.9874622,1,1
+train\infected\image12291.jpg,image12291.jpg,infected,1,340,0.8655911,1,1
+train\infected\image12293.jpg,image12293.jpg,infected,1,342,0.8818551,1,1
+train\infected\image12387.jpg,image12387.jpg,infected,1,689,0.77824116,1,1
+train\infected\image12393.jpg,image12393.jpg,infected,1,364,0.92996055,1,1
+train\infected\image12415.jpg,image12415.jpg,infected,1,367,0.9712489,1,1
+train\infected\image12457.jpg,image12457.jpg,infected,1,378,0.8086191,1,1
+train\infected\image12464.jpg,image12464.jpg,infected,1,689,0.8642484,1,1
+train\infected\image12465.jpg,image12465.jpg,infected,1,382,0.94368714,1,1
+train\infected\image12489.jpg,image12489.jpg,infected,1,385,0.91774565,1,1
+train\infected\image12538.jpg,image12538.jpg,infected,1,689,0.80643356,1,1
+train\infected\image12540.jpg,image12540.jpg,infected,1,405,0.8976319,1,1
+train\infected\image12543.jpg,image12543.jpg,infected,1,689,0.6961024,1,1
+train\infected\image12545.jpg,image12545.jpg,infected,1,410,0.9148389,1,1
+train\infected\image12546.jpg,image12546.jpg,infected,1,689,0.8583392,1,1
+train\infected\image12550.jpg,image12550.jpg,infected,1,689,0.6518952,1,1
+train\infected\image12552.jpg,image12552.jpg,infected,1,417,0.9511755,1,1
+train\infected\image12567.jpg,image12567.jpg,infected,1,427,0.7817859,1,1
+train\infected\image12572.jpg,image12572.jpg,infected,1,664,0.9426113,1,1
+train\infected\image12574.jpg,image12574.jpg,infected,1,434,0.8592161,1,1
+train\infected\image12581.jpg,image12581.jpg,infected,1,441,0.66386986,1,1
+train\infected\image12582.jpg,image12582.jpg,infected,1,442,0.9772993,1,1
+train\infected\image12593.jpg,image12593.jpg,infected,1,451,0.785403,1,1
+train\infected\image12603.jpg,image12603.jpg,infected,1,461,0.96442366,1,1
+train\infected\image12606.jpg,image12606.jpg,infected,1,3175,0.9609167,1,1
+train\infected\image12612.jpg,image12612.jpg,infected,1,469,0.9701213,1,1
+train\infected\image12614.jpg,image12614.jpg,infected,1,471,0.86472625,1,1
+train\infected\image12669.jpg,image12669.jpg,infected,1,495,0.76680696,1,1
+train\infected\image12673.jpg,image12673.jpg,infected,1,689,0.82235694,1,1
+train\infected\image12692.jpg,image12692.jpg,infected,1,505,0.92431575,1,1
+train\infected\image12726.jpg,image12726.jpg,infected,1,689,0.9107844,1,1
+train\infected\image12736.jpg,image12736.jpg,infected,1,518,0.91376084,1,1
+train\infected\image12741.jpg,image12741.jpg,infected,1,522,0.9416844,1,1
+train\infected\image12748.jpg,image12748.jpg,infected,1,527,0.942315,1,1
+train\infected\image12764.jpg,image12764.jpg,infected,1,689,0.7577267,1,1
+train\infected\image12794.jpg,image12794.jpg,infected,1,410,0.84602886,1,1
+train\infected\image12803.jpg,image12803.jpg,infected,1,664,0.9469583,1,1
+train\infected\image12808.jpg,image12808.jpg,infected,1,573,0.5836022,1,1
+train\infected\image12809.jpg,image12809.jpg,infected,1,574,0.9818759,1,1
+train\infected\image12811.jpg,image12811.jpg,infected,1,576,0.34767002,0,0
+train\infected\image12836.jpg,image12836.jpg,infected,1,581,0.88951284,1,1
+train\infected\image12856.jpg,image12856.jpg,infected,1,689,0.78607464,1,1
+train\infected\image12865.jpg,image12865.jpg,infected,1,598,0.7180461,1,1
+train\infected\image12886.jpg,image12886.jpg,infected,1,689,0.88782716,1,1
+train\infected\image12892.jpg,image12892.jpg,infected,1,612,0.9483987,1,1
+train\infected\image12911.jpg,image12911.jpg,infected,1,689,0.59676987,1,1
+train\infected\image12931.jpg,image12931.jpg,infected,1,634,0.9187951,1,1
+train\infected\image12933.jpg,image12933.jpg,infected,1,636,0.95197034,1,1
+train\infected\image12978.jpg,image12978.jpg,infected,1,689,0.7989338,1,1
+train\infected\image12986.jpg,image12986.jpg,infected,1,663,0.93279153,1,1
+train\infected\image12987.jpg,image12987.jpg,infected,1,664,0.9141088,1,1
+train\infected\image12988.jpg,image12988.jpg,infected,1,665,0.23285183,0,0
+train\infected\image12991.jpg,image12991.jpg,infected,1,668,0.9643885,1,1
+train\infected\image12997.jpg,image12997.jpg,infected,1,689,0.80298465,1,1
+train\infected\image13005.jpg,image13005.jpg,infected,1,678,0.89652795,1,1
+train\infected\image13011.jpg,image13011.jpg,infected,1,682,0.92227954,1,1
+train\infected\image13033.jpg,image13033.jpg,infected,1,689,0.5393066,1,1
+train\infected\image13049.jpg,image13049.jpg,infected,1,704,0.47330263,0,0
+train\infected\image13050.jpg,image13050.jpg,infected,1,705,0.63767886,1,1
+train\infected\image13055.jpg,image13055.jpg,infected,1,708,0.7650609,1,1
+train\infected\image13060.jpg,image13060.jpg,infected,1,713,0.8496548,1,1
+train\infected\image13067.jpg,image13067.jpg,infected,1,720,0.7694428,1,1
+train\infected\image13077.jpg,image13077.jpg,infected,1,668,0.98463607,1,1
+train\infected\image13078.jpg,image13078.jpg,infected,1,3175,0.9382238,1,1
+train\infected\image13079.jpg,image13079.jpg,infected,1,730,0.68543255,1,1
+train\infected\image13082.jpg,image13082.jpg,infected,1,704,0.53522706,1,1
+train\infected\image13091.jpg,image13091.jpg,infected,1,742,0.8959054,1,1
+train\infected\image13095.jpg,image13095.jpg,infected,1,745,0.57580274,1,1
+train\infected\image13102.jpg,image13102.jpg,infected,1,752,0.6851212,1,1
+train\infected\image13104.jpg,image13104.jpg,infected,1,3198,0.95859826,1,1
+train\infected\image13108.jpg,image13108.jpg,infected,1,758,0.71480733,1,1
+train\infected\image13119.jpg,image13119.jpg,infected,1,769,0.34422362,0,0
+train\infected\image13120.jpg,image13120.jpg,infected,1,664,0.93090624,1,1
+train\infected\image13123.jpg,image13123.jpg,infected,1,773,0.813117,1,1
+train\infected\image13124.jpg,image13124.jpg,infected,1,774,0.77871716,1,1
+train\infected\image13125.jpg,image13125.jpg,infected,1,775,0.9087488,1,1
+train\infected\image13132.jpg,image13132.jpg,infected,1,782,0.97355556,1,1
+train\infected\image13151.jpg,image13151.jpg,infected,1,801,0.9023828,1,1
+train\infected\image13154.jpg,image13154.jpg,infected,1,689,0.77343255,1,1
+train\infected\Image_011.jpg,Image_011.jpg,infected,1,818,0.99999744,1,1
+train\infected\Image_012.jpg,Image_012.jpg,infected,1,818,0.99999744,1,1
+train\infected\Image_021.jpg,Image_021.jpg,infected,1,823,0.9999382,1,1
+train\infected\Image_022.jpg,Image_022.jpg,infected,1,823,0.9999382,1,1
+train\infected\Image_029.jpg,Image_029.jpg,infected,1,827,0.9928813,1,1
+train\infected\Image_030.jpg,Image_030.jpg,infected,1,827,0.9928813,1,1
+train\infected\Image_035.jpg,Image_035.jpg,infected,1,830,0.99999666,1,1
+train\infected\Image_036.jpg,Image_036.jpg,infected,1,830,0.99999666,1,1
+train\infected\Image_039.jpg,Image_039.jpg,infected,1,832,0.9999998,1,1
+train\infected\Image_040.jpg,Image_040.jpg,infected,1,832,0.9999998,1,1
+train\infected\Image_043.jpg,Image_043.jpg,infected,1,834,0.99999565,1,1
+train\infected\Image_044.jpg,Image_044.jpg,infected,1,834,0.99999565,1,1
+train\infected\Image_051.jpg,Image_051.jpg,infected,1,838,0.9999735,1,1
+train\infected\Image_052.jpg,Image_052.jpg,infected,1,838,0.9999735,1,1
+train\infected\Image_071.jpg,Image_071.jpg,infected,1,848,0.9999501,1,1
+train\infected\Image_072.jpg,Image_072.jpg,infected,1,848,0.9999501,1,1
+train\infected\Image_079.jpg,Image_079.jpg,infected,1,852,1.0,1,1
+train\infected\Image_080.jpg,Image_080.jpg,infected,1,852,1.0,1,1
+train\infected\Image_1005.jpg,Image_1005.jpg,infected,1,866,0.99999523,1,1
+train\infected\Image_1006.jpg,Image_1006.jpg,infected,1,866,0.99999523,1,1
+train\infected\Image_101.jpg,Image_101.jpg,infected,1,869,0.99985105,1,1
+train\infected\Image_1011.jpg,Image_1011.jpg,infected,1,870,0.9997539,1,1
+train\infected\Image_1012.jpg,Image_1012.jpg,infected,1,870,0.9997539,1,1
+train\infected\Image_1017.jpg,Image_1017.jpg,infected,1,873,0.99987113,1,1
+train\infected\Image_1018.jpg,Image_1018.jpg,infected,1,873,0.99987113,1,1
+train\infected\Image_102.jpg,Image_102.jpg,infected,1,869,0.99985105,1,1
+train\infected\Image_121.jpg,Image_121.jpg,infected,1,886,0.9999594,1,1
+train\infected\Image_122.jpg,Image_122.jpg,infected,1,886,0.9999594,1,1
+train\infected\Image_123.jpg,Image_123.jpg,infected,1,887,0.99994737,1,1
+train\infected\Image_124.jpg,Image_124.jpg,infected,1,887,0.99994737,1,1
+train\infected\Image_163.jpg,Image_163.jpg,infected,1,907,0.99977505,1,1
+train\infected\Image_164.jpg,Image_164.jpg,infected,1,907,0.99977505,1,1
+train\infected\Image_167.jpg,Image_167.jpg,infected,1,909,0.99998444,1,1
+train\infected\Image_168.jpg,Image_168.jpg,infected,1,909,0.99998444,1,1
+train\infected\Image_183.jpg,Image_183.jpg,infected,1,917,0.99999917,1,1
+train\infected\Image_184.jpg,Image_184.jpg,infected,1,917,0.99999917,1,1
+train\infected\Image_197.jpg,Image_197.jpg,infected,1,924,0.99999833,1,1
+train\infected\Image_198.jpg,Image_198.jpg,infected,1,924,0.99999833,1,1
+train\infected\Image_209.jpg,Image_209.jpg,infected,1,930,0.9999866,1,1
+train\infected\Image_210.jpg,Image_210.jpg,infected,1,930,0.9999866,1,1
+train\infected\Image_215.jpg,Image_215.jpg,infected,1,933,0.9935523,1,1
+train\infected\Image_216.jpg,Image_216.jpg,infected,1,933,0.9935523,1,1
+train\infected\Image_217.jpg,Image_217.jpg,infected,1,934,0.999999,1,1
+train\infected\Image_218.jpg,Image_218.jpg,infected,1,934,0.999999,1,1
+train\infected\Image_223.jpg,Image_223.jpg,infected,1,937,0.99999666,1,1
+train\infected\Image_224.jpg,Image_224.jpg,infected,1,937,0.99999666,1,1
+train\infected\Image_227.jpg,Image_227.jpg,infected,1,939,0.9999971,1,1
+train\infected\Image_228.jpg,Image_228.jpg,infected,1,939,0.9999971,1,1
+train\infected\Image_231.jpg,Image_231.jpg,infected,1,941,0.99999756,1,1
+train\infected\Image_232.jpg,Image_232.jpg,infected,1,941,0.99999756,1,1
+train\infected\Image_235.jpg,Image_235.jpg,infected,1,943,0.999997,1,1
+train\infected\Image_236.jpg,Image_236.jpg,infected,1,943,0.999997,1,1
+train\infected\Image_289.jpg,Image_289.jpg,infected,1,970,0.9999555,1,1
+train\infected\Image_290.jpg,Image_290.jpg,infected,1,970,0.9999555,1,1
+train\infected\Image_333.jpg,Image_333.jpg,infected,1,992,0.99997437,1,1
+train\infected\Image_334.jpg,Image_334.jpg,infected,1,992,0.99997437,1,1
+train\infected\Image_355.jpg,Image_355.jpg,infected,1,1003,0.99997944,1,1
+train\infected\Image_356.jpg,Image_356.jpg,infected,1,1003,0.99997944,1,1
+train\infected\Image_357.jpg,Image_357.jpg,infected,1,1004,0.9993476,1,1
+train\infected\Image_358.jpg,Image_358.jpg,infected,1,1004,0.9993476,1,1
+train\infected\Image_361.jpg,Image_361.jpg,infected,1,1006,0.9999953,1,1
+train\infected\Image_362.jpg,Image_362.jpg,infected,1,1006,0.9999953,1,1
+train\infected\Image_395.jpg,Image_395.jpg,infected,1,1023,0.9997189,1,1
+train\infected\Image_396.jpg,Image_396.jpg,infected,1,1023,0.9997189,1,1
+train\infected\Image_399.jpg,Image_399.jpg,infected,1,1025,0.9999999,1,1
+train\infected\Image_400.jpg,Image_400.jpg,infected,1,1025,0.9999999,1,1
+train\infected\Image_405.jpg,Image_405.jpg,infected,1,1028,0.9926973,1,1
+train\infected\Image_406.jpg,Image_406.jpg,infected,1,1028,0.9926973,1,1
+train\infected\Image_413.jpg,Image_413.jpg,infected,1,1032,0.9999978,1,1
+train\infected\Image_414.jpg,Image_414.jpg,infected,1,1032,0.9999978,1,1
+train\infected\Image_417.jpg,Image_417.jpg,infected,1,1034,0.9999998,1,1
+train\infected\Image_418.jpg,Image_418.jpg,infected,1,1034,0.9999998,1,1
+train\infected\Image_421.jpg,Image_421.jpg,infected,1,1036,0.9944476,1,1
+train\infected\Image_422.jpg,Image_422.jpg,infected,1,1036,0.9944476,1,1
+train\infected\Image_425.jpg,Image_425.jpg,infected,1,1038,0.99999696,1,1
+train\infected\Image_426.jpg,Image_426.jpg,infected,1,1038,0.99999696,1,1
+train\infected\Image_437.jpg,Image_437.jpg,infected,1,1044,0.9999407,1,1
+train\infected\Image_438.jpg,Image_438.jpg,infected,1,1044,0.9999407,1,1
+train\infected\Image_439.jpg,Image_439.jpg,infected,1,1045,0.9999,1,1
+train\infected\Image_440.jpg,Image_440.jpg,infected,1,1045,0.9999,1,1
+train\infected\Image_471.jpg,Image_471.jpg,infected,1,1061,0.9999949,1,1
+train\infected\Image_472.jpg,Image_472.jpg,infected,1,1061,0.9999949,1,1
+train\infected\Image_477.jpg,Image_477.jpg,infected,1,1064,0.99706084,1,1
+train\infected\Image_478.jpg,Image_478.jpg,infected,1,1064,0.99706084,1,1
+train\infected\Image_503.jpg,Image_503.jpg,infected,1,1077,0.9999675,1,1
+train\infected\Image_504.jpg,Image_504.jpg,infected,1,1077,0.9999675,1,1
+train\infected\Image_541.jpg,Image_541.jpg,infected,1,1096,0.9971385,1,1
+train\infected\Image_542.jpg,Image_542.jpg,infected,1,1096,0.9971385,1,1
+train\infected\Image_547.jpg,Image_547.jpg,infected,1,1099,0.9875953,1,1
+train\infected\Image_548.jpg,Image_548.jpg,infected,1,1099,0.9875953,1,1
+train\infected\Image_553.jpg,Image_553.jpg,infected,1,1102,0.99999666,1,1
+train\infected\Image_554.jpg,Image_554.jpg,infected,1,1102,0.99999666,1,1
+train\infected\Image_557.jpg,Image_557.jpg,infected,1,1104,0.99999344,1,1
+train\infected\Image_558.jpg,Image_558.jpg,infected,1,1104,0.99999344,1,1
+train\infected\Image_561.jpg,Image_561.jpg,infected,1,1106,0.99998075,1,1
+train\infected\Image_562.jpg,Image_562.jpg,infected,1,1106,0.99998075,1,1
+train\infected\Image_565.jpg,Image_565.jpg,infected,1,1108,0.99999994,1,1
+train\infected\Image_566.jpg,Image_566.jpg,infected,1,1108,0.99999994,1,1
+train\infected\Image_579.jpg,Image_579.jpg,infected,1,1115,0.99547786,1,1
+train\infected\Image_580.jpg,Image_580.jpg,infected,1,1115,0.99547786,1,1
+train\infected\Image_585.jpg,Image_585.jpg,infected,1,1118,0.99999976,1,1
+train\infected\Image_586.jpg,Image_586.jpg,infected,1,1118,0.99999976,1,1
+train\infected\Image_587.jpg,Image_587.jpg,infected,1,1119,0.9999659,1,1
+train\infected\Image_588.jpg,Image_588.jpg,infected,1,1119,0.9999659,1,1
+train\infected\Image_621.jpg,Image_621.jpg,infected,1,1136,0.9999983,1,1
+train\infected\Image_622.jpg,Image_622.jpg,infected,1,1136,0.9999983,1,1
+train\infected\Image_639.jpg,Image_639.jpg,infected,1,1145,0.9999392,1,1
+train\infected\Image_640.jpg,Image_640.jpg,infected,1,1145,0.9999392,1,1
+train\infected\Image_679.jpg,Image_679.jpg,infected,1,1165,0.9999893,1,1
+train\infected\Image_680.jpg,Image_680.jpg,infected,1,1165,0.9999893,1,1
+train\infected\Image_701.jpg,Image_701.jpg,infected,1,132,0.99999994,1,1
+train\infected\Image_702.jpg,Image_702.jpg,infected,1,132,0.99999994,1,1
+train\infected\Image_703.jpg,Image_703.jpg,infected,1,1177,0.9999491,1,1
+train\infected\Image_704.jpg,Image_704.jpg,infected,1,1177,0.9999491,1,1
+train\infected\Image_709.jpg,Image_709.jpg,infected,1,1180,0.9999999,1,1
+train\infected\Image_710.jpg,Image_710.jpg,infected,1,1180,0.9999999,1,1
+train\infected\Image_715.jpg,Image_715.jpg,infected,1,1183,0.9999961,1,1
+train\infected\Image_716.jpg,Image_716.jpg,infected,1,1183,0.9999961,1,1
+train\infected\Image_721.jpg,Image_721.jpg,infected,1,1186,0.99999356,1,1
+train\infected\Image_722.jpg,Image_722.jpg,infected,1,1186,0.99999356,1,1
+train\infected\Image_771.jpg,Image_771.jpg,infected,1,1211,1.0,1,1
+train\infected\Image_772.jpg,Image_772.jpg,infected,1,1211,1.0,1,1
+train\infected\Image_791.jpg,Image_791.jpg,infected,1,1221,0.9999787,1,1
+train\infected\Image_792.jpg,Image_792.jpg,infected,1,1221,0.9999787,1,1
+train\infected\Image_797.jpg,Image_797.jpg,infected,1,1224,0.9999939,1,1
+train\infected\Image_798.jpg,Image_798.jpg,infected,1,1224,0.9999939,1,1
+train\infected\Image_805.jpg,Image_805.jpg,infected,1,1228,0.99950576,1,1
+train\infected\Image_806.jpg,Image_806.jpg,infected,1,1228,0.99950576,1,1
+train\infected\Image_813.jpg,Image_813.jpg,infected,1,1232,0.9999997,1,1
+train\infected\Image_814.jpg,Image_814.jpg,infected,1,1232,0.9999997,1,1
+train\infected\Image_827.jpg,Image_827.jpg,infected,1,1239,0.99998087,1,1
+train\infected\Image_828.jpg,Image_828.jpg,infected,1,1239,0.99998087,1,1
+train\infected\Image_843.jpg,Image_843.jpg,infected,1,1247,0.9994487,1,1
+train\infected\Image_844.jpg,Image_844.jpg,infected,1,1247,0.9994487,1,1
+train\infected\Image_861.jpg,Image_861.jpg,infected,1,1256,0.99998593,1,1
+train\infected\Image_862.jpg,Image_862.jpg,infected,1,1256,0.99998593,1,1
+train\infected\Image_865.jpg,Image_865.jpg,infected,1,1258,0.9999993,1,1
+train\infected\Image_866.jpg,Image_866.jpg,infected,1,1258,0.9999993,1,1
+train\infected\Image_879.jpg,Image_879.jpg,infected,1,1265,0.99999994,1,1
+train\infected\Image_880.jpg,Image_880.jpg,infected,1,1265,0.99999994,1,1
+train\infected\Image_891.jpg,Image_891.jpg,infected,1,1271,0.9999707,1,1
+train\infected\Image_892.jpg,Image_892.jpg,infected,1,1271,0.9999707,1,1
+train\infected\Image_911.jpg,Image_911.jpg,infected,1,1281,0.9994451,1,1
+train\infected\Image_912.jpg,Image_912.jpg,infected,1,1281,0.9994451,1,1
+train\infected\Image_919.jpg,Image_919.jpg,infected,1,1285,0.9999823,1,1
+train\infected\Image_920.jpg,Image_920.jpg,infected,1,1285,0.9999823,1,1
+train\infected\Image_933.jpg,Image_933.jpg,infected,1,1292,0.99998933,1,1
+train\infected\Image_934.jpg,Image_934.jpg,infected,1,1292,0.99998933,1,1
+train\infected\Image_943.jpg,Image_943.jpg,infected,1,1297,0.9974959,1,1
+train\infected\Image_944.jpg,Image_944.jpg,infected,1,1297,0.9974959,1,1
+train\infected\Image_963.jpg,Image_963.jpg,infected,1,1307,0.9999257,1,1
+train\infected\Image_964.jpg,Image_964.jpg,infected,1,1307,0.9999257,1,1
+train\infected\Image_resize_009.jpg,Image_resize_009.jpg,infected,1,930,0.99998236,1,1
+train\infected\Image_resize_010.jpg,Image_resize_010.jpg,infected,1,930,0.99998236,1,1
+train\infected\Image_resize_015.jpg,Image_resize_015.jpg,infected,1,933,0.9969831,1,1
+train\infected\Image_resize_016.jpg,Image_resize_016.jpg,infected,1,933,0.9969831,1,1
+train\infected\Image_resize_017.jpg,Image_resize_017.jpg,infected,1,934,0.99999917,1,1
+train\infected\Image_resize_018.jpg,Image_resize_018.jpg,infected,1,934,0.99999917,1,1
+train\infected\Image_resize_023.jpg,Image_resize_023.jpg,infected,1,937,0.99999475,1,1
+train\infected\Image_resize_024.jpg,Image_resize_024.jpg,infected,1,937,0.99999475,1,1
+train\infected\Image_resize_027.jpg,Image_resize_027.jpg,infected,1,939,0.9999984,1,1
+train\infected\Image_resize_028.jpg,Image_resize_028.jpg,infected,1,939,0.9999984,1,1
+train\infected\Image_resize_031.jpg,Image_resize_031.jpg,infected,1,941,0.999997,1,1
+train\infected\Image_resize_032.jpg,Image_resize_032.jpg,infected,1,941,0.999997,1,1
+train\infected\Image_resize_035.jpg,Image_resize_035.jpg,infected,1,943,0.9999985,1,1
+train\infected\Image_resize_036.jpg,Image_resize_036.jpg,infected,1,943,0.9999985,1,1
+train\infected\Image_resize_089.jpg,Image_resize_089.jpg,infected,1,970,0.99999434,1,1
+train\infected\Image_resize_090.jpg,Image_resize_090.jpg,infected,1,970,0.99999434,1,1
+train\infected\Image_resize_133.jpg,Image_resize_133.jpg,infected,1,992,0.999972,1,1
+train\infected\Image_resize_134.jpg,Image_resize_134.jpg,infected,1,992,0.999972,1,1
+train\infected\Image_resize_155.jpg,Image_resize_155.jpg,infected,1,1003,0.999989,1,1
+train\infected\Image_resize_156.jpg,Image_resize_156.jpg,infected,1,1003,0.999989,1,1
+train\infected\Image_resize_157.jpg,Image_resize_157.jpg,infected,1,1004,0.99983835,1,1
+train\infected\Image_resize_158.jpg,Image_resize_158.jpg,infected,1,1004,0.99983835,1,1
+train\infected\Image_resize_161.jpg,Image_resize_161.jpg,infected,1,1006,0.9999987,1,1
+train\infected\Image_resize_162.jpg,Image_resize_162.jpg,infected,1,1006,0.9999987,1,1
+train\infected\Image_resize_195.jpg,Image_resize_195.jpg,infected,1,1023,0.99995434,1,1
+train\infected\Image_resize_196.jpg,Image_resize_196.jpg,infected,1,1023,0.99995434,1,1
+train\infected\Image_resize_199.jpg,Image_resize_199.jpg,infected,1,1025,1.0,1,1
+train\infected\Image_resize_200.jpg,Image_resize_200.jpg,infected,1,1025,1.0,1,1
+train\infected\Image_resize_209.jpg,Image_resize_209.jpg,infected,1,930,0.99998236,1,1
+train\infected\Image_resize_210.jpg,Image_resize_210.jpg,infected,1,930,0.99998236,1,1
+train\infected\Image_resize_215.jpg,Image_resize_215.jpg,infected,1,933,0.9969831,1,1
+train\infected\Image_resize_216.jpg,Image_resize_216.jpg,infected,1,933,0.9969831,1,1
+train\infected\Image_resize_217.jpg,Image_resize_217.jpg,infected,1,934,0.99999917,1,1
+train\infected\Image_resize_218.jpg,Image_resize_218.jpg,infected,1,934,0.99999917,1,1
+train\infected\Image_resize_223.jpg,Image_resize_223.jpg,infected,1,937,0.99999475,1,1
+train\infected\Image_resize_224.jpg,Image_resize_224.jpg,infected,1,937,0.99999475,1,1
+train\infected\Image_resize_227.jpg,Image_resize_227.jpg,infected,1,939,0.9999984,1,1
+train\infected\Image_resize_228.jpg,Image_resize_228.jpg,infected,1,939,0.9999984,1,1
+train\infected\Image_resize_231.jpg,Image_resize_231.jpg,infected,1,941,0.999997,1,1
+train\infected\Image_resize_232.jpg,Image_resize_232.jpg,infected,1,941,0.999997,1,1
+train\infected\Image_resize_235.jpg,Image_resize_235.jpg,infected,1,943,0.9999985,1,1
+train\infected\Image_resize_236.jpg,Image_resize_236.jpg,infected,1,943,0.9999985,1,1
+train\infected\Image_resize_289.jpg,Image_resize_289.jpg,infected,1,970,0.99999434,1,1
+train\infected\Image_resize_290.jpg,Image_resize_290.jpg,infected,1,970,0.99999434,1,1
+train\infected\Image_resize_333.jpg,Image_resize_333.jpg,infected,1,992,0.999972,1,1
+train\infected\Image_resize_334.jpg,Image_resize_334.jpg,infected,1,992,0.999972,1,1
+train\infected\Image_resize_355.jpg,Image_resize_355.jpg,infected,1,1003,0.999989,1,1
+train\infected\Image_resize_356.jpg,Image_resize_356.jpg,infected,1,1003,0.999989,1,1
+train\infected\Image_resize_357.jpg,Image_resize_357.jpg,infected,1,1004,0.99983835,1,1
+train\infected\Image_resize_358.jpg,Image_resize_358.jpg,infected,1,1004,0.99983835,1,1
+train\infected\Image_resize_361.jpg,Image_resize_361.jpg,infected,1,1006,0.9999987,1,1
+train\infected\Image_resize_362.jpg,Image_resize_362.jpg,infected,1,1006,0.9999987,1,1
+train\infected\Image_resize_395.jpg,Image_resize_395.jpg,infected,1,1023,0.99995434,1,1
+train\infected\Image_resize_396.jpg,Image_resize_396.jpg,infected,1,1023,0.99995434,1,1
+train\infected\Image_resize_399.jpg,Image_resize_399.jpg,infected,1,1025,1.0,1,1
+train\infected\Image_resize_400.jpg,Image_resize_400.jpg,infected,1,1025,1.0,1,1
+train\infected\Image_Rotate_011.jpg,Image_Rotate_011.jpg,infected,1,1430,0.9999974,1,1
+train\infected\Image_Rotate_012.jpg,Image_Rotate_012.jpg,infected,1,1430,0.9999974,1,1
+train\infected\Image_Rotate_037.jpg,Image_Rotate_037.jpg,infected,1,1443,0.999996,1,1
+train\infected\Image_Rotate_038.jpg,Image_Rotate_038.jpg,infected,1,1443,0.999996,1,1
+train\infected\Image_Rotate_047.jpg,Image_Rotate_047.jpg,infected,1,1448,0.9999895,1,1
+train\infected\Image_Rotate_048.jpg,Image_Rotate_048.jpg,infected,1,1448,0.9999895,1,1
+train\infected\Image_Rotate_053.jpg,Image_Rotate_053.jpg,infected,1,1451,0.9999562,1,1
+train\infected\Image_Rotate_054.jpg,Image_Rotate_054.jpg,infected,1,1451,0.9999562,1,1
+train\infected\Image_Rotate_069.jpg,Image_Rotate_069.jpg,infected,1,1459,0.99908566,1,1
+train\infected\Image_Rotate_070.jpg,Image_Rotate_070.jpg,infected,1,1459,0.99908566,1,1
+train\infected\Image_Rotate_081.jpg,Image_Rotate_081.jpg,infected,1,1465,0.9978716,1,1
+train\infected\Image_Rotate_082.jpg,Image_Rotate_082.jpg,infected,1,1465,0.9978716,1,1
+train\infected\Image_Rotate_085.jpg,Image_Rotate_085.jpg,infected,1,1467,0.99999845,1,1
+train\infected\Image_Rotate_086.jpg,Image_Rotate_086.jpg,infected,1,1467,0.99999845,1,1
+train\infected\Image_Rotate_091.jpg,Image_Rotate_091.jpg,infected,1,1470,0.99982005,1,1
+train\infected\Image_Rotate_092.jpg,Image_Rotate_092.jpg,infected,1,1470,0.99982005,1,1
+train\infected\Image_Rotate_093.jpg,Image_Rotate_093.jpg,infected,1,1471,0.98704356,1,1
+train\infected\Image_Rotate_094.jpg,Image_Rotate_094.jpg,infected,1,1471,0.98704356,1,1
+train\infected\Image_Rotate_101.jpg,Image_Rotate_101.jpg,infected,1,1475,0.9968879,1,1
+train\infected\Image_Rotate_102.jpg,Image_Rotate_102.jpg,infected,1,1475,0.9968879,1,1
+train\infected\Image_Rotate_105.jpg,Image_Rotate_105.jpg,infected,1,1477,0.999999,1,1
+train\infected\Image_Rotate_106.jpg,Image_Rotate_106.jpg,infected,1,1477,0.999999,1,1
+train\infected\Image_Rotate_129.jpg,Image_Rotate_129.jpg,infected,1,1489,0.9999205,1,1
+train\infected\Image_Rotate_130.jpg,Image_Rotate_130.jpg,infected,1,1489,0.9999205,1,1
+train\infected\Image_Rotate_141.jpg,Image_Rotate_141.jpg,infected,1,1495,0.9999969,1,1
+train\infected\Image_Rotate_142.jpg,Image_Rotate_142.jpg,infected,1,1495,0.9999969,1,1
+train\infected\Image_Rotate_143.jpg,Image_Rotate_143.jpg,infected,1,1496,0.99996674,1,1
+train\infected\Image_Rotate_144.jpg,Image_Rotate_144.jpg,infected,1,1496,0.99996674,1,1
+train\infected\Image_Rotate_169.jpg,Image_Rotate_169.jpg,infected,1,1509,0.9924544,1,1
+train\infected\Image_Rotate_170.jpg,Image_Rotate_170.jpg,infected,1,1509,0.9924544,1,1
+train\infected\Image_Rotate_171.jpg,Image_Rotate_171.jpg,infected,1,1510,0.9992926,1,1
+train\infected\Image_Rotate_172.jpg,Image_Rotate_172.jpg,infected,1,1510,0.9992926,1,1
+train\infected\Image_Rotate_211.jpg,Image_Rotate_211.jpg,infected,1,1430,0.9999974,1,1
+train\infected\Image_Rotate_212.jpg,Image_Rotate_212.jpg,infected,1,1430,0.9999974,1,1
+train\infected\Image_Rotate_237.jpg,Image_Rotate_237.jpg,infected,1,1443,0.999996,1,1
+train\infected\Image_Rotate_238.jpg,Image_Rotate_238.jpg,infected,1,1443,0.999996,1,1
+train\infected\Image_Rotate_247.jpg,Image_Rotate_247.jpg,infected,1,1448,0.9999895,1,1
+train\infected\Image_Rotate_248.jpg,Image_Rotate_248.jpg,infected,1,1448,0.9999895,1,1
+train\infected\Image_Rotate_253.jpg,Image_Rotate_253.jpg,infected,1,1451,0.9999562,1,1
+train\infected\Image_Rotate_254.jpg,Image_Rotate_254.jpg,infected,1,1451,0.9999562,1,1
+train\infected\Image_Rotate_269.jpg,Image_Rotate_269.jpg,infected,1,1459,0.99908566,1,1
+train\infected\Image_Rotate_270.jpg,Image_Rotate_270.jpg,infected,1,1459,0.99908566,1,1
+train\infected\Image_Rotate_281.jpg,Image_Rotate_281.jpg,infected,1,1465,0.9978716,1,1
+train\infected\Image_Rotate_282.jpg,Image_Rotate_282.jpg,infected,1,1465,0.9978716,1,1
+train\infected\Image_Rotate_285.jpg,Image_Rotate_285.jpg,infected,1,1467,0.99999845,1,1
+train\infected\Image_Rotate_286.jpg,Image_Rotate_286.jpg,infected,1,1467,0.99999845,1,1
+train\infected\Image_Rotate_291.jpg,Image_Rotate_291.jpg,infected,1,1470,0.99982005,1,1
+train\infected\Image_Rotate_292.jpg,Image_Rotate_292.jpg,infected,1,1470,0.99982005,1,1
+train\infected\Image_Rotate_293.jpg,Image_Rotate_293.jpg,infected,1,1471,0.98704356,1,1
+train\infected\Image_Rotate_294.jpg,Image_Rotate_294.jpg,infected,1,1471,0.98704356,1,1
+train\infected\Image_Rotate_301.jpg,Image_Rotate_301.jpg,infected,1,1475,0.9968879,1,1
+train\infected\Image_Rotate_302.jpg,Image_Rotate_302.jpg,infected,1,1475,0.9968879,1,1
+train\infected\Image_Rotate_305.jpg,Image_Rotate_305.jpg,infected,1,1477,0.999999,1,1
+train\infected\Image_Rotate_306.jpg,Image_Rotate_306.jpg,infected,1,1477,0.999999,1,1
+train\infected\Image_Rotate_329.jpg,Image_Rotate_329.jpg,infected,1,1489,0.9999205,1,1
+train\infected\Image_Rotate_330.jpg,Image_Rotate_330.jpg,infected,1,1489,0.9999205,1,1
+train\infected\Image_Rotate_341.jpg,Image_Rotate_341.jpg,infected,1,1495,0.9999969,1,1
+train\infected\Image_Rotate_342.jpg,Image_Rotate_342.jpg,infected,1,1495,0.9999969,1,1
+train\infected\Image_Rotate_343.jpg,Image_Rotate_343.jpg,infected,1,1496,0.99996674,1,1
+train\infected\Image_Rotate_344.jpg,Image_Rotate_344.jpg,infected,1,1496,0.99996674,1,1
+train\infected\Image_Rotate_369.jpg,Image_Rotate_369.jpg,infected,1,1509,0.9924544,1,1
+train\infected\Image_Rotate_370.jpg,Image_Rotate_370.jpg,infected,1,1509,0.9924544,1,1
+train\infected\Image_Rotate_371.jpg,Image_Rotate_371.jpg,infected,1,1510,0.9992926,1,1
+train\infected\Image_Rotate_372.jpg,Image_Rotate_372.jpg,infected,1,1510,0.9992926,1,1
+train\infected\Image_Rotate_Rotate_Right_001.jpg,Image_Rotate_Rotate_Right_001.jpg,infected,1,1525,0.79512584,1,1
+train\infected\Image_Rotate_Rotate_Right_002.jpg,Image_Rotate_Rotate_Right_002.jpg,infected,1,1525,0.79512584,1,1
+train\infected\Image_Rotate_Rotate_Right_029.jpg,Image_Rotate_Rotate_Right_029.jpg,infected,1,1539,0.9196469,1,1
+train\infected\Image_Rotate_Rotate_Right_030.jpg,Image_Rotate_Rotate_Right_030.jpg,infected,1,1539,0.9196469,1,1
+train\infected\Image_Rotate_Rotate_Right_035.jpg,Image_Rotate_Rotate_Right_035.jpg,infected,1,1542,0.99998385,1,1
+train\infected\Image_Rotate_Rotate_Right_036.jpg,Image_Rotate_Rotate_Right_036.jpg,infected,1,1542,0.99998385,1,1
+train\infected\Image_Rotate_Rotate_Right_039.jpg,Image_Rotate_Rotate_Right_039.jpg,infected,1,1544,0.99999887,1,1
+train\infected\Image_Rotate_Rotate_Right_040.jpg,Image_Rotate_Rotate_Right_040.jpg,infected,1,1544,0.99999887,1,1
+train\infected\Image_Rotate_Rotate_Right_051.jpg,Image_Rotate_Rotate_Right_051.jpg,infected,1,1550,0.9998773,1,1
+train\infected\Image_Rotate_Rotate_Right_052.jpg,Image_Rotate_Rotate_Right_052.jpg,infected,1,1550,0.9998773,1,1
+train\infected\Image_Rotate_Rotate_Right_055.jpg,Image_Rotate_Rotate_Right_055.jpg,infected,1,1552,0.99995315,1,1
+train\infected\Image_Rotate_Rotate_Right_056.jpg,Image_Rotate_Rotate_Right_056.jpg,infected,1,1552,0.99995315,1,1
+train\infected\Image_Rotate_Rotate_Right_059.jpg,Image_Rotate_Rotate_Right_059.jpg,infected,1,1554,0.9999946,1,1
+train\infected\Image_Rotate_Rotate_Right_060.jpg,Image_Rotate_Rotate_Right_060.jpg,infected,1,1554,0.9999946,1,1
+train\infected\Image_Rotate_Rotate_Right_063.jpg,Image_Rotate_Rotate_Right_063.jpg,infected,1,1556,0.999997,1,1
+train\infected\Image_Rotate_Rotate_Right_064.jpg,Image_Rotate_Rotate_Right_064.jpg,infected,1,1556,0.999997,1,1
+train\infected\Image_Rotate_Rotate_Right_077.jpg,Image_Rotate_Rotate_Right_077.jpg,infected,1,1563,0.99999744,1,1
+train\infected\Image_Rotate_Rotate_Right_078.jpg,Image_Rotate_Rotate_Right_078.jpg,infected,1,1563,0.99999744,1,1
+train\infected\Image_Rotate_Rotate_Right_087.jpg,Image_Rotate_Rotate_Right_087.jpg,infected,1,1568,0.9999657,1,1
+train\infected\Image_Rotate_Rotate_Right_088.jpg,Image_Rotate_Rotate_Right_088.jpg,infected,1,1568,0.9999657,1,1
+train\infected\Image_Rotate_Rotate_Right_109.jpg,Image_Rotate_Rotate_Right_109.jpg,infected,1,1579,0.9999831,1,1
+train\infected\Image_Rotate_Rotate_Right_110.jpg,Image_Rotate_Rotate_Right_110.jpg,infected,1,1579,0.9999831,1,1
+train\infected\Image_Rotate_Rotate_Right_115.jpg,Image_Rotate_Rotate_Right_115.jpg,infected,1,1582,0.9999172,1,1
+train\infected\Image_Rotate_Rotate_Right_116.jpg,Image_Rotate_Rotate_Right_116.jpg,infected,1,1582,0.9999172,1,1
+train\infected\Image_Rotate_Rotate_Right_119.jpg,Image_Rotate_Rotate_Right_119.jpg,infected,1,1584,0.9998659,1,1
+train\infected\Image_Rotate_Rotate_Right_120.jpg,Image_Rotate_Rotate_Right_120.jpg,infected,1,1584,0.9998659,1,1
+train\infected\Image_Rotate_Rotate_Right_151.jpg,Image_Rotate_Rotate_Right_151.jpg,infected,1,1600,0.9999848,1,1
+train\infected\Image_Rotate_Rotate_Right_152.jpg,Image_Rotate_Rotate_Right_152.jpg,infected,1,1600,0.9999848,1,1
+train\infected\Image_Rotate_Rotate_Right_167.jpg,Image_Rotate_Rotate_Right_167.jpg,infected,1,1608,0.9989554,1,1
+train\infected\Image_Rotate_Rotate_Right_168.jpg,Image_Rotate_Rotate_Right_168.jpg,infected,1,1608,0.9989554,1,1
+train\infected\Image_Rotate_Rotate_Right_177.jpg,Image_Rotate_Rotate_Right_177.jpg,infected,1,1613,0.99999493,1,1
+train\infected\Image_Rotate_Rotate_Right_178.jpg,Image_Rotate_Rotate_Right_178.jpg,infected,1,1613,0.99999493,1,1
+train\infected\Image_Rotate_Rotate_Right_185.jpg,Image_Rotate_Rotate_Right_185.jpg,infected,1,1617,0.99998575,1,1
+train\infected\Image_Rotate_Rotate_Right_186.jpg,Image_Rotate_Rotate_Right_186.jpg,infected,1,1617,0.99998575,1,1
+train\infected\Image_Rotate_Rotate_Right_205.jpg,Image_Rotate_Rotate_Right_205.jpg,infected,1,1627,0.99998236,1,1
+train\infected\Image_Rotate_Rotate_Right_206.jpg,Image_Rotate_Rotate_Right_206.jpg,infected,1,1627,0.99998236,1,1
+train\infected\Image_Rotate_Rotate_Right_215.jpg,Image_Rotate_Rotate_Right_215.jpg,infected,1,1632,0.9999932,1,1
+train\infected\Image_Rotate_Rotate_Right_216.jpg,Image_Rotate_Rotate_Right_216.jpg,infected,1,1632,0.9999932,1,1
+train\infected\Image_Rotate_Rotate_Right_233.jpg,Image_Rotate_Rotate_Right_233.jpg,infected,1,1641,0.6463378,1,1
+train\infected\Image_Rotate_Rotate_Right_234.jpg,Image_Rotate_Rotate_Right_234.jpg,infected,1,1641,0.6463378,1,1
+train\infected\Image_Rotate_Rotate_Right_243.jpg,Image_Rotate_Rotate_Right_243.jpg,infected,1,1646,0.999251,1,1
+train\infected\Image_Rotate_Rotate_Right_244.jpg,Image_Rotate_Rotate_Right_244.jpg,infected,1,1646,0.999251,1,1
+train\infected\Image_Rotate_Rotate_Right_265.jpg,Image_Rotate_Rotate_Right_265.jpg,infected,1,1657,0.9999996,1,1
+train\infected\Image_Rotate_Rotate_Right_266.jpg,Image_Rotate_Rotate_Right_266.jpg,infected,1,1657,0.9999996,1,1
+train\infected\Image_Rotate_Rotate_Right_271.jpg,Image_Rotate_Rotate_Right_271.jpg,infected,1,1660,0.9999353,1,1
+train\infected\Image_Rotate_Rotate_Right_272.jpg,Image_Rotate_Rotate_Right_272.jpg,infected,1,1660,0.9999353,1,1
+train\infected\Image_Rotate_Rotate_Right_273.jpg,Image_Rotate_Rotate_Right_273.jpg,infected,1,1661,0.97852576,1,1
+train\infected\Image_Rotate_Rotate_Right_274.jpg,Image_Rotate_Rotate_Right_274.jpg,infected,1,1661,0.97852576,1,1
+train\infected\Image_Rotate_Rotate_Right_309.jpg,Image_Rotate_Rotate_Right_309.jpg,infected,1,1679,0.9999744,1,1
+train\infected\Image_Rotate_Rotate_Right_310.jpg,Image_Rotate_Rotate_Right_310.jpg,infected,1,1679,0.9999744,1,1
+train\infected\Image_Rotate_Rotate_Right_313.jpg,Image_Rotate_Rotate_Right_313.jpg,infected,1,1681,0.913848,1,1
+train\infected\Image_Rotate_Rotate_Right_314.jpg,Image_Rotate_Rotate_Right_314.jpg,infected,1,1681,0.913848,1,1
+train\infected\Image_Rotate_Rotate_Right_317.jpg,Image_Rotate_Rotate_Right_317.jpg,infected,1,1683,0.9999973,1,1
+train\infected\Image_Rotate_Rotate_Right_318.jpg,Image_Rotate_Rotate_Right_318.jpg,infected,1,1683,0.9999973,1,1
+train\infected\Image_Rotate_Rotate_Right_351.jpg,Image_Rotate_Rotate_Right_351.jpg,infected,1,1700,0.9999813,1,1
+train\infected\Image_Rotate_Rotate_Right_352.jpg,Image_Rotate_Rotate_Right_352.jpg,infected,1,1700,0.9999813,1,1
+train\infected\Image_Rotate_Rotate_Right_353.jpg,Image_Rotate_Rotate_Right_353.jpg,infected,1,1701,0.9983007,1,1
+train\infected\Image_Rotate_Rotate_Right_354.jpg,Image_Rotate_Rotate_Right_354.jpg,infected,1,1701,0.9983007,1,1
+train\infected\Image_Rotate_Rotate_Right_359.jpg,Image_Rotate_Rotate_Right_359.jpg,infected,1,1704,0.8045066,1,1
+train\infected\Image_Rotate_Rotate_Right_360.jpg,Image_Rotate_Rotate_Right_360.jpg,infected,1,1704,0.8045066,1,1
+train\infected\Image_Rotate_Rotate_Right_367.jpg,Image_Rotate_Rotate_Right_367.jpg,infected,1,1708,0.99937814,1,1
+train\infected\Image_Rotate_Rotate_Right_368.jpg,Image_Rotate_Rotate_Right_368.jpg,infected,1,1708,0.99937814,1,1
+train\infected\Image_Rotate_Rotate_Right_373.jpg,Image_Rotate_Rotate_Right_373.jpg,infected,1,1711,0.9999611,1,1
+train\infected\Image_Rotate_Rotate_Right_374.jpg,Image_Rotate_Rotate_Right_374.jpg,infected,1,1711,0.9999611,1,1
+train\infected\Image_Rotate_Rotate_Right_385.jpg,Image_Rotate_Rotate_Right_385.jpg,infected,1,1717,0.9999534,1,1
+train\infected\Image_Rotate_Rotate_Right_386.jpg,Image_Rotate_Rotate_Right_386.jpg,infected,1,1717,0.9999534,1,1
+train\infected\Image_SETA_011.jpg,Image_SETA_011.jpg,infected,1,818,0.99999744,1,1
+train\infected\Image_SETA_012.jpg,Image_SETA_012.jpg,infected,1,818,0.99999744,1,1
+train\infected\Image_SETA_021.jpg,Image_SETA_021.jpg,infected,1,823,0.9999382,1,1
+train\infected\Image_SETA_022.jpg,Image_SETA_022.jpg,infected,1,823,0.9999382,1,1
+train\infected\Image_SETA_029.jpg,Image_SETA_029.jpg,infected,1,827,0.9928813,1,1
+train\infected\Image_SETA_030.jpg,Image_SETA_030.jpg,infected,1,827,0.9928813,1,1
+train\infected\Image_SETA_035.jpg,Image_SETA_035.jpg,infected,1,830,0.99999666,1,1
+train\infected\Image_SETA_036.jpg,Image_SETA_036.jpg,infected,1,830,0.99999666,1,1
+train\infected\Image_SETA_039.jpg,Image_SETA_039.jpg,infected,1,832,0.9999998,1,1
+train\infected\Image_SETA_040.jpg,Image_SETA_040.jpg,infected,1,832,0.9999998,1,1
+train\infected\Image_SETA_043.jpg,Image_SETA_043.jpg,infected,1,834,0.99999565,1,1
+train\infected\Image_SETA_044.jpg,Image_SETA_044.jpg,infected,1,834,0.99999565,1,1
+train\infected\Image_SETA_051.jpg,Image_SETA_051.jpg,infected,1,838,0.9999735,1,1
+train\infected\Image_SETA_052.jpg,Image_SETA_052.jpg,infected,1,838,0.9999735,1,1
+train\infected\Image_SETA_071.jpg,Image_SETA_071.jpg,infected,1,848,0.9999501,1,1
+train\infected\Image_SETA_072.jpg,Image_SETA_072.jpg,infected,1,848,0.9999501,1,1
+train\infected\Image_SETA_079.jpg,Image_SETA_079.jpg,infected,1,852,1.0,1,1
+train\infected\Image_SETA_080.jpg,Image_SETA_080.jpg,infected,1,852,1.0,1,1
+train\infected\Image_SETA_1005.jpg,Image_SETA_1005.jpg,infected,1,866,0.99999523,1,1
+train\infected\Image_SETA_1006.jpg,Image_SETA_1006.jpg,infected,1,866,0.99999523,1,1
+train\infected\Image_SETA_101.jpg,Image_SETA_101.jpg,infected,1,869,0.99985105,1,1
+train\infected\Image_SETA_1011.jpg,Image_SETA_1011.jpg,infected,1,870,0.9997539,1,1
+train\infected\Image_SETA_1012.jpg,Image_SETA_1012.jpg,infected,1,870,0.9997539,1,1
+train\infected\Image_SETA_1017.jpg,Image_SETA_1017.jpg,infected,1,873,0.99987113,1,1
+train\infected\Image_SETA_1018.jpg,Image_SETA_1018.jpg,infected,1,873,0.99987113,1,1
+train\infected\Image_SETA_102.jpg,Image_SETA_102.jpg,infected,1,869,0.99985105,1,1
+train\infected\Image_SETA_121.jpg,Image_SETA_121.jpg,infected,1,886,0.9999594,1,1
+train\infected\Image_SETA_122.jpg,Image_SETA_122.jpg,infected,1,886,0.9999594,1,1
+train\infected\Image_SETA_123.jpg,Image_SETA_123.jpg,infected,1,887,0.99994737,1,1
+train\infected\Image_SETA_124.jpg,Image_SETA_124.jpg,infected,1,887,0.99994737,1,1
+train\infected\Image_SETA_163.jpg,Image_SETA_163.jpg,infected,1,907,0.99977505,1,1
+train\infected\Image_SETA_164.jpg,Image_SETA_164.jpg,infected,1,907,0.99977505,1,1
+train\infected\Image_SETA_167.jpg,Image_SETA_167.jpg,infected,1,909,0.99998444,1,1
+train\infected\Image_SETA_168.jpg,Image_SETA_168.jpg,infected,1,909,0.99998444,1,1
+train\infected\Image_SETA_183.jpg,Image_SETA_183.jpg,infected,1,917,0.99999917,1,1
+train\infected\Image_SETA_184.jpg,Image_SETA_184.jpg,infected,1,917,0.99999917,1,1
+train\infected\Image_SETA_197.jpg,Image_SETA_197.jpg,infected,1,924,0.99999833,1,1
+train\infected\Image_SETA_198.jpg,Image_SETA_198.jpg,infected,1,924,0.99999833,1,1
+train\infected\Image_SETA_209.jpg,Image_SETA_209.jpg,infected,1,930,0.9999866,1,1
+train\infected\Image_SETA_210.jpg,Image_SETA_210.jpg,infected,1,930,0.9999866,1,1
+train\infected\Image_SETA_215.jpg,Image_SETA_215.jpg,infected,1,933,0.9935523,1,1
+train\infected\Image_SETA_216.jpg,Image_SETA_216.jpg,infected,1,933,0.9935523,1,1
+train\infected\Image_SETA_217.jpg,Image_SETA_217.jpg,infected,1,934,0.999999,1,1
+train\infected\Image_SETA_218.jpg,Image_SETA_218.jpg,infected,1,934,0.999999,1,1
+train\infected\Image_SETA_223.jpg,Image_SETA_223.jpg,infected,1,937,0.99999666,1,1
+train\infected\Image_SETA_224.jpg,Image_SETA_224.jpg,infected,1,937,0.99999666,1,1
+train\infected\Image_SETA_227.jpg,Image_SETA_227.jpg,infected,1,939,0.9999971,1,1
+train\infected\Image_SETA_228.jpg,Image_SETA_228.jpg,infected,1,939,0.9999971,1,1
+train\infected\Image_SETA_231.jpg,Image_SETA_231.jpg,infected,1,941,0.99999756,1,1
+train\infected\Image_SETA_232.jpg,Image_SETA_232.jpg,infected,1,941,0.99999756,1,1
+train\infected\Image_SETA_235.jpg,Image_SETA_235.jpg,infected,1,943,0.999997,1,1
+train\infected\Image_SETA_236.jpg,Image_SETA_236.jpg,infected,1,943,0.999997,1,1
+train\infected\Image_SETA_289.jpg,Image_SETA_289.jpg,infected,1,970,0.9999555,1,1
+train\infected\Image_SETA_290.jpg,Image_SETA_290.jpg,infected,1,970,0.9999555,1,1
+train\infected\Image_SETA_333.jpg,Image_SETA_333.jpg,infected,1,992,0.99997437,1,1
+train\infected\Image_SETA_334.jpg,Image_SETA_334.jpg,infected,1,992,0.99997437,1,1
+train\infected\Image_SETA_355.jpg,Image_SETA_355.jpg,infected,1,1003,0.99997944,1,1
+train\infected\Image_SETA_356.jpg,Image_SETA_356.jpg,infected,1,1003,0.99997944,1,1
+train\infected\Image_SETA_357.jpg,Image_SETA_357.jpg,infected,1,1004,0.9993476,1,1
+train\infected\Image_SETA_358.jpg,Image_SETA_358.jpg,infected,1,1004,0.9993476,1,1
+train\infected\Image_SETA_361.jpg,Image_SETA_361.jpg,infected,1,1006,0.9999953,1,1
+train\infected\Image_SETA_362.jpg,Image_SETA_362.jpg,infected,1,1006,0.9999953,1,1
+train\infected\Image_SETA_395.jpg,Image_SETA_395.jpg,infected,1,1023,0.9997189,1,1
+train\infected\Image_SETA_396.jpg,Image_SETA_396.jpg,infected,1,1023,0.9997189,1,1
+train\infected\Image_SETA_399.jpg,Image_SETA_399.jpg,infected,1,1025,0.9999999,1,1
+train\infected\Image_SETA_400.jpg,Image_SETA_400.jpg,infected,1,1025,0.9999999,1,1
+train\infected\Image_SETA_405.jpg,Image_SETA_405.jpg,infected,1,1028,0.9926973,1,1
+train\infected\Image_SETA_406.jpg,Image_SETA_406.jpg,infected,1,1028,0.9926973,1,1
+train\infected\Image_SETA_413.jpg,Image_SETA_413.jpg,infected,1,1032,0.9999978,1,1
+train\infected\Image_SETA_414.jpg,Image_SETA_414.jpg,infected,1,1032,0.9999978,1,1
+train\infected\Image_SETA_417.jpg,Image_SETA_417.jpg,infected,1,1034,0.9999998,1,1
+train\infected\Image_SETA_418.jpg,Image_SETA_418.jpg,infected,1,1034,0.9999998,1,1
+train\infected\Image_SETA_421.jpg,Image_SETA_421.jpg,infected,1,1036,0.9944476,1,1
+train\infected\Image_SETA_422.jpg,Image_SETA_422.jpg,infected,1,1036,0.9944476,1,1
+train\infected\Image_SETA_425.jpg,Image_SETA_425.jpg,infected,1,1038,0.99999696,1,1
+train\infected\Image_SETA_426.jpg,Image_SETA_426.jpg,infected,1,1038,0.99999696,1,1
+train\infected\Image_SETA_437.jpg,Image_SETA_437.jpg,infected,1,1044,0.9999407,1,1
+train\infected\Image_SETA_438.jpg,Image_SETA_438.jpg,infected,1,1044,0.9999407,1,1
+train\infected\Image_SETA_439.jpg,Image_SETA_439.jpg,infected,1,1045,0.9999,1,1
+train\infected\Image_SETA_440.jpg,Image_SETA_440.jpg,infected,1,1045,0.9999,1,1
+train\infected\Image_SETA_471.jpg,Image_SETA_471.jpg,infected,1,1061,0.9999949,1,1
+train\infected\Image_SETA_472.jpg,Image_SETA_472.jpg,infected,1,1061,0.9999949,1,1
+train\infected\Image_SETA_477.jpg,Image_SETA_477.jpg,infected,1,1064,0.99706084,1,1
+train\infected\Image_SETA_478.jpg,Image_SETA_478.jpg,infected,1,1064,0.99706084,1,1
+train\infected\Image_SETA_503.jpg,Image_SETA_503.jpg,infected,1,1077,0.9999675,1,1
+train\infected\Image_SETA_504.jpg,Image_SETA_504.jpg,infected,1,1077,0.9999675,1,1
+train\infected\Image_SETA_541.jpg,Image_SETA_541.jpg,infected,1,1096,0.9971385,1,1
+train\infected\Image_SETA_542.jpg,Image_SETA_542.jpg,infected,1,1096,0.9971385,1,1
+train\infected\Image_SETA_547.jpg,Image_SETA_547.jpg,infected,1,1099,0.9875953,1,1
+train\infected\Image_SETA_548.jpg,Image_SETA_548.jpg,infected,1,1099,0.9875953,1,1
+train\infected\Image_SETA_553.jpg,Image_SETA_553.jpg,infected,1,1102,0.99999666,1,1
+train\infected\Image_SETA_554.jpg,Image_SETA_554.jpg,infected,1,1102,0.99999666,1,1
+train\infected\Image_SETA_557.jpg,Image_SETA_557.jpg,infected,1,1104,0.99999344,1,1
+train\infected\Image_SETA_558.jpg,Image_SETA_558.jpg,infected,1,1104,0.99999344,1,1
+train\infected\Image_SETA_561.jpg,Image_SETA_561.jpg,infected,1,1106,0.99998075,1,1
+train\infected\Image_SETA_562.jpg,Image_SETA_562.jpg,infected,1,1106,0.99998075,1,1
+train\infected\Image_SETA_565.jpg,Image_SETA_565.jpg,infected,1,1108,0.99999994,1,1
+train\infected\Image_SETA_566.jpg,Image_SETA_566.jpg,infected,1,1108,0.99999994,1,1
+train\infected\Image_SETA_579.jpg,Image_SETA_579.jpg,infected,1,1115,0.99547786,1,1
+train\infected\Image_SETA_580.jpg,Image_SETA_580.jpg,infected,1,1115,0.99547786,1,1
+train\infected\Image_SETA_585.jpg,Image_SETA_585.jpg,infected,1,1118,0.99999976,1,1
+train\infected\Image_SETA_586.jpg,Image_SETA_586.jpg,infected,1,1118,0.99999976,1,1
+train\infected\Image_SETA_587.jpg,Image_SETA_587.jpg,infected,1,1119,0.9999659,1,1
+train\infected\Image_SETA_588.jpg,Image_SETA_588.jpg,infected,1,1119,0.9999659,1,1
+train\infected\Image_SETA_621.jpg,Image_SETA_621.jpg,infected,1,1136,0.9999983,1,1
+train\infected\Image_SETA_622.jpg,Image_SETA_622.jpg,infected,1,1136,0.9999983,1,1
+train\infected\Image_SETA_639.jpg,Image_SETA_639.jpg,infected,1,1145,0.9999392,1,1
+train\infected\Image_SETA_640.jpg,Image_SETA_640.jpg,infected,1,1145,0.9999392,1,1
+train\infected\Image_SETA_679.jpg,Image_SETA_679.jpg,infected,1,1165,0.9999893,1,1
+train\infected\Image_SETA_680.jpg,Image_SETA_680.jpg,infected,1,1165,0.9999893,1,1
+train\infected\Image_SETA_701.jpg,Image_SETA_701.jpg,infected,1,132,0.99999994,1,1
+train\infected\Image_SETA_702.jpg,Image_SETA_702.jpg,infected,1,132,0.99999994,1,1
+train\infected\Image_SETA_703.jpg,Image_SETA_703.jpg,infected,1,1177,0.9999491,1,1
+train\infected\Image_SETA_704.jpg,Image_SETA_704.jpg,infected,1,1177,0.9999491,1,1
+train\infected\Image_SETA_709.jpg,Image_SETA_709.jpg,infected,1,1180,0.9999999,1,1
+train\infected\Image_SETA_710.jpg,Image_SETA_710.jpg,infected,1,1180,0.9999999,1,1
+train\infected\Image_SETA_715.jpg,Image_SETA_715.jpg,infected,1,1183,0.9999961,1,1
+train\infected\Image_SETA_716.jpg,Image_SETA_716.jpg,infected,1,1183,0.9999961,1,1
+train\infected\Image_SETA_721.jpg,Image_SETA_721.jpg,infected,1,1186,0.99999356,1,1
+train\infected\Image_SETA_722.jpg,Image_SETA_722.jpg,infected,1,1186,0.99999356,1,1
+train\infected\Image_SETA_771.jpg,Image_SETA_771.jpg,infected,1,1211,1.0,1,1
+train\infected\Image_SETA_772.jpg,Image_SETA_772.jpg,infected,1,1211,1.0,1,1
+train\infected\Image_SETA_791.jpg,Image_SETA_791.jpg,infected,1,1221,0.9999787,1,1
+train\infected\Image_SETA_792.jpg,Image_SETA_792.jpg,infected,1,1221,0.9999787,1,1
+train\infected\Image_SETA_797.jpg,Image_SETA_797.jpg,infected,1,1224,0.9999939,1,1
+train\infected\Image_SETA_798.jpg,Image_SETA_798.jpg,infected,1,1224,0.9999939,1,1
+train\infected\Image_SETA_805.jpg,Image_SETA_805.jpg,infected,1,1228,0.99950576,1,1
+train\infected\Image_SETA_806.jpg,Image_SETA_806.jpg,infected,1,1228,0.99950576,1,1
+train\infected\Image_SETA_813.jpg,Image_SETA_813.jpg,infected,1,1232,0.9999997,1,1
+train\infected\Image_SETA_814.jpg,Image_SETA_814.jpg,infected,1,1232,0.9999997,1,1
+train\infected\Image_SETA_827.jpg,Image_SETA_827.jpg,infected,1,1239,0.99998087,1,1
+train\infected\Image_SETA_828.jpg,Image_SETA_828.jpg,infected,1,1239,0.99998087,1,1
+train\infected\Image_SETA_843.jpg,Image_SETA_843.jpg,infected,1,1247,0.9994487,1,1
+train\infected\Image_SETA_844.jpg,Image_SETA_844.jpg,infected,1,1247,0.9994487,1,1
+train\infected\Image_SETA_861.jpg,Image_SETA_861.jpg,infected,1,1256,0.99998593,1,1
+train\infected\Image_SETA_862.jpg,Image_SETA_862.jpg,infected,1,1256,0.99998593,1,1
+train\infected\Image_SETA_865.jpg,Image_SETA_865.jpg,infected,1,1258,0.9999993,1,1
+train\infected\Image_SETA_866.jpg,Image_SETA_866.jpg,infected,1,1258,0.9999993,1,1
+train\infected\Image_SETA_879.jpg,Image_SETA_879.jpg,infected,1,1265,0.99999994,1,1
+train\infected\Image_SETA_880.jpg,Image_SETA_880.jpg,infected,1,1265,0.99999994,1,1
+train\infected\Image_SETA_891.jpg,Image_SETA_891.jpg,infected,1,1271,0.9999707,1,1
+train\infected\Image_SETA_892.jpg,Image_SETA_892.jpg,infected,1,1271,0.9999707,1,1
+train\infected\Image_SETA_911.jpg,Image_SETA_911.jpg,infected,1,1281,0.9994451,1,1
+train\infected\Image_SETA_912.jpg,Image_SETA_912.jpg,infected,1,1281,0.9994451,1,1
+train\infected\Image_SETA_919.jpg,Image_SETA_919.jpg,infected,1,1285,0.9999823,1,1
+train\infected\Image_SETA_920.jpg,Image_SETA_920.jpg,infected,1,1285,0.9999823,1,1
+train\infected\Image_SETA_933.jpg,Image_SETA_933.jpg,infected,1,1292,0.99998933,1,1
+train\infected\Image_SETA_934.jpg,Image_SETA_934.jpg,infected,1,1292,0.99998933,1,1
+train\infected\Image_SETA_943.jpg,Image_SETA_943.jpg,infected,1,1297,0.9974959,1,1
+train\infected\Image_SETA_944.jpg,Image_SETA_944.jpg,infected,1,1297,0.9974959,1,1
+train\infected\Image_SETA_963.jpg,Image_SETA_963.jpg,infected,1,1307,0.9999257,1,1
+train\infected\Image_SETA_964.jpg,Image_SETA_964.jpg,infected,1,1307,0.9999257,1,1
+train\infected\Image_SETB_011.jpg,Image_SETB_011.jpg,infected,1,818,0.99999744,1,1
+train\infected\Image_SETB_012.jpg,Image_SETB_012.jpg,infected,1,818,0.99999744,1,1
+train\infected\Image_SETB_021.jpg,Image_SETB_021.jpg,infected,1,823,0.9999382,1,1
+train\infected\Image_SETB_022.jpg,Image_SETB_022.jpg,infected,1,823,0.9999382,1,1
+train\infected\Image_SETB_029.jpg,Image_SETB_029.jpg,infected,1,827,0.9928813,1,1
+train\infected\Image_SETB_030.jpg,Image_SETB_030.jpg,infected,1,827,0.9928813,1,1
+train\infected\Image_SETB_035.jpg,Image_SETB_035.jpg,infected,1,830,0.99999666,1,1
+train\infected\Image_SETB_036.jpg,Image_SETB_036.jpg,infected,1,830,0.99999666,1,1
+train\infected\Image_SETB_039.jpg,Image_SETB_039.jpg,infected,1,832,0.9999998,1,1
+train\infected\Image_SETB_040.jpg,Image_SETB_040.jpg,infected,1,832,0.9999998,1,1
+train\infected\Image_SETB_043.jpg,Image_SETB_043.jpg,infected,1,834,0.99999565,1,1
+train\infected\Image_SETB_044.jpg,Image_SETB_044.jpg,infected,1,834,0.99999565,1,1
+train\infected\Image_SETB_051.jpg,Image_SETB_051.jpg,infected,1,838,0.9999735,1,1
+train\infected\Image_SETB_052.jpg,Image_SETB_052.jpg,infected,1,838,0.9999735,1,1
+train\infected\Image_SETB_071.jpg,Image_SETB_071.jpg,infected,1,848,0.9999501,1,1
+train\infected\Image_SETB_072.jpg,Image_SETB_072.jpg,infected,1,848,0.9999501,1,1
+train\infected\Image_SETB_079.jpg,Image_SETB_079.jpg,infected,1,852,1.0,1,1
+train\infected\Image_SETB_080.jpg,Image_SETB_080.jpg,infected,1,852,1.0,1,1
+train\infected\Image_SETB_1005.jpg,Image_SETB_1005.jpg,infected,1,866,0.99999523,1,1
+train\infected\Image_SETB_1006.jpg,Image_SETB_1006.jpg,infected,1,866,0.99999523,1,1
+train\infected\Image_SETB_101.jpg,Image_SETB_101.jpg,infected,1,869,0.99985105,1,1
+train\infected\Image_SETB_1011.jpg,Image_SETB_1011.jpg,infected,1,870,0.9997539,1,1
+train\infected\Image_SETB_1012.jpg,Image_SETB_1012.jpg,infected,1,870,0.9997539,1,1
+train\infected\Image_SETB_1017.jpg,Image_SETB_1017.jpg,infected,1,873,0.99987113,1,1
+train\infected\Image_SETB_1018.jpg,Image_SETB_1018.jpg,infected,1,873,0.99987113,1,1
+train\infected\Image_SETB_102.jpg,Image_SETB_102.jpg,infected,1,869,0.99985105,1,1
+train\infected\Image_SETB_121.jpg,Image_SETB_121.jpg,infected,1,886,0.9999594,1,1
+train\infected\Image_SETB_122.jpg,Image_SETB_122.jpg,infected,1,886,0.9999594,1,1
+train\infected\Image_SETB_123.jpg,Image_SETB_123.jpg,infected,1,887,0.99994737,1,1
+train\infected\Image_SETB_124.jpg,Image_SETB_124.jpg,infected,1,887,0.99994737,1,1
+train\infected\Image_SETB_163.jpg,Image_SETB_163.jpg,infected,1,907,0.99977505,1,1
+train\infected\Image_SETB_164.jpg,Image_SETB_164.jpg,infected,1,907,0.99977505,1,1
+train\infected\Image_SETB_167.jpg,Image_SETB_167.jpg,infected,1,909,0.99998444,1,1
+train\infected\Image_SETB_168.jpg,Image_SETB_168.jpg,infected,1,909,0.99998444,1,1
+train\infected\Image_SETB_183.jpg,Image_SETB_183.jpg,infected,1,917,0.99999917,1,1
+train\infected\Image_SETB_184.jpg,Image_SETB_184.jpg,infected,1,917,0.99999917,1,1
+train\infected\Image_SETB_197.jpg,Image_SETB_197.jpg,infected,1,924,0.99999833,1,1
+train\infected\Image_SETB_198.jpg,Image_SETB_198.jpg,infected,1,924,0.99999833,1,1
+train\infected\Image_SETB_209.jpg,Image_SETB_209.jpg,infected,1,930,0.9999866,1,1
+train\infected\Image_SETB_210.jpg,Image_SETB_210.jpg,infected,1,930,0.9999866,1,1
+train\infected\Image_SETB_215.jpg,Image_SETB_215.jpg,infected,1,933,0.9935523,1,1
+train\infected\Image_SETB_216.jpg,Image_SETB_216.jpg,infected,1,933,0.9935523,1,1
+train\infected\Image_SETB_217.jpg,Image_SETB_217.jpg,infected,1,934,0.999999,1,1
+train\infected\Image_SETB_218.jpg,Image_SETB_218.jpg,infected,1,934,0.999999,1,1
+train\infected\Image_SETB_223.jpg,Image_SETB_223.jpg,infected,1,937,0.99999666,1,1
+train\infected\Image_SETB_224.jpg,Image_SETB_224.jpg,infected,1,937,0.99999666,1,1
+train\infected\Image_SETB_227.jpg,Image_SETB_227.jpg,infected,1,939,0.9999971,1,1
+train\infected\Image_SETB_228.jpg,Image_SETB_228.jpg,infected,1,939,0.9999971,1,1
+train\infected\Image_SETB_231.jpg,Image_SETB_231.jpg,infected,1,941,0.99999756,1,1
+train\infected\Image_SETB_232.jpg,Image_SETB_232.jpg,infected,1,941,0.99999756,1,1
+train\infected\Image_SETB_235.jpg,Image_SETB_235.jpg,infected,1,943,0.999997,1,1
+train\infected\Image_SETB_236.jpg,Image_SETB_236.jpg,infected,1,943,0.999997,1,1
+train\infected\Image_SETB_289.jpg,Image_SETB_289.jpg,infected,1,970,0.9999555,1,1
+train\infected\Image_SETB_290.jpg,Image_SETB_290.jpg,infected,1,970,0.9999555,1,1
+train\infected\Image_SETB_333.jpg,Image_SETB_333.jpg,infected,1,992,0.99997437,1,1
+train\infected\Image_SETB_334.jpg,Image_SETB_334.jpg,infected,1,992,0.99997437,1,1
+train\infected\Image_SETB_355.jpg,Image_SETB_355.jpg,infected,1,1003,0.99997944,1,1
+train\infected\Image_SETB_356.jpg,Image_SETB_356.jpg,infected,1,1003,0.99997944,1,1
+train\infected\Image_SETB_357.jpg,Image_SETB_357.jpg,infected,1,1004,0.9993476,1,1
+train\infected\Image_SETB_358.jpg,Image_SETB_358.jpg,infected,1,1004,0.9993476,1,1
+train\infected\Image_SETB_361.jpg,Image_SETB_361.jpg,infected,1,1006,0.9999953,1,1
+train\infected\Image_SETB_362.jpg,Image_SETB_362.jpg,infected,1,1006,0.9999953,1,1
+train\infected\Image_SETB_395.jpg,Image_SETB_395.jpg,infected,1,1023,0.9997189,1,1
+train\infected\Image_SETB_396.jpg,Image_SETB_396.jpg,infected,1,1023,0.9997189,1,1
+train\infected\Image_SETB_399.jpg,Image_SETB_399.jpg,infected,1,1025,0.9999999,1,1
+train\infected\Image_SETB_400.jpg,Image_SETB_400.jpg,infected,1,1025,0.9999999,1,1
+train\infected\Image_SETB_405.jpg,Image_SETB_405.jpg,infected,1,1028,0.9926973,1,1
+train\infected\Image_SETB_406.jpg,Image_SETB_406.jpg,infected,1,1028,0.9926973,1,1
+train\infected\Image_SETB_413.jpg,Image_SETB_413.jpg,infected,1,1032,0.9999978,1,1
+train\infected\Image_SETB_414.jpg,Image_SETB_414.jpg,infected,1,1032,0.9999978,1,1
+train\infected\Image_SETB_417.jpg,Image_SETB_417.jpg,infected,1,1034,0.9999998,1,1
+train\infected\Image_SETB_418.jpg,Image_SETB_418.jpg,infected,1,1034,0.9999998,1,1
+train\infected\Image_SETB_421.jpg,Image_SETB_421.jpg,infected,1,1036,0.9944476,1,1
+train\infected\Image_SETB_422.jpg,Image_SETB_422.jpg,infected,1,1036,0.9944476,1,1
+train\infected\Image_SETB_425.jpg,Image_SETB_425.jpg,infected,1,1038,0.99999696,1,1
+train\infected\Image_SETB_426.jpg,Image_SETB_426.jpg,infected,1,1038,0.99999696,1,1
+train\infected\Image_SETB_437.jpg,Image_SETB_437.jpg,infected,1,1044,0.9999407,1,1
+train\infected\Image_SETB_438.jpg,Image_SETB_438.jpg,infected,1,1044,0.9999407,1,1
+train\infected\Image_SETB_439.jpg,Image_SETB_439.jpg,infected,1,1045,0.9999,1,1
+train\infected\Image_SETB_440.jpg,Image_SETB_440.jpg,infected,1,1045,0.9999,1,1
+train\infected\Image_SETB_471.jpg,Image_SETB_471.jpg,infected,1,1061,0.9999949,1,1
+train\infected\Image_SETB_472.jpg,Image_SETB_472.jpg,infected,1,1061,0.9999949,1,1
+train\infected\Image_SETB_477.jpg,Image_SETB_477.jpg,infected,1,1064,0.99706084,1,1
+train\infected\Image_SETB_478.jpg,Image_SETB_478.jpg,infected,1,1064,0.99706084,1,1
+train\infected\Image_SETB_503.jpg,Image_SETB_503.jpg,infected,1,1077,0.9999675,1,1
+train\infected\Image_SETB_504.jpg,Image_SETB_504.jpg,infected,1,1077,0.9999675,1,1
+train\infected\Image_SETB_541.jpg,Image_SETB_541.jpg,infected,1,1096,0.9971385,1,1
+train\infected\Image_SETB_542.jpg,Image_SETB_542.jpg,infected,1,1096,0.9971385,1,1
+train\infected\Image_SETB_547.jpg,Image_SETB_547.jpg,infected,1,1099,0.9875953,1,1
+train\infected\Image_SETB_548.jpg,Image_SETB_548.jpg,infected,1,1099,0.9875953,1,1
+train\infected\Image_SETB_553.jpg,Image_SETB_553.jpg,infected,1,1102,0.99999666,1,1
+train\infected\Image_SETB_554.jpg,Image_SETB_554.jpg,infected,1,1102,0.99999666,1,1
+train\infected\Image_SETB_557.jpg,Image_SETB_557.jpg,infected,1,1104,0.99999344,1,1
+train\infected\Image_SETB_558.jpg,Image_SETB_558.jpg,infected,1,1104,0.99999344,1,1
+train\infected\Image_SETB_561.jpg,Image_SETB_561.jpg,infected,1,1106,0.99998075,1,1
+train\infected\Image_SETB_562.jpg,Image_SETB_562.jpg,infected,1,1106,0.99998075,1,1
+train\infected\Image_SETB_565.jpg,Image_SETB_565.jpg,infected,1,1108,0.99999994,1,1
+train\infected\Image_SETB_566.jpg,Image_SETB_566.jpg,infected,1,1108,0.99999994,1,1
+train\infected\Image_SETB_579.jpg,Image_SETB_579.jpg,infected,1,1115,0.99547786,1,1
+train\infected\Image_SETB_580.jpg,Image_SETB_580.jpg,infected,1,1115,0.99547786,1,1
+train\infected\Image_SETB_585.jpg,Image_SETB_585.jpg,infected,1,1118,0.99999976,1,1
+train\infected\Image_SETB_586.jpg,Image_SETB_586.jpg,infected,1,1118,0.99999976,1,1
+train\infected\Image_SETB_587.jpg,Image_SETB_587.jpg,infected,1,1119,0.9999659,1,1
+train\infected\Image_SETB_588.jpg,Image_SETB_588.jpg,infected,1,1119,0.9999659,1,1
+train\infected\Image_SETB_621.jpg,Image_SETB_621.jpg,infected,1,1136,0.9999983,1,1
+train\infected\Image_SETB_622.jpg,Image_SETB_622.jpg,infected,1,1136,0.9999983,1,1
+train\infected\Image_SETB_639.jpg,Image_SETB_639.jpg,infected,1,1145,0.9999392,1,1
+train\infected\Image_SETB_640.jpg,Image_SETB_640.jpg,infected,1,1145,0.9999392,1,1
+train\infected\Image_SETB_679.jpg,Image_SETB_679.jpg,infected,1,1165,0.9999893,1,1
+train\infected\Image_SETB_680.jpg,Image_SETB_680.jpg,infected,1,1165,0.9999893,1,1
+train\infected\Image_SETB_701.jpg,Image_SETB_701.jpg,infected,1,132,0.99999994,1,1
+train\infected\Image_SETB_702.jpg,Image_SETB_702.jpg,infected,1,132,0.99999994,1,1
+train\infected\Image_SETB_703.jpg,Image_SETB_703.jpg,infected,1,1177,0.9999491,1,1
+train\infected\Image_SETB_704.jpg,Image_SETB_704.jpg,infected,1,1177,0.9999491,1,1
+train\infected\Image_SETB_709.jpg,Image_SETB_709.jpg,infected,1,1180,0.9999999,1,1
+train\infected\Image_SETB_710.jpg,Image_SETB_710.jpg,infected,1,1180,0.9999999,1,1
+train\infected\Image_SETB_715.jpg,Image_SETB_715.jpg,infected,1,1183,0.9999961,1,1
+train\infected\Image_SETB_716.jpg,Image_SETB_716.jpg,infected,1,1183,0.9999961,1,1
+train\infected\Image_SETB_721.jpg,Image_SETB_721.jpg,infected,1,1186,0.99999356,1,1
+train\infected\Image_SETB_722.jpg,Image_SETB_722.jpg,infected,1,1186,0.99999356,1,1
+train\infected\Image_SETB_771.jpg,Image_SETB_771.jpg,infected,1,1211,1.0,1,1
+train\infected\Image_SETB_772.jpg,Image_SETB_772.jpg,infected,1,1211,1.0,1,1
+train\infected\Image_SETB_791.jpg,Image_SETB_791.jpg,infected,1,1221,0.9999787,1,1
+train\infected\Image_SETB_792.jpg,Image_SETB_792.jpg,infected,1,1221,0.9999787,1,1
+train\infected\Image_SETB_797.jpg,Image_SETB_797.jpg,infected,1,1224,0.9999939,1,1
+train\infected\Image_SETB_798.jpg,Image_SETB_798.jpg,infected,1,1224,0.9999939,1,1
+train\infected\Image_SETB_805.jpg,Image_SETB_805.jpg,infected,1,1228,0.99950576,1,1
+train\infected\Image_SETB_806.jpg,Image_SETB_806.jpg,infected,1,1228,0.99950576,1,1
+train\infected\Image_SETB_813.jpg,Image_SETB_813.jpg,infected,1,1232,0.9999997,1,1
+train\infected\Image_SETB_814.jpg,Image_SETB_814.jpg,infected,1,1232,0.9999997,1,1
+train\infected\Image_SETB_827.jpg,Image_SETB_827.jpg,infected,1,1239,0.99998087,1,1
+train\infected\Image_SETB_828.jpg,Image_SETB_828.jpg,infected,1,1239,0.99998087,1,1
+train\infected\Image_SETB_843.jpg,Image_SETB_843.jpg,infected,1,1247,0.9994487,1,1
+train\infected\Image_SETB_844.jpg,Image_SETB_844.jpg,infected,1,1247,0.9994487,1,1
+train\infected\Image_SETB_861.jpg,Image_SETB_861.jpg,infected,1,1256,0.99998593,1,1
+train\infected\Image_SETB_862.jpg,Image_SETB_862.jpg,infected,1,1256,0.99998593,1,1
+train\infected\Image_SETB_865.jpg,Image_SETB_865.jpg,infected,1,1258,0.9999993,1,1
+train\infected\Image_SETB_866.jpg,Image_SETB_866.jpg,infected,1,1258,0.9999993,1,1
+train\infected\Image_SETB_879.jpg,Image_SETB_879.jpg,infected,1,1265,0.99999994,1,1
+train\infected\Image_SETB_880.jpg,Image_SETB_880.jpg,infected,1,1265,0.99999994,1,1
+train\infected\Image_SETB_891.jpg,Image_SETB_891.jpg,infected,1,1271,0.9999707,1,1
+train\infected\Image_SETB_892.jpg,Image_SETB_892.jpg,infected,1,1271,0.9999707,1,1
+train\infected\Image_SETB_911.jpg,Image_SETB_911.jpg,infected,1,1281,0.9994451,1,1
+train\infected\Image_SETB_912.jpg,Image_SETB_912.jpg,infected,1,1281,0.9994451,1,1
+train\infected\Image_SETB_919.jpg,Image_SETB_919.jpg,infected,1,1285,0.9999823,1,1
+train\infected\Image_SETB_920.jpg,Image_SETB_920.jpg,infected,1,1285,0.9999823,1,1
+train\infected\Image_SETB_933.jpg,Image_SETB_933.jpg,infected,1,1292,0.99998933,1,1
+train\infected\Image_SETB_934.jpg,Image_SETB_934.jpg,infected,1,1292,0.99998933,1,1
+train\infected\Image_SETB_943.jpg,Image_SETB_943.jpg,infected,1,1297,0.9974959,1,1
+train\infected\Image_SETB_944.jpg,Image_SETB_944.jpg,infected,1,1297,0.9974959,1,1
+train\infected\Image_SETB_963.jpg,Image_SETB_963.jpg,infected,1,1307,0.9999257,1,1
+train\infected\Image_SETB_964.jpg,Image_SETB_964.jpg,infected,1,1307,0.9999257,1,1
+train\non-infected\Image_013.jpg,Image_013.jpg,non-infected,0,1731,0.040367316,0,1
+train\non-infected\Image_014.jpg,Image_014.jpg,non-infected,0,1731,0.040367316,0,1
+train\non-infected\Image_015.jpg,Image_015.jpg,non-infected,0,1732,4.046385e-06,0,1
+train\non-infected\Image_016.jpg,Image_016.jpg,non-infected,0,1732,4.046385e-06,0,1
+train\non-infected\Image_037.jpg,Image_037.jpg,non-infected,0,1743,0.00058840495,0,1
+train\non-infected\Image_038.jpg,Image_038.jpg,non-infected,0,1743,0.00058840495,0,1
+train\non-infected\Image_045.jpg,Image_045.jpg,non-infected,0,1747,0.0003186103,0,1
+train\non-infected\Image_046.jpg,Image_046.jpg,non-infected,0,1747,0.00031861066,0,1
+train\non-infected\Image_047.jpg,Image_047.jpg,non-infected,0,1748,0.046765693,0,1
+train\non-infected\Image_048.jpg,Image_048.jpg,non-infected,0,1748,0.046765693,0,1
+train\non-infected\Image_051.jpg,Image_051.jpg,non-infected,0,1750,0.0046873046,0,1
+train\non-infected\Image_052.jpg,Image_052.jpg,non-infected,0,1750,0.0046873046,0,1
+train\non-infected\Image_055.jpg,Image_055.jpg,non-infected,0,1752,0.00045739012,0,1
+train\non-infected\Image_056.jpg,Image_056.jpg,non-infected,0,1752,0.00045739012,0,1
+train\non-infected\Image_057.jpg,Image_057.jpg,non-infected,0,1753,0.00014053013,0,1
+train\non-infected\Image_058.jpg,Image_058.jpg,non-infected,0,1753,0.00014053013,0,1
+train\non-infected\Image_083.jpg,Image_083.jpg,non-infected,0,1766,0.00029407538,0,1
+train\non-infected\Image_084.jpg,Image_084.jpg,non-infected,0,1766,0.00029407538,0,1
+train\non-infected\Image_1007.jpg,Image_1007.jpg,non-infected,0,1779,0.45356163,0,1
+train\non-infected\Image_1008.jpg,Image_1008.jpg,non-infected,0,1779,0.45356163,0,1
+train\non-infected\Image_1011.jpg,Image_1011.jpg,non-infected,0,1782,0.0046493164,0,1
+train\non-infected\Image_1012.jpg,Image_1012.jpg,non-infected,0,1782,0.0046493164,0,1
+train\non-infected\Image_103.jpg,Image_103.jpg,non-infected,0,1789,0.0052670087,0,1
+train\non-infected\Image_104.jpg,Image_104.jpg,non-infected,0,1789,0.0052670087,0,1
+train\non-infected\Image_105.jpg,Image_105.jpg,non-infected,0,1790,9.751295e-05,0,1
+train\non-infected\Image_106.jpg,Image_106.jpg,non-infected,0,1790,9.751295e-05,0,1
+train\non-infected\Image_131.jpg,Image_131.jpg,non-infected,0,1803,3.8943173e-05,0,1
+train\non-infected\Image_132.jpg,Image_132.jpg,non-infected,0,1803,3.8943173e-05,0,1
+train\non-infected\Image_135.jpg,Image_135.jpg,non-infected,0,1805,0.00028102534,0,1
+train\non-infected\Image_136.jpg,Image_136.jpg,non-infected,0,1805,0.00028102534,0,1
+train\non-infected\Image_143.jpg,Image_143.jpg,non-infected,0,1809,0.00026643949,0,1
+train\non-infected\Image_144.jpg,Image_144.jpg,non-infected,0,1809,0.00026643949,0,1
+train\non-infected\Image_145.jpg,Image_145.jpg,non-infected,0,1810,5.0735878e-05,0,1
+train\non-infected\Image_146.jpg,Image_146.jpg,non-infected,0,1810,5.0735878e-05,0,1
+train\non-infected\Image_165.jpg,Image_165.jpg,non-infected,0,1820,9.303116e-05,0,1
+train\non-infected\Image_166.jpg,Image_166.jpg,non-infected,0,1820,9.303116e-05,0,1
+train\non-infected\Image_187.jpg,Image_187.jpg,non-infected,0,1831,0.0014226134,0,1
+train\non-infected\Image_188.jpg,Image_188.jpg,non-infected,0,1831,0.0014226134,0,1
+train\non-infected\Image_223.jpg,Image_223.jpg,non-infected,0,1849,0.033228863,0,1
+train\non-infected\Image_224.jpg,Image_224.jpg,non-infected,0,1849,0.033228897,0,1
+train\non-infected\Image_229.jpg,Image_229.jpg,non-infected,0,1852,0.0023583928,0,1
+train\non-infected\Image_230.jpg,Image_230.jpg,non-infected,0,1852,0.0023583928,0,1
+train\non-infected\Image_231.jpg,Image_231.jpg,non-infected,0,1853,2.336078e-05,0,1
+train\non-infected\Image_232.jpg,Image_232.jpg,non-infected,0,1853,2.336078e-05,0,1
+train\non-infected\Image_263.jpg,Image_263.jpg,non-infected,0,1869,0.000555483,0,1
+train\non-infected\Image_264.jpg,Image_264.jpg,non-infected,0,1869,0.000555483,0,1
+train\non-infected\Image_271.jpg,Image_271.jpg,non-infected,0,1873,0.060135663,0,1
+train\non-infected\Image_272.jpg,Image_272.jpg,non-infected,0,1873,0.060135663,0,1
+train\non-infected\Image_295.jpg,Image_295.jpg,non-infected,0,1885,0.0004371892,0,1
+train\non-infected\Image_296.jpg,Image_296.jpg,non-infected,0,1885,0.0004371892,0,1
+train\non-infected\Image_299.jpg,Image_299.jpg,non-infected,0,1887,6.0845305e-05,0,1
+train\non-infected\Image_300.jpg,Image_300.jpg,non-infected,0,1887,6.0845305e-05,0,1
+train\non-infected\Image_301.jpg,Image_301.jpg,non-infected,0,1888,0.0037911427,0,1
+train\non-infected\Image_302.jpg,Image_302.jpg,non-infected,0,1888,0.0037911427,0,1
+train\non-infected\Image_303.jpg,Image_303.jpg,non-infected,0,1889,0.0005074814,0,1
+train\non-infected\Image_304.jpg,Image_304.jpg,non-infected,0,1889,0.0005074814,0,1
+train\non-infected\Image_323.jpg,Image_323.jpg,non-infected,0,1899,0.0020838853,0,1
+train\non-infected\Image_324.jpg,Image_324.jpg,non-infected,0,1899,0.0020838853,0,1
+train\non-infected\Image_347.jpg,Image_347.jpg,non-infected,0,1911,5.9849845e-06,0,1
+train\non-infected\Image_348.jpg,Image_348.jpg,non-infected,0,1911,5.9849845e-06,0,1
+train\non-infected\Image_367.jpg,Image_367.jpg,non-infected,0,1921,1.3069248e-05,0,1
+train\non-infected\Image_368.jpg,Image_368.jpg,non-infected,0,1921,1.3069248e-05,0,1
+train\non-infected\Image_387.jpg,Image_387.jpg,non-infected,0,1931,7.471992e-05,0,1
+train\non-infected\Image_388.jpg,Image_388.jpg,non-infected,0,1931,7.471992e-05,0,1
+train\non-infected\Image_411.jpg,Image_411.jpg,non-infected,0,1943,0.011241681,0,1
+train\non-infected\Image_412.jpg,Image_412.jpg,non-infected,0,1943,0.011241681,0,1
+train\non-infected\Image_445.jpg,Image_445.jpg,non-infected,0,1960,0.0013444395,0,1
+train\non-infected\Image_446.jpg,Image_446.jpg,non-infected,0,1960,0.0013444395,0,1
+train\non-infected\Image_457.jpg,Image_457.jpg,non-infected,0,1966,2.8383151e-06,0,1
+train\non-infected\Image_458.jpg,Image_458.jpg,non-infected,0,1966,2.8383151e-06,0,1
+train\non-infected\Image_477.jpg,Image_477.jpg,non-infected,0,1976,5.3583477e-05,0,1
+train\non-infected\Image_478.jpg,Image_478.jpg,non-infected,0,1976,5.3583477e-05,0,1
+train\non-infected\Image_485.jpg,Image_485.jpg,non-infected,0,1980,0.000100752055,0,1
+train\non-infected\Image_486.jpg,Image_486.jpg,non-infected,0,1980,0.000100752055,0,1
+train\non-infected\Image_529.jpg,Image_529.jpg,non-infected,0,2002,0.10573591,0,1
+train\non-infected\Image_530.jpg,Image_530.jpg,non-infected,0,2002,0.10573591,0,1
+train\non-infected\Image_563.jpg,Image_563.jpg,non-infected,0,2019,0.0012200413,0,1
+train\non-infected\Image_564.jpg,Image_564.jpg,non-infected,0,2019,0.0012200413,0,1
+train\non-infected\Image_569.jpg,Image_569.jpg,non-infected,0,2022,0.0013491538,0,1
+train\non-infected\Image_570.jpg,Image_570.jpg,non-infected,0,2022,0.0013491538,0,1
+train\non-infected\Image_573.jpg,Image_573.jpg,non-infected,0,2024,9.501189e-05,0,1
+train\non-infected\Image_574.jpg,Image_574.jpg,non-infected,0,2024,9.501189e-05,0,1
+train\non-infected\Image_589.jpg,Image_589.jpg,non-infected,0,2032,0.00078597997,0,1
+train\non-infected\Image_590.jpg,Image_590.jpg,non-infected,0,2032,0.00078597997,0,1
+train\non-infected\Image_615.jpg,Image_615.jpg,non-infected,0,2045,0.07435851,0,1
+train\non-infected\Image_616.jpg,Image_616.jpg,non-infected,0,2045,0.07435851,0,1
+train\non-infected\Image_631.jpg,Image_631.jpg,non-infected,0,2053,6.474464e-05,0,1
+train\non-infected\Image_632.jpg,Image_632.jpg,non-infected,0,2053,6.474464e-05,0,1
+train\non-infected\Image_641.jpg,Image_641.jpg,non-infected,0,2058,0.0004128843,0,1
+train\non-infected\Image_642.jpg,Image_642.jpg,non-infected,0,2058,0.0004128843,0,1
+train\non-infected\Image_645.jpg,Image_645.jpg,non-infected,0,2060,0.00013985223,0,1
+train\non-infected\Image_646.jpg,Image_646.jpg,non-infected,0,2060,0.00013985223,0,1
+train\non-infected\Image_687.jpg,Image_687.jpg,non-infected,0,2081,0.0020705946,0,1
+train\non-infected\Image_688.jpg,Image_688.jpg,non-infected,0,2081,0.0020705946,0,1
+train\non-infected\Image_713.jpg,Image_713.jpg,non-infected,0,2094,5.557954e-05,0,1
+train\non-infected\Image_714.jpg,Image_714.jpg,non-infected,0,2094,5.557954e-05,0,1
+train\non-infected\Image_723.jpg,Image_723.jpg,non-infected,0,2099,0.0056372606,0,1
+train\non-infected\Image_724.jpg,Image_724.jpg,non-infected,0,2099,0.0056372606,0,1
+train\non-infected\Image_733.jpg,Image_733.jpg,non-infected,0,2104,8.7122484e-05,0,1
+train\non-infected\Image_734.jpg,Image_734.jpg,non-infected,0,2104,8.7122484e-05,0,1
+train\non-infected\Image_777.jpg,Image_777.jpg,non-infected,0,2126,0.0005029184,0,1
+train\non-infected\Image_778.jpg,Image_778.jpg,non-infected,0,2126,0.0005029184,0,1
+train\non-infected\Image_791.jpg,Image_791.jpg,non-infected,0,2133,2.6359255e-06,0,1
+train\non-infected\Image_792.jpg,Image_792.jpg,non-infected,0,2133,2.6359255e-06,0,1
+train\non-infected\Image_793.jpg,Image_793.jpg,non-infected,0,2134,0.00017832992,0,1
+train\non-infected\Image_794.jpg,Image_794.jpg,non-infected,0,2134,0.00017832992,0,1
+train\non-infected\Image_795.jpg,Image_795.jpg,non-infected,0,2135,0.005732376,0,1
+train\non-infected\Image_796.jpg,Image_796.jpg,non-infected,0,2135,0.005732376,0,1
+train\non-infected\Image_797.jpg,Image_797.jpg,non-infected,0,2136,0.0009346122,0,1
+train\non-infected\Image_798.jpg,Image_798.jpg,non-infected,0,2136,0.0009346122,0,1
+train\non-infected\Image_821.jpg,Image_821.jpg,non-infected,0,2148,8.622967e-05,0,1
+train\non-infected\Image_822.jpg,Image_822.jpg,non-infected,0,2148,8.622967e-05,0,1
+train\non-infected\Image_823.jpg,Image_823.jpg,non-infected,0,2149,0.000114589995,0,1
+train\non-infected\Image_824.jpg,Image_824.jpg,non-infected,0,2149,0.000114589995,0,1
+train\non-infected\Image_837.jpg,Image_837.jpg,non-infected,0,2156,0.0015115399,0,1
+train\non-infected\Image_838.jpg,Image_838.jpg,non-infected,0,2156,0.0015115399,0,1
+train\non-infected\Image_853.jpg,Image_853.jpg,non-infected,0,2164,0.00013232473,0,1
+train\non-infected\Image_854.jpg,Image_854.jpg,non-infected,0,2164,0.00013232473,0,1
+train\non-infected\Image_863.jpg,Image_863.jpg,non-infected,0,2169,0.00094379904,0,1
+train\non-infected\Image_864.jpg,Image_864.jpg,non-infected,0,2169,0.00094379904,0,1
+train\non-infected\Image_903.jpg,Image_903.jpg,non-infected,0,2189,5.216015e-06,0,1
+train\non-infected\Image_904.jpg,Image_904.jpg,non-infected,0,2189,5.216015e-06,0,1
+train\non-infected\Image_925.jpg,Image_925.jpg,non-infected,0,2200,0.001124248,0,1
+train\non-infected\Image_926.jpg,Image_926.jpg,non-infected,0,2200,0.001124248,0,1
+train\non-infected\Image_939.jpg,Image_939.jpg,non-infected,0,2207,0.0020003812,0,1
+train\non-infected\Image_940.jpg,Image_940.jpg,non-infected,0,2207,0.0020003812,0,1
+train\non-infected\Image_957.jpg,Image_957.jpg,non-infected,0,2216,0.002326806,0,1
+train\non-infected\Image_958.jpg,Image_958.jpg,non-infected,0,2216,0.002326806,0,1
+train\non-infected\Image_963.jpg,Image_963.jpg,non-infected,0,2219,4.7474664e-06,0,1
+train\non-infected\Image_964.jpg,Image_964.jpg,non-infected,0,2219,4.7474664e-06,0,1
+train\non-infected\Image_977.jpg,Image_977.jpg,non-infected,0,2226,0.00071598723,0,1
+train\non-infected\Image_978.jpg,Image_978.jpg,non-infected,0,2226,0.00071598723,0,1
+train\non-infected\Image_997.jpg,Image_997.jpg,non-infected,0,2236,0.0025473225,0,1
+train\non-infected\Image_998.jpg,Image_998.jpg,non-infected,0,2236,0.0025473225,0,1
+train\non-infected\Image_resize_002.jpg,Image_resize_002.jpg,non-infected,0,2238,2.9154788e-07,0,1
+train\non-infected\Image_resize_003.jpg,Image_resize_003.jpg,non-infected,0,2238,2.9154813e-07,0,1
+train\non-infected\Image_resize_006.jpg,Image_resize_006.jpg,non-infected,0,2238,2.9154788e-07,0,1
+train\non-infected\Image_resize_007.jpg,Image_resize_007.jpg,non-infected,0,2238,2.9154788e-07,0,1
+train\non-infected\Image_resize_026.jpg,Image_resize_026.jpg,non-infected,0,2247,5.0880285e-06,0,1
+train\non-infected\Image_resize_027.jpg,Image_resize_027.jpg,non-infected,0,2247,5.0880285e-06,0,1
+train\non-infected\Image_resize_030.jpg,Image_resize_030.jpg,non-infected,0,2247,5.0880285e-06,0,1
+train\non-infected\Image_resize_031.jpg,Image_resize_031.jpg,non-infected,0,2247,5.0880285e-06,0,1
+train\non-infected\Image_resize_033.jpg,Image_resize_033.jpg,non-infected,0,2249,7.986103e-09,0,1
+train\non-infected\Image_resize_037.jpg,Image_resize_037.jpg,non-infected,0,2249,7.986103e-09,0,1
+train\non-infected\Image_resize_044.jpg,Image_resize_044.jpg,non-infected,0,2254,4.911714e-05,0,1
+train\non-infected\Image_resize_048.jpg,Image_resize_048.jpg,non-infected,0,2254,4.911714e-05,0,1
+train\non-infected\Image_resize_060.jpg,Image_resize_060.jpg,non-infected,0,2260,4.743945e-08,0,1
+train\non-infected\Image_resize_064.jpg,Image_resize_064.jpg,non-infected,0,2260,4.743945e-08,0,1
+train\non-infected\Image_resize_074.jpg,Image_resize_074.jpg,non-infected,0,2265,0.0016254433,0,1
+train\non-infected\Image_resize_075.jpg,Image_resize_075.jpg,non-infected,0,2265,0.0016254433,0,1
+train\non-infected\Image_resize_078.jpg,Image_resize_078.jpg,non-infected,0,2265,0.0016254433,0,1
+train\non-infected\Image_resize_079.jpg,Image_resize_079.jpg,non-infected,0,2265,0.0016254433,0,1
+train\non-infected\Image_resize_097.jpg,Image_resize_097.jpg,non-infected,0,2273,8.130358e-05,0,1
+train\non-infected\Image_resize_098.jpg,Image_resize_098.jpg,non-infected,0,2274,0.0002446201,0,1
+train\non-infected\Image_resize_099.jpg,Image_resize_099.jpg,non-infected,0,2274,0.0002446201,0,1
+train\non-infected\Image_resize_101.jpg,Image_resize_101.jpg,non-infected,0,2273,8.130358e-05,0,1
+train\non-infected\Image_resize_102.jpg,Image_resize_102.jpg,non-infected,0,2274,0.0002446201,0,1
+train\non-infected\Image_resize_103.jpg,Image_resize_103.jpg,non-infected,0,2274,0.0002446201,0,1
+train\non-infected\Image_resize_113.jpg,Image_resize_113.jpg,non-infected,0,2279,0.00066549104,0,1
+train\non-infected\Image_resize_116.jpg,Image_resize_116.jpg,non-infected,0,2281,0.0019418434,0,1
+train\non-infected\Image_resize_117.jpg,Image_resize_117.jpg,non-infected,0,2279,0.00066549104,0,1
+train\non-infected\Image_resize_120.jpg,Image_resize_120.jpg,non-infected,0,2281,0.0019418434,0,1
+train\non-infected\Image_resize_124.jpg,Image_resize_124.jpg,non-infected,0,2284,2.4524925e-05,0,1
+train\non-infected\Image_resize_128.jpg,Image_resize_128.jpg,non-infected,0,2284,2.4524925e-05,0,1
+train\non-infected\Image_resize_140.jpg,Image_resize_140.jpg,non-infected,0,2290,3.1339147e-05,0,1
+train\non-infected\Image_resize_144.jpg,Image_resize_144.jpg,non-infected,0,2290,3.1339147e-05,0,1
+train\non-infected\Image_resize_146.jpg,Image_resize_146.jpg,non-infected,0,2292,1.6774466e-05,0,1
+train\non-infected\Image_resize_147.jpg,Image_resize_147.jpg,non-infected,0,2292,1.6774431e-05,0,1
+train\non-infected\Image_resize_150.jpg,Image_resize_150.jpg,non-infected,0,2292,1.6774466e-05,0,1
+train\non-infected\Image_resize_151.jpg,Image_resize_151.jpg,non-infected,0,2292,1.6774466e-05,0,1
+train\non-infected\Image_resize_194.jpg,Image_resize_194.jpg,non-infected,0,2310,0.0041445238,0,1
+train\non-infected\Image_resize_195.jpg,Image_resize_195.jpg,non-infected,0,2310,0.0041445238,0,1
+train\non-infected\Image_resize_198.jpg,Image_resize_198.jpg,non-infected,0,2310,0.0041445238,0,1
+train\non-infected\Image_resize_199.jpg,Image_resize_199.jpg,non-infected,0,2310,0.0041445238,0,1
+train\non-infected\Image_resize_212.jpg,Image_resize_212.jpg,non-infected,0,2317,0.019104576,0,1
+train\non-infected\Image_resize_216.jpg,Image_resize_216.jpg,non-infected,0,2317,0.019104576,0,1
+train\non-infected\Image_resize_220.jpg,Image_resize_220.jpg,non-infected,0,2320,0.00014654166,0,1
+train\non-infected\Image_resize_224.jpg,Image_resize_224.jpg,non-infected,0,2320,0.00014654166,0,1
+train\non-infected\Image_resize_236.jpg,Image_resize_236.jpg,non-infected,0,2326,3.130163e-05,0,1
+train\non-infected\Image_resize_240.jpg,Image_resize_240.jpg,non-infected,0,2326,3.130163e-05,0,1
+train\non-infected\Image_resize_244.jpg,Image_resize_244.jpg,non-infected,0,2329,4.164432e-05,0,1
+train\non-infected\Image_resize_248.jpg,Image_resize_248.jpg,non-infected,0,2329,4.164432e-05,0,1
+train\non-infected\Image_resize_250.jpg,Image_resize_250.jpg,non-infected,0,2331,0.0003869077,0,1
+train\non-infected\Image_resize_251.jpg,Image_resize_251.jpg,non-infected,0,2331,0.0003869077,0,1
+train\non-infected\Image_resize_254.jpg,Image_resize_254.jpg,non-infected,0,2331,0.0003869077,0,1
+train\non-infected\Image_resize_255.jpg,Image_resize_255.jpg,non-infected,0,2331,0.0003869077,0,1
+train\non-infected\Image_resize_260.jpg,Image_resize_260.jpg,non-infected,0,2335,6.2163635e-06,0,1
+train\non-infected\Image_resize_264.jpg,Image_resize_264.jpg,non-infected,0,2335,6.2163635e-06,0,1
+train\non-infected\Image_resize_338.jpg,Image_resize_338.jpg,non-infected,0,2364,1.290411e-05,0,1
+train\non-infected\Image_resize_339.jpg,Image_resize_339.jpg,non-infected,0,2364,1.290411e-05,0,1
+train\non-infected\Image_resize_342.jpg,Image_resize_342.jpg,non-infected,0,2364,1.290411e-05,0,1
+train\non-infected\Image_resize_343.jpg,Image_resize_343.jpg,non-infected,0,2364,1.290411e-05,0,1
+train\non-infected\Image_resize_348.jpg,Image_resize_348.jpg,non-infected,0,2368,1.658249e-05,0,1
+train\non-infected\Image_resize_352.jpg,Image_resize_352.jpg,non-infected,0,2368,1.658249e-05,0,1
+train\non-infected\Image_resize_362.jpg,Image_resize_362.jpg,non-infected,0,2373,1.1017326e-07,0,1
+train\non-infected\Image_resize_363.jpg,Image_resize_363.jpg,non-infected,0,2373,1.1017326e-07,0,1
+train\non-infected\Image_resize_366.jpg,Image_resize_366.jpg,non-infected,0,2373,1.1017326e-07,0,1
+train\non-infected\Image_resize_367.jpg,Image_resize_367.jpg,non-infected,0,2373,1.1017326e-07,0,1
+train\non-infected\Image_resize_404.jpg,Image_resize_404.jpg,non-infected,0,2389,1.4074102e-06,0,1
+train\non-infected\Image_resize_408.jpg,Image_resize_408.jpg,non-infected,0,2389,1.4074102e-06,0,1
+train\non-infected\Image_resize_417.jpg,Image_resize_417.jpg,non-infected,0,2393,2.6353277e-07,0,1
+train\non-infected\Image_resize_420.jpg,Image_resize_420.jpg,non-infected,0,2395,2.6388634e-06,0,1
+train\non-infected\Image_resize_421.jpg,Image_resize_421.jpg,non-infected,0,2393,2.6353277e-07,0,1
+train\non-infected\Image_resize_424.jpg,Image_resize_424.jpg,non-infected,0,2395,2.6388634e-06,0,1
+train\non-infected\Image_resize_434.jpg,Image_resize_434.jpg,non-infected,0,2400,0.0003114467,0,1
+train\non-infected\Image_resize_435.jpg,Image_resize_435.jpg,non-infected,0,2400,0.0003114467,0,1
+train\non-infected\Image_resize_438.jpg,Image_resize_438.jpg,non-infected,0,2400,0.0003114467,0,1
+train\non-infected\Image_resize_439.jpg,Image_resize_439.jpg,non-infected,0,2400,0.0003114467,0,1
+train\non-infected\Image_resize_466.jpg,Image_resize_466.jpg,non-infected,0,2412,9.0382446e-07,0,1
+train\non-infected\Image_resize_467.jpg,Image_resize_467.jpg,non-infected,0,2412,9.0382446e-07,0,1
+train\non-infected\Image_resize_470.jpg,Image_resize_470.jpg,non-infected,0,2412,9.0382446e-07,0,1
+train\non-infected\Image_resize_471.jpg,Image_resize_471.jpg,non-infected,0,2412,9.0382446e-07,0,1
+train\non-infected\Image_resize_473.jpg,Image_resize_473.jpg,non-infected,0,2414,0.00012696069,0,1
+train\non-infected\Image_resize_476.jpg,Image_resize_476.jpg,non-infected,0,2416,0.004683605,0,1
+train\non-infected\Image_resize_477.jpg,Image_resize_477.jpg,non-infected,0,2414,0.00012696069,0,1
+train\non-infected\Image_resize_480.jpg,Image_resize_480.jpg,non-infected,0,2416,0.004683605,0,1
+train\non-infected\Image_resize_482.jpg,Image_resize_482.jpg,non-infected,0,2418,6.955369e-06,0,1
+train\non-infected\Image_resize_483.jpg,Image_resize_483.jpg,non-infected,0,2418,6.955369e-06,0,1
+train\non-infected\Image_resize_486.jpg,Image_resize_486.jpg,non-infected,0,2418,6.955369e-06,0,1
+train\non-infected\Image_resize_487.jpg,Image_resize_487.jpg,non-infected,0,2418,6.955369e-06,0,1
+train\non-infected\Image_resize_497.jpg,Image_resize_497.jpg,non-infected,0,2423,1.1544289e-06,0,1
+train\non-infected\Image_resize_501.jpg,Image_resize_501.jpg,non-infected,0,2423,1.1544289e-06,0,1
+train\non-infected\Image_resize_516.jpg,Image_resize_516.jpg,non-infected,0,2431,0.00046575136,0,1
+train\non-infected\Image_resize_520.jpg,Image_resize_520.jpg,non-infected,0,2431,0.00046575136,0,1
+train\non-infected\Image_resize_521.jpg,Image_resize_521.jpg,non-infected,0,2432,1.0980984e-05,0,1
+train\non-infected\Image_resize_522.jpg,Image_resize_522.jpg,non-infected,0,2433,5.7085884e-08,0,1
+train\non-infected\Image_resize_523.jpg,Image_resize_523.jpg,non-infected,0,2433,5.7085884e-08,0,1
+train\non-infected\Image_resize_525.jpg,Image_resize_525.jpg,non-infected,0,2432,1.0980984e-05,0,1
+train\non-infected\Image_resize_526.jpg,Image_resize_526.jpg,non-infected,0,2433,5.7085884e-08,0,1
+train\non-infected\Image_resize_527.jpg,Image_resize_527.jpg,non-infected,0,2433,5.7085884e-08,0,1
+train\non-infected\Image_resize_530.jpg,Image_resize_530.jpg,non-infected,0,2436,9.0387975e-06,0,1
+train\non-infected\Image_resize_531.jpg,Image_resize_531.jpg,non-infected,0,2436,9.038815e-06,0,1
+train\non-infected\Image_resize_534.jpg,Image_resize_534.jpg,non-infected,0,2436,9.0387975e-06,0,1
+train\non-infected\Image_resize_535.jpg,Image_resize_535.jpg,non-infected,0,2436,9.0387975e-06,0,1
+train\non-infected\Image_resize_553.jpg,Image_resize_553.jpg,non-infected,0,2444,6.133878e-07,0,1
+train\non-infected\Image_resize_557.jpg,Image_resize_557.jpg,non-infected,0,2444,6.133878e-07,0,1
+train\non-infected\Image_resize_562.jpg,Image_resize_562.jpg,non-infected,0,2448,7.0977694e-05,0,1
+train\non-infected\Image_resize_563.jpg,Image_resize_563.jpg,non-infected,0,2448,7.0977694e-05,0,1
+train\non-infected\Image_resize_566.jpg,Image_resize_566.jpg,non-infected,0,2448,7.0977694e-05,0,1
+train\non-infected\Image_resize_567.jpg,Image_resize_567.jpg,non-infected,0,2448,7.0977694e-05,0,1
+train\non-infected\Image_resize_588.jpg,Image_resize_588.jpg,non-infected,0,2458,2.9852936e-06,0,1
+train\non-infected\Image_resize_592.jpg,Image_resize_592.jpg,non-infected,0,2458,2.9852936e-06,0,1
+train\non-infected\Image_resize_594.jpg,Image_resize_594.jpg,non-infected,0,2460,0.00012456485,0,1
+train\non-infected\Image_resize_595.jpg,Image_resize_595.jpg,non-infected,0,2460,0.00012456485,0,1
+train\non-infected\Image_resize_596.jpg,Image_resize_596.jpg,non-infected,0,2461,7.2977404e-05,0,1
+train\non-infected\Image_resize_598.jpg,Image_resize_598.jpg,non-infected,0,2460,0.00012456485,0,1
+train\non-infected\Image_resize_599.jpg,Image_resize_599.jpg,non-infected,0,2460,0.00012456485,0,1
+train\non-infected\Image_resize_600.jpg,Image_resize_600.jpg,non-infected,0,2461,7.2977404e-05,0,1
+train\non-infected\Image_resize_617.jpg,Image_resize_617.jpg,non-infected,0,2468,1.0826463e-06,0,1
+train\non-infected\Image_resize_621.jpg,Image_resize_621.jpg,non-infected,0,2468,1.0826463e-06,0,1
+train\non-infected\Image_resize_658.jpg,Image_resize_658.jpg,non-infected,0,2484,8.906258e-05,0,1
+train\non-infected\Image_resize_659.jpg,Image_resize_659.jpg,non-infected,0,2484,8.906258e-05,0,1
+train\non-infected\Image_resize_662.jpg,Image_resize_662.jpg,non-infected,0,2484,8.906258e-05,0,1
+train\non-infected\Image_resize_663.jpg,Image_resize_663.jpg,non-infected,0,2484,8.906258e-05,0,1
+train\non-infected\Image_resize_671  (1000).jpg,Image_resize_671  (1000).jpg,non-infected,0,2022,0.0013491538,0,1
+train\non-infected\Image_resize_671  (102).jpg,Image_resize_671  (102).jpg,non-infected,0,2444,6.133878e-07,0,1
+train\non-infected\Image_resize_671  (1031).jpg,Image_resize_671  (1031).jpg,non-infected,0,2002,0.10573591,0,1
+train\non-infected\Image_resize_671  (1032).jpg,Image_resize_671  (1032).jpg,non-infected,0,2002,0.10573591,0,1
+train\non-infected\Image_resize_671  (106).jpg,Image_resize_671  (106).jpg,non-infected,0,2444,6.133878e-07,0,1
+train\non-infected\Image_resize_671  (1061).jpg,Image_resize_671  (1061).jpg,non-infected,0,1976,5.3583477e-05,0,1
+train\non-infected\Image_resize_671  (1062).jpg,Image_resize_671  (1062).jpg,non-infected,0,1976,5.3583477e-05,0,1
+train\non-infected\Image_resize_671  (1069).jpg,Image_resize_671  (1069).jpg,non-infected,0,1980,0.000100752055,0,1
+train\non-infected\Image_resize_671  (1070).jpg,Image_resize_671  (1070).jpg,non-infected,0,1980,0.000100752055,0,1
+train\non-infected\Image_resize_671  (1088).jpg,Image_resize_671  (1088).jpg,non-infected,0,1966,2.8383206e-06,0,1
+train\non-infected\Image_resize_671  (1089).jpg,Image_resize_671  (1089).jpg,non-infected,0,1966,2.8383151e-06,0,1
+train\non-infected\Image_resize_671  (111).jpg,Image_resize_671  (111).jpg,non-infected,0,2448,7.0977694e-05,0,1
+train\non-infected\Image_resize_671  (1119).jpg,Image_resize_671  (1119).jpg,non-infected,0,1960,0.0013444395,0,1
+train\non-infected\Image_resize_671  (1120).jpg,Image_resize_671  (1120).jpg,non-infected,0,1960,0.0013444395,0,1
+train\non-infected\Image_resize_671  (124).jpg,Image_resize_671  (124).jpg,non-infected,0,2433,5.7085884e-08,0,1
+train\non-infected\Image_resize_671  (125).jpg,Image_resize_671  (125).jpg,non-infected,0,2433,5.7085884e-08,0,1
+train\non-infected\Image_resize_671  (128).jpg,Image_resize_671  (128).jpg,non-infected,0,2436,9.0387975e-06,0,1
+train\non-infected\Image_resize_671  (129).jpg,Image_resize_671  (129).jpg,non-infected,0,2436,9.0387975e-06,0,1
+train\non-infected\Image_resize_671  (132).jpg,Image_resize_671  (132).jpg,non-infected,0,2436,9.0387975e-06,0,1
+train\non-infected\Image_resize_671  (133).jpg,Image_resize_671  (133).jpg,non-infected,0,2436,9.0387975e-06,0,1
+train\non-infected\Image_resize_671  (139).jpg,Image_resize_671  (139).jpg,non-infected,0,2431,0.00046575136,0,1
+train\non-infected\Image_resize_671  (14).jpg,Image_resize_671  (14).jpg,non-infected,0,2484,8.906258e-05,0,1
+train\non-infected\Image_resize_671  (143).jpg,Image_resize_671  (143).jpg,non-infected,0,2431,0.00046575136,0,1
+train\non-infected\Image_resize_671  (144).jpg,Image_resize_671  (144).jpg,non-infected,0,2432,1.0980984e-05,0,1
+train\non-infected\Image_resize_671  (145).jpg,Image_resize_671  (145).jpg,non-infected,0,2433,5.7085884e-08,0,1
+train\non-infected\Image_resize_671  (146).jpg,Image_resize_671  (146).jpg,non-infected,0,2433,5.7085884e-08,0,1
+train\non-infected\Image_resize_671  (148).jpg,Image_resize_671  (148).jpg,non-infected,0,2432,1.0980984e-05,0,1
+train\non-infected\Image_resize_671  (15).jpg,Image_resize_671  (15).jpg,non-infected,0,2484,8.906258e-05,0,1
+train\non-infected\Image_resize_671  (168).jpg,Image_resize_671  (168).jpg,non-infected,0,2423,1.1544289e-06,0,1
+train\non-infected\Image_resize_671  (172).jpg,Image_resize_671  (172).jpg,non-infected,0,2423,1.1544289e-06,0,1
+train\non-infected\Image_resize_671  (175).jpg,Image_resize_671  (175).jpg,non-infected,0,2416,0.004683605,0,1
+train\non-infected\Image_resize_671  (177).jpg,Image_resize_671  (177).jpg,non-infected,0,2418,6.955369e-06,0,1
+train\non-infected\Image_resize_671  (178).jpg,Image_resize_671  (178).jpg,non-infected,0,2418,6.955369e-06,0,1
+train\non-infected\Image_resize_671  (181).jpg,Image_resize_671  (181).jpg,non-infected,0,2418,6.955369e-06,0,1
+train\non-infected\Image_resize_671  (182).jpg,Image_resize_671  (182).jpg,non-infected,0,2418,6.955369e-06,0,1
+train\non-infected\Image_resize_671  (185).jpg,Image_resize_671  (185).jpg,non-infected,0,2412,9.0382446e-07,0,1
+train\non-infected\Image_resize_671  (186).jpg,Image_resize_671  (186).jpg,non-infected,0,2412,9.0382446e-07,0,1
+train\non-infected\Image_resize_671  (189).jpg,Image_resize_671  (189).jpg,non-infected,0,2412,9.0382446e-07,0,1
+train\non-infected\Image_resize_671  (190).jpg,Image_resize_671  (190).jpg,non-infected,0,2412,9.0382446e-07,0,1
+train\non-infected\Image_resize_671  (192).jpg,Image_resize_671  (192).jpg,non-infected,0,2414,0.00012696069,0,1
+train\non-infected\Image_resize_671  (195).jpg,Image_resize_671  (195).jpg,non-infected,0,2416,0.004683605,0,1
+train\non-infected\Image_resize_671  (196).jpg,Image_resize_671  (196).jpg,non-infected,0,2414,0.00012696069,0,1
+train\non-infected\Image_resize_671  (224).jpg,Image_resize_671  (224).jpg,non-infected,0,2400,0.0003114467,0,1
+train\non-infected\Image_resize_671  (225).jpg,Image_resize_671  (225).jpg,non-infected,0,2400,0.0003114467,0,1
+train\non-infected\Image_resize_671  (228).jpg,Image_resize_671  (228).jpg,non-infected,0,2400,0.0003114467,0,1
+train\non-infected\Image_resize_671  (229).jpg,Image_resize_671  (229).jpg,non-infected,0,2400,0.0003114467,0,1
+train\non-infected\Image_resize_671  (235).jpg,Image_resize_671  (235).jpg,non-infected,0,2395,2.6388634e-06,0,1
+train\non-infected\Image_resize_671  (236).jpg,Image_resize_671  (236).jpg,non-infected,0,2393,2.6353277e-07,0,1
+train\non-infected\Image_resize_671  (239).jpg,Image_resize_671  (239).jpg,non-infected,0,2395,2.6388634e-06,0,1
+train\non-infected\Image_resize_671  (245).jpg,Image_resize_671  (245).jpg,non-infected,0,2389,1.4074102e-06,0,1
+train\non-infected\Image_resize_671  (254).jpg,Image_resize_671  (254).jpg,non-infected,0,2393,2.6353277e-07,0,1
+train\non-infected\Image_resize_671  (258).jpg,Image_resize_671  (258).jpg,non-infected,0,2389,1.4074102e-06,0,1
+train\non-infected\Image_resize_671  (303).jpg,Image_resize_671  (303).jpg,non-infected,0,2373,1.1017326e-07,0,1
+train\non-infected\Image_resize_671  (304).jpg,Image_resize_671  (304).jpg,non-infected,0,2373,1.1017326e-07,0,1
+train\non-infected\Image_resize_671  (307).jpg,Image_resize_671  (307).jpg,non-infected,0,2373,1.1017326e-07,0,1
+train\non-infected\Image_resize_671  (308).jpg,Image_resize_671  (308).jpg,non-infected,0,2373,1.1017326e-07,0,1
+train\non-infected\Image_resize_671  (311).jpg,Image_resize_671  (311).jpg,non-infected,0,2364,1.290411e-05,0,1
+train\non-infected\Image_resize_671  (312).jpg,Image_resize_671  (312).jpg,non-infected,0,2364,1.290411e-05,0,1
+train\non-infected\Image_resize_671  (315).jpg,Image_resize_671  (315).jpg,non-infected,0,2364,1.290411e-05,0,1
+train\non-infected\Image_resize_671  (316).jpg,Image_resize_671  (316).jpg,non-infected,0,2364,1.290411e-05,0,1
+train\non-infected\Image_resize_671  (321).jpg,Image_resize_671  (321).jpg,non-infected,0,2368,1.658249e-05,0,1
+train\non-infected\Image_resize_671  (325).jpg,Image_resize_671  (325).jpg,non-infected,0,2368,1.658249e-05,0,1
+train\non-infected\Image_resize_671  (363).jpg,Image_resize_671  (363).jpg,non-infected,0,2310,0.0041445238,0,1
+train\non-infected\Image_resize_671  (364).jpg,Image_resize_671  (364).jpg,non-infected,0,2310,0.0041445238,0,1
+train\non-infected\Image_resize_671  (373).jpg,Image_resize_671  (373).jpg,non-infected,0,2310,0.0041445238,0,1
+train\non-infected\Image_resize_671  (374).jpg,Image_resize_671  (374).jpg,non-infected,0,2310,0.0041445238,0,1
+train\non-infected\Image_resize_671  (400).jpg,Image_resize_671  (400).jpg,non-infected,0,2292,1.6774466e-05,0,1
+train\non-infected\Image_resize_671  (413).jpg,Image_resize_671  (413).jpg,non-infected,0,2290,3.1339147e-05,0,1
+train\non-infected\Image_resize_671  (417).jpg,Image_resize_671  (417).jpg,non-infected,0,2290,3.1339147e-05,0,1
+train\non-infected\Image_resize_671  (419).jpg,Image_resize_671  (419).jpg,non-infected,0,2292,1.6774466e-05,0,1
+train\non-infected\Image_resize_671  (420).jpg,Image_resize_671  (420).jpg,non-infected,0,2292,1.6774466e-05,0,1
+train\non-infected\Image_resize_671  (423).jpg,Image_resize_671  (423).jpg,non-infected,0,2292,1.6774466e-05,0,1
+train\non-infected\Image_resize_671  (424).jpg,Image_resize_671  (424).jpg,non-infected,0,2284,2.4524925e-05,0,1
+train\non-infected\Image_resize_671  (435).jpg,Image_resize_671  (435).jpg,non-infected,0,2281,0.0019418425,0,1
+train\non-infected\Image_resize_671  (436).jpg,Image_resize_671  (436).jpg,non-infected,0,2279,0.00066549104,0,1
+train\non-infected\Image_resize_671  (439).jpg,Image_resize_671  (439).jpg,non-infected,0,2281,0.0019418434,0,1
+train\non-infected\Image_resize_671  (443).jpg,Image_resize_671  (443).jpg,non-infected,0,2284,2.4524925e-05,0,1
+train\non-infected\Image_resize_671  (455).jpg,Image_resize_671  (455).jpg,non-infected,0,2279,0.00066549104,0,1
+train\non-infected\Image_resize_671  (46).jpg,Image_resize_671  (46).jpg,non-infected,0,2468,1.0826463e-06,0,1
+train\non-infected\Image_resize_671  (462).jpg,Image_resize_671  (462).jpg,non-infected,0,2273,8.130358e-05,0,1
+train\non-infected\Image_resize_671  (463).jpg,Image_resize_671  (463).jpg,non-infected,0,2274,0.0002446201,0,1
+train\non-infected\Image_resize_671  (464).jpg,Image_resize_671  (464).jpg,non-infected,0,2274,0.0002446201,0,1
+train\non-infected\Image_resize_671  (466).jpg,Image_resize_671  (466).jpg,non-infected,0,2273,8.130358e-05,0,1
+train\non-infected\Image_resize_671  (467).jpg,Image_resize_671  (467).jpg,non-infected,0,2274,0.0002446201,0,1
+train\non-infected\Image_resize_671  (468).jpg,Image_resize_671  (468).jpg,non-infected,0,2274,0.0002446201,0,1
+train\non-infected\Image_resize_671  (486).jpg,Image_resize_671  (486).jpg,non-infected,0,2265,0.0016254433,0,1
+train\non-infected\Image_resize_671  (487).jpg,Image_resize_671  (487).jpg,non-infected,0,2265,0.0016254433,0,1
+train\non-infected\Image_resize_671  (490).jpg,Image_resize_671  (490).jpg,non-infected,0,2265,0.0016254433,0,1
+train\non-infected\Image_resize_671  (491).jpg,Image_resize_671  (491).jpg,non-infected,0,2265,0.0016254433,0,1
+train\non-infected\Image_resize_671  (496).jpg,Image_resize_671  (496).jpg,non-infected,0,2260,4.743945e-08,0,1
+train\non-infected\Image_resize_671  (50).jpg,Image_resize_671  (50).jpg,non-infected,0,2468,1.0826463e-06,0,1
+train\non-infected\Image_resize_671  (500).jpg,Image_resize_671  (500).jpg,non-infected,0,2260,4.743945e-08,0,1
+train\non-infected\Image_resize_671  (508).jpg,Image_resize_671  (508).jpg,non-infected,0,2254,4.911714e-05,0,1
+train\non-infected\Image_resize_671  (52).jpg,Image_resize_671  (52).jpg,non-infected,0,2460,0.00012456485,0,1
+train\non-infected\Image_resize_671  (520).jpg,Image_resize_671  (520).jpg,non-infected,0,2249,7.986103e-09,0,1
+train\non-infected\Image_resize_671  (527).jpg,Image_resize_671  (527).jpg,non-infected,0,2254,4.911714e-05,0,1
+train\non-infected\Image_resize_671  (53).jpg,Image_resize_671  (53).jpg,non-infected,0,2460,0.00012456485,0,1
+train\non-infected\Image_resize_671  (533).jpg,Image_resize_671  (533).jpg,non-infected,0,2247,5.0880285e-06,0,1
+train\non-infected\Image_resize_671  (534).jpg,Image_resize_671  (534).jpg,non-infected,0,2247,5.0880285e-06,0,1
+train\non-infected\Image_resize_671  (537).jpg,Image_resize_671  (537).jpg,non-infected,0,2247,5.0880285e-06,0,1
+train\non-infected\Image_resize_671  (538).jpg,Image_resize_671  (538).jpg,non-infected,0,2247,5.0880285e-06,0,1
+train\non-infected\Image_resize_671  (54).jpg,Image_resize_671  (54).jpg,non-infected,0,2461,7.2977404e-05,0,1
+train\non-infected\Image_resize_671  (540).jpg,Image_resize_671  (540).jpg,non-infected,0,2249,7.986103e-09,0,1
+train\non-infected\Image_resize_671  (554).jpg,Image_resize_671  (554).jpg,non-infected,0,2238,2.9154788e-07,0,1
+train\non-infected\Image_resize_671  (555).jpg,Image_resize_671  (555).jpg,non-infected,0,2238,2.9154788e-07,0,1
+train\non-infected\Image_resize_671  (558).jpg,Image_resize_671  (558).jpg,non-infected,0,2238,2.9154813e-07,0,1
+train\non-infected\Image_resize_671  (559).jpg,Image_resize_671  (559).jpg,non-infected,0,2238,2.9154788e-07,0,1
+train\non-infected\Image_resize_671  (573).jpg,Image_resize_671  (573).jpg,non-infected,0,2236,0.0025473225,0,1
+train\non-infected\Image_resize_671  (574).jpg,Image_resize_671  (574).jpg,non-infected,0,2236,0.0025473225,0,1
+train\non-infected\Image_resize_671  (577).jpg,Image_resize_671  (577).jpg,non-infected,0,2226,0.00071598723,0,1
+train\non-infected\Image_resize_671  (578).jpg,Image_resize_671  (578).jpg,non-infected,0,2226,0.00071598723,0,1
+train\non-infected\Image_resize_671  (587).jpg,Image_resize_671  (587).jpg,non-infected,0,2219,4.7474664e-06,0,1
+train\non-infected\Image_resize_671  (588).jpg,Image_resize_671  (588).jpg,non-infected,0,2219,4.7474664e-06,0,1
+train\non-infected\Image_resize_671  (605).jpg,Image_resize_671  (605).jpg,non-infected,0,2216,0.002326806,0,1
+train\non-infected\Image_resize_671  (606).jpg,Image_resize_671  (606).jpg,non-infected,0,2216,0.002326806,0,1
+train\non-infected\Image_resize_671  (611).jpg,Image_resize_671  (611).jpg,non-infected,0,2207,0.0020003812,0,1
+train\non-infected\Image_resize_671  (633).jpg,Image_resize_671  (633).jpg,non-infected,0,2207,0.0020003812,0,1
+train\non-infected\Image_resize_671  (642).jpg,Image_resize_671  (642).jpg,non-infected,0,2200,0.001124248,0,1
+train\non-infected\Image_resize_671  (643).jpg,Image_resize_671  (643).jpg,non-infected,0,2200,0.001124248,0,1
+train\non-infected\Image_resize_671  (667).jpg,Image_resize_671  (667).jpg,non-infected,0,2189,5.216015e-06,0,1
+train\non-infected\Image_resize_671  (668).jpg,Image_resize_671  (668).jpg,non-infected,0,2189,5.216015e-06,0,1
+train\non-infected\Image_resize_671  (67).jpg,Image_resize_671  (67).jpg,non-infected,0,2458,2.9852936e-06,0,1
+train\non-infected\Image_resize_671  (699).jpg,Image_resize_671  (699).jpg,non-infected,0,2169,0.00094379904,0,1
+train\non-infected\Image_resize_671  (700).jpg,Image_resize_671  (700).jpg,non-infected,0,2169,0.00094379904,0,1
+train\non-infected\Image_resize_671  (71).jpg,Image_resize_671  (71).jpg,non-infected,0,2458,2.9852936e-06,0,1
+train\non-infected\Image_resize_671  (712).jpg,Image_resize_671  (712).jpg,non-infected,0,2164,0.00013232473,0,1
+train\non-infected\Image_resize_671  (713).jpg,Image_resize_671  (713).jpg,non-infected,0,2164,0.00013232473,0,1
+train\non-infected\Image_resize_671  (719).jpg,Image_resize_671  (719).jpg,non-infected,0,2156,0.0015115399,0,1
+train\non-infected\Image_resize_671  (720).jpg,Image_resize_671  (720).jpg,non-infected,0,2156,0.0015115399,0,1
+train\non-infected\Image_resize_671  (728).jpg,Image_resize_671  (728).jpg,non-infected,0,2148,8.622967e-05,0,1
+train\non-infected\Image_resize_671  (729).jpg,Image_resize_671  (729).jpg,non-infected,0,2149,0.000114589995,0,1
+train\non-infected\Image_resize_671  (73).jpg,Image_resize_671  (73).jpg,non-infected,0,2460,0.00012456485,0,1
+train\non-infected\Image_resize_671  (730).jpg,Image_resize_671  (730).jpg,non-infected,0,2149,0.000114589995,0,1
+train\non-infected\Image_resize_671  (74).jpg,Image_resize_671  (74).jpg,non-infected,0,2460,0.00012456485,0,1
+train\non-infected\Image_resize_671  (75).jpg,Image_resize_671  (75).jpg,non-infected,0,2461,7.2977404e-05,0,1
+train\non-infected\Image_resize_671  (751).jpg,Image_resize_671  (751).jpg,non-infected,0,2148,8.622967e-05,0,1
+train\non-infected\Image_resize_671  (752).jpg,Image_resize_671  (752).jpg,non-infected,0,2136,0.0009346122,0,1
+train\non-infected\Image_resize_671  (753).jpg,Image_resize_671  (753).jpg,non-infected,0,2136,0.00093461265,0,1
+train\non-infected\Image_resize_671  (771).jpg,Image_resize_671  (771).jpg,non-infected,0,2133,2.6359255e-06,0,1
+train\non-infected\Image_resize_671  (772).jpg,Image_resize_671  (772).jpg,non-infected,0,2133,2.6359255e-06,0,1
+train\non-infected\Image_resize_671  (773).jpg,Image_resize_671  (773).jpg,non-infected,0,2134,0.00017832992,0,1
+train\non-infected\Image_resize_671  (774).jpg,Image_resize_671  (774).jpg,non-infected,0,2134,0.00017832992,0,1
+train\non-infected\Image_resize_671  (775).jpg,Image_resize_671  (775).jpg,non-infected,0,2135,0.005732376,0,1
+train\non-infected\Image_resize_671  (776).jpg,Image_resize_671  (776).jpg,non-infected,0,2135,0.005732376,0,1
+train\non-infected\Image_resize_671  (779).jpg,Image_resize_671  (779).jpg,non-infected,0,2126,0.0005029184,0,1
+train\non-infected\Image_resize_671  (780).jpg,Image_resize_671  (780).jpg,non-infected,0,2126,0.0005029184,0,1
+train\non-infected\Image_resize_671  (830).jpg,Image_resize_671  (830).jpg,non-infected,0,2104,8.7122484e-05,0,1
+train\non-infected\Image_resize_671  (831).jpg,Image_resize_671  (831).jpg,non-infected,0,2104,8.7122484e-05,0,1
+train\non-infected\Image_resize_671  (844).jpg,Image_resize_671  (844).jpg,non-infected,0,2099,0.0056372606,0,1
+train\non-infected\Image_resize_671  (845).jpg,Image_resize_671  (845).jpg,non-infected,0,2099,0.0056372606,0,1
+train\non-infected\Image_resize_671  (857).jpg,Image_resize_671  (857).jpg,non-infected,0,2094,5.557954e-05,0,1
+train\non-infected\Image_resize_671  (858).jpg,Image_resize_671  (858).jpg,non-infected,0,2094,5.557954e-05,0,1
+train\non-infected\Image_resize_671  (877).jpg,Image_resize_671  (877).jpg,non-infected,0,2081,0.0020705946,0,1
+train\non-infected\Image_resize_671  (878).jpg,Image_resize_671  (878).jpg,non-infected,0,2081,0.0020705946,0,1
+train\non-infected\Image_resize_671  (88).jpg,Image_resize_671  (88).jpg,non-infected,0,2448,7.0977694e-05,0,1
+train\non-infected\Image_resize_671  (907).jpg,Image_resize_671  (907).jpg,non-infected,0,2060,0.00013985223,0,1
+train\non-infected\Image_resize_671  (908).jpg,Image_resize_671  (908).jpg,non-infected,0,2060,0.00013985223,0,1
+train\non-infected\Image_resize_671  (91).jpg,Image_resize_671  (91).jpg,non-infected,0,2448,7.0977694e-05,0,1
+train\non-infected\Image_resize_671  (92).jpg,Image_resize_671  (92).jpg,non-infected,0,2448,7.0977694e-05,0,1
+train\non-infected\Image_resize_671  (926).jpg,Image_resize_671  (926).jpg,non-infected,0,2058,0.0004128843,0,1
+train\non-infected\Image_resize_671  (927).jpg,Image_resize_671  (927).jpg,non-infected,0,2058,0.0004128843,0,1
+train\non-infected\Image_resize_671  (939).jpg,Image_resize_671  (939).jpg,non-infected,0,2053,6.474464e-05,0,1
+train\non-infected\Image_resize_671  (940).jpg,Image_resize_671  (940).jpg,non-infected,0,2053,6.474464e-05,0,1
+train\non-infected\Image_resize_671  (947).jpg,Image_resize_671  (947).jpg,non-infected,0,2045,0.07435851,0,1
+train\non-infected\Image_resize_671  (948).jpg,Image_resize_671  (948).jpg,non-infected,0,2045,0.07435851,0,1
+train\non-infected\Image_resize_671  (969).jpg,Image_resize_671  (969).jpg,non-infected,0,2032,0.00078597997,0,1
+train\non-infected\Image_resize_671  (970).jpg,Image_resize_671  (970).jpg,non-infected,0,2032,0.00078597997,0,1
+train\non-infected\Image_resize_671  (978).jpg,Image_resize_671  (978).jpg,non-infected,0,2024,9.501189e-05,0,1
+train\non-infected\Image_resize_671  (979).jpg,Image_resize_671  (979).jpg,non-infected,0,2024,9.501189e-05,0,1
+train\non-infected\Image_resize_671  (993).jpg,Image_resize_671  (993).jpg,non-infected,0,2019,0.0012200413,0,1
+train\non-infected\Image_resize_671  (994).jpg,Image_resize_671  (994).jpg,non-infected,0,2019,0.0012200413,0,1
+train\non-infected\Image_resize_671  (999).jpg,Image_resize_671  (999).jpg,non-infected,0,2022,0.0013491538,0,1
+train\non-infected\Image_resize_689.jpg,Image_resize_689.jpg,non-infected,0,2495,9.782589e-05,0,1
+train\non-infected\Image_resize_692.jpg,Image_resize_692.jpg,non-infected,0,2497,0.0005393926,0,1
+train\non-infected\Image_resize_693.jpg,Image_resize_693.jpg,non-infected,0,2495,9.782589e-05,0,1
+train\non-infected\Image_resize_696.jpg,Image_resize_696.jpg,non-infected,0,2497,0.0005393926,0,1
+train\non-infected\Image_resize_713.jpg,Image_resize_713.jpg,non-infected,0,2504,0.0005747988,0,1
+train\non-infected\Image_resize_717.jpg,Image_resize_717.jpg,non-infected,0,2504,0.0005747988,0,1
+train\non-infected\Image_resize_745.jpg,Image_resize_745.jpg,non-infected,0,2516,0.0002415345,0,1
+train\non-infected\Image_resize_749.jpg,Image_resize_749.jpg,non-infected,0,2516,0.0002415345,0,1
+train\non-infected\Image_resize_778.jpg,Image_resize_778.jpg,non-infected,0,2529,1.7256221e-05,0,1
+train\non-infected\Image_resize_779.jpg,Image_resize_779.jpg,non-infected,0,2529,1.7256221e-05,0,1
+train\non-infected\Image_resize_782.jpg,Image_resize_782.jpg,non-infected,0,2529,1.7256221e-05,0,1
+train\non-infected\Image_resize_783.jpg,Image_resize_783.jpg,non-infected,0,2529,1.7256221e-05,0,1
+train\non-infected\Image_resize_786.jpg,Image_resize_786.jpg,non-infected,0,2532,0.000119410775,0,1
+train\non-infected\Image_resize_787.jpg,Image_resize_787.jpg,non-infected,0,2532,0.000119410775,0,1
+train\non-infected\Image_resize_790.jpg,Image_resize_790.jpg,non-infected,0,2532,0.000119410775,0,1
+train\non-infected\Image_resize_791.jpg,Image_resize_791.jpg,non-infected,0,2532,0.000119410775,0,1
+train\non-infected\Image_SetA013.jpg,Image_SetA013.jpg,non-infected,0,1731,0.040367316,0,1
+train\non-infected\Image_SetA014.jpg,Image_SetA014.jpg,non-infected,0,1731,0.040367316,0,1
+train\non-infected\Image_SetA015.jpg,Image_SetA015.jpg,non-infected,0,1732,4.046385e-06,0,1
+train\non-infected\Image_SetA016.jpg,Image_SetA016.jpg,non-infected,0,1732,4.046385e-06,0,1
+train\non-infected\Image_SetA037.jpg,Image_SetA037.jpg,non-infected,0,1743,0.00058840495,0,1
+train\non-infected\Image_SetA038.jpg,Image_SetA038.jpg,non-infected,0,1743,0.00058840495,0,1
+train\non-infected\Image_SetA045.jpg,Image_SetA045.jpg,non-infected,0,1747,0.0003186103,0,1
+train\non-infected\Image_SetA046.jpg,Image_SetA046.jpg,non-infected,0,1747,0.0003186103,0,1
+train\non-infected\Image_SetA047.jpg,Image_SetA047.jpg,non-infected,0,1748,0.046765693,0,1
+train\non-infected\Image_SetA048.jpg,Image_SetA048.jpg,non-infected,0,1748,0.046765693,0,1
+train\non-infected\Image_SetA051.jpg,Image_SetA051.jpg,non-infected,0,1750,0.0046873046,0,1
+train\non-infected\Image_SetA052.jpg,Image_SetA052.jpg,non-infected,0,1750,0.0046873046,0,1
+train\non-infected\Image_SetA055.jpg,Image_SetA055.jpg,non-infected,0,1752,0.00045739012,0,1
+train\non-infected\Image_SetA056.jpg,Image_SetA056.jpg,non-infected,0,1752,0.00045739012,0,1
+train\non-infected\Image_SetA057.jpg,Image_SetA057.jpg,non-infected,0,1753,0.00014053013,0,1
+train\non-infected\Image_SetA058.jpg,Image_SetA058.jpg,non-infected,0,1753,0.00014053013,0,1
+train\non-infected\Image_SetA083.jpg,Image_SetA083.jpg,non-infected,0,1766,0.00029407538,0,1
+train\non-infected\Image_SetA084.jpg,Image_SetA084.jpg,non-infected,0,1766,0.00029407538,0,1
+train\non-infected\Image_SetA103.jpg,Image_SetA103.jpg,non-infected,0,1789,0.0052670087,0,1
+train\non-infected\Image_SetA104.jpg,Image_SetA104.jpg,non-infected,0,1789,0.0052670087,0,1
+train\non-infected\Image_SetA105.jpg,Image_SetA105.jpg,non-infected,0,1790,9.751295e-05,0,1
+train\non-infected\Image_SetA106.jpg,Image_SetA106.jpg,non-infected,0,1790,9.751295e-05,0,1
+train\non-infected\Image_SetA131.jpg,Image_SetA131.jpg,non-infected,0,1803,3.8943173e-05,0,1
+train\non-infected\Image_SetA132.jpg,Image_SetA132.jpg,non-infected,0,1803,3.8943173e-05,0,1
+train\non-infected\Image_SetA135.jpg,Image_SetA135.jpg,non-infected,0,1805,0.00028102534,0,1
+train\non-infected\Image_SetA136.jpg,Image_SetA136.jpg,non-infected,0,1805,0.00028102534,0,1
+train\non-infected\Image_SetA143.jpg,Image_SetA143.jpg,non-infected,0,1809,0.00026643949,0,1
+train\non-infected\Image_SetA144.jpg,Image_SetA144.jpg,non-infected,0,1809,0.00026643949,0,1
+train\non-infected\Image_SetA145.jpg,Image_SetA145.jpg,non-infected,0,1810,5.0735878e-05,0,1
+train\non-infected\Image_SetA146.jpg,Image_SetA146.jpg,non-infected,0,1810,5.0735878e-05,0,1
+train\non-infected\Image_SetA165.jpg,Image_SetA165.jpg,non-infected,0,1820,9.303116e-05,0,1
+train\non-infected\Image_SetA166.jpg,Image_SetA166.jpg,non-infected,0,1820,9.303116e-05,0,1
+train\non-infected\Image_SetA187.jpg,Image_SetA187.jpg,non-infected,0,1831,0.0014226134,0,1
+train\non-infected\Image_SetA188.jpg,Image_SetA188.jpg,non-infected,0,1831,0.0014226134,0,1
+train\non-infected\Image_SetA223.jpg,Image_SetA223.jpg,non-infected,0,1849,0.033228863,0,1
+train\non-infected\Image_SetA224.jpg,Image_SetA224.jpg,non-infected,0,1849,0.033228863,0,1
+train\non-infected\Image_SetA229.jpg,Image_SetA229.jpg,non-infected,0,1852,0.0023583928,0,1
+train\non-infected\Image_SetA230.jpg,Image_SetA230.jpg,non-infected,0,1852,0.0023583928,0,1
+train\non-infected\Image_SetA231.jpg,Image_SetA231.jpg,non-infected,0,1853,2.336078e-05,0,1
+train\non-infected\Image_SetA232.jpg,Image_SetA232.jpg,non-infected,0,1853,2.336078e-05,0,1
+train\non-infected\Image_SetA263.jpg,Image_SetA263.jpg,non-infected,0,1869,0.000555483,0,1
+train\non-infected\Image_SetA264.jpg,Image_SetA264.jpg,non-infected,0,1869,0.000555483,0,1
+train\non-infected\Image_SetA271.jpg,Image_SetA271.jpg,non-infected,0,1873,0.060135663,0,1
+train\non-infected\Image_SetA272.jpg,Image_SetA272.jpg,non-infected,0,1873,0.060135663,0,1
+train\non-infected\Image_SetA295.jpg,Image_SetA295.jpg,non-infected,0,1885,0.0004371892,0,1
+train\non-infected\Image_SetA296.jpg,Image_SetA296.jpg,non-infected,0,1885,0.00043718945,0,1
+train\non-infected\Image_SetA299.jpg,Image_SetA299.jpg,non-infected,0,1887,6.0845305e-05,0,1
+train\non-infected\Image_SetA300.jpg,Image_SetA300.jpg,non-infected,0,1887,6.0845305e-05,0,1
+train\non-infected\Image_SetA301.jpg,Image_SetA301.jpg,non-infected,0,1888,0.0037911427,0,1
+train\non-infected\Image_SetA302.jpg,Image_SetA302.jpg,non-infected,0,1888,0.0037911427,0,1
+train\non-infected\Image_SetA303.jpg,Image_SetA303.jpg,non-infected,0,1889,0.0005074814,0,1
+train\non-infected\Image_SetA304.jpg,Image_SetA304.jpg,non-infected,0,1889,0.0005074814,0,1
+train\non-infected\Image_SetA323.jpg,Image_SetA323.jpg,non-infected,0,1899,0.0020838853,0,1
+train\non-infected\Image_SetA324.jpg,Image_SetA324.jpg,non-infected,0,1899,0.0020838853,0,1
+train\non-infected\Image_SetA347.jpg,Image_SetA347.jpg,non-infected,0,1911,5.9849845e-06,0,1
+train\non-infected\Image_SetA348.jpg,Image_SetA348.jpg,non-infected,0,1911,5.9849845e-06,0,1
+train\non-infected\Image_SetA367.jpg,Image_SetA367.jpg,non-infected,0,1921,1.3069248e-05,0,1
+train\non-infected\Image_SetA368.jpg,Image_SetA368.jpg,non-infected,0,1921,1.3069248e-05,0,1
+train\non-infected\Image_SetA387.jpg,Image_SetA387.jpg,non-infected,0,1931,7.471992e-05,0,1
+train\non-infected\Image_SetA388.jpg,Image_SetA388.jpg,non-infected,0,1931,7.471992e-05,0,1
+train\non-infected\Image_SetA411.jpg,Image_SetA411.jpg,non-infected,0,1943,0.011241681,0,1
+train\non-infected\Image_SetA412.jpg,Image_SetA412.jpg,non-infected,0,1943,0.011241681,0,1
+train\non-infected\Image_SetA445.jpg,Image_SetA445.jpg,non-infected,0,1960,0.0013444395,0,1
+train\non-infected\Image_SetA446.jpg,Image_SetA446.jpg,non-infected,0,1960,0.0013444395,0,1
+train\non-infected\Image_SetA457.jpg,Image_SetA457.jpg,non-infected,0,1966,2.8383151e-06,0,1
+train\non-infected\Image_SetA458.jpg,Image_SetA458.jpg,non-infected,0,1966,2.8383151e-06,0,1
+train\non-infected\Image_SetA477.jpg,Image_SetA477.jpg,non-infected,0,1976,5.3583477e-05,0,1
+train\non-infected\Image_SetA478.jpg,Image_SetA478.jpg,non-infected,0,1976,5.3583477e-05,0,1
+train\non-infected\Image_SetA485.jpg,Image_SetA485.jpg,non-infected,0,1980,0.000100752055,0,1
+train\non-infected\Image_SetA486.jpg,Image_SetA486.jpg,non-infected,0,1980,0.000100752055,0,1
+train\non-infected\Image_SetA529.jpg,Image_SetA529.jpg,non-infected,0,2002,0.10573591,0,1
+train\non-infected\Image_SetA530.jpg,Image_SetA530.jpg,non-infected,0,2002,0.10573591,0,1
+train\non-infected\Image_SetA563.jpg,Image_SetA563.jpg,non-infected,0,2019,0.0012200413,0,1
+train\non-infected\Image_SetA564.jpg,Image_SetA564.jpg,non-infected,0,2019,0.0012200413,0,1
+train\non-infected\Image_SetA569.jpg,Image_SetA569.jpg,non-infected,0,2022,0.0013491538,0,1
+train\non-infected\Image_SetA570.jpg,Image_SetA570.jpg,non-infected,0,2022,0.0013491538,0,1
+train\non-infected\Image_SetA573.jpg,Image_SetA573.jpg,non-infected,0,2024,9.501189e-05,0,1
+train\non-infected\Image_SetA574.jpg,Image_SetA574.jpg,non-infected,0,2024,9.501198e-05,0,1
+train\non-infected\Image_SetA589.jpg,Image_SetA589.jpg,non-infected,0,2032,0.00078597997,0,1
+train\non-infected\Image_SetA590.jpg,Image_SetA590.jpg,non-infected,0,2032,0.00078597997,0,1
+train\non-infected\Image_SetA615.jpg,Image_SetA615.jpg,non-infected,0,2045,0.07435851,0,1
+train\non-infected\Image_SetA616.jpg,Image_SetA616.jpg,non-infected,0,2045,0.07435851,0,1
+train\non-infected\Image_SetA631.jpg,Image_SetA631.jpg,non-infected,0,2053,6.474464e-05,0,1
+train\non-infected\Image_SetA632.jpg,Image_SetA632.jpg,non-infected,0,2053,6.474464e-05,0,1
+train\non-infected\Image_SetA641.jpg,Image_SetA641.jpg,non-infected,0,2058,0.0004128843,0,1
+train\non-infected\Image_SetA642.jpg,Image_SetA642.jpg,non-infected,0,2058,0.0004128843,0,1
+train\non-infected\Image_SetA645.jpg,Image_SetA645.jpg,non-infected,0,2060,0.00013985223,0,1
+train\non-infected\Image_SetA646.jpg,Image_SetA646.jpg,non-infected,0,2060,0.00013985223,0,1
+train\non-infected\Image_SetA687.jpg,Image_SetA687.jpg,non-infected,0,2081,0.0020705946,0,1
+train\non-infected\Image_SetA688.jpg,Image_SetA688.jpg,non-infected,0,2081,0.0020705946,0,1
+train\non-infected\Image_SetA713.jpg,Image_SetA713.jpg,non-infected,0,2094,5.557954e-05,0,1
+train\non-infected\Image_SetA714.jpg,Image_SetA714.jpg,non-infected,0,2094,5.557954e-05,0,1
+train\non-infected\Image_SetA723.jpg,Image_SetA723.jpg,non-infected,0,2099,0.0056372606,0,1
+train\non-infected\Image_SetA724.jpg,Image_SetA724.jpg,non-infected,0,2099,0.0056372606,0,1
+train\non-infected\Image_SetA733.jpg,Image_SetA733.jpg,non-infected,0,2104,8.7122484e-05,0,1
+train\non-infected\Image_SetA734.jpg,Image_SetA734.jpg,non-infected,0,2104,8.7122484e-05,0,1
+train\non-infected\Image_SetA777.jpg,Image_SetA777.jpg,non-infected,0,2126,0.0005029184,0,1
+train\non-infected\Image_SetA778.jpg,Image_SetA778.jpg,non-infected,0,2126,0.0005029184,0,1
+train\non-infected\Image_SetA791.jpg,Image_SetA791.jpg,non-infected,0,2133,2.6359255e-06,0,1
+train\non-infected\Image_SetA792.jpg,Image_SetA792.jpg,non-infected,0,2133,2.6359255e-06,0,1
+train\non-infected\Image_SetA793.jpg,Image_SetA793.jpg,non-infected,0,2134,0.00017832992,0,1
+train\non-infected\Image_SetA794.jpg,Image_SetA794.jpg,non-infected,0,2134,0.00017832992,0,1
+train\non-infected\Image_SetA795.jpg,Image_SetA795.jpg,non-infected,0,2135,0.005732376,0,1
+train\non-infected\Image_SetA796.jpg,Image_SetA796.jpg,non-infected,0,2135,0.005732376,0,1
+train\non-infected\Image_SetA797.jpg,Image_SetA797.jpg,non-infected,0,2136,0.0009346122,0,1
+train\non-infected\Image_SetA798.jpg,Image_SetA798.jpg,non-infected,0,2136,0.0009346122,0,1
+test\infected\image10000.jpg,image10000.jpg,infected,1,2537,0.99971324,1,1
+test\infected\image10001.jpg,image10001.jpg,infected,1,2538,0.9998531,1,1
+test\infected\image10004.jpg,image10004.jpg,infected,1,2541,0.99910605,1,1
+test\infected\image10008.jpg,image10008.jpg,infected,1,2545,0.9997747,1,1
+test\infected\image10011.jpg,image10011.jpg,infected,1,2548,0.9902379,1,1
+test\infected\image10012.jpg,image10012.jpg,infected,1,2549,0.9999133,1,1
+test\infected\image10024.jpg,image10024.jpg,infected,1,2561,0.9972422,1,1
+test\infected\image10029.jpg,image10029.jpg,infected,1,2566,0.99988353,1,1
+test\infected\image10030.jpg,image10030.jpg,infected,1,2567,0.9997444,1,1
+test\infected\image10031.jpg,image10031.jpg,infected,1,2568,0.9998223,1,1
+test\infected\image10037.jpg,image10037.jpg,infected,1,2574,0.9999394,1,1
+test\infected\image10048.jpg,image10048.jpg,infected,1,2585,0.9998744,1,1
+test\infected\image10067.jpg,image10067.jpg,infected,1,2604,0.99999046,1,1
+test\infected\image10070.jpg,image10070.jpg,infected,1,2607,0.99998295,1,1
+test\infected\image10075.jpg,image10075.jpg,infected,1,2612,0.99974126,1,1
+test\infected\image10082.jpg,image10082.jpg,infected,1,2619,0.9981217,1,1
+test\infected\image10083.jpg,image10083.jpg,infected,1,2620,0.99991673,1,1
+test\infected\image10091.jpg,image10091.jpg,infected,1,2628,0.9998306,1,1
+test\infected\image10092.jpg,image10092.jpg,infected,1,2629,0.99352354,1,1
+test\infected\image10095.jpg,image10095.jpg,infected,1,2632,0.99967813,1,1
+test\infected\image10109.jpg,image10109.jpg,infected,1,2646,0.9981958,1,1
+test\infected\image10111.jpg,image10111.jpg,infected,1,2648,0.9996801,1,1
+test\infected\image10116.jpg,image10116.jpg,infected,1,2653,0.9999715,1,1
+test\infected\image10126.jpg,image10126.jpg,infected,1,2663,0.9986816,1,1
+test\infected\image10130.jpg,image10130.jpg,infected,1,2667,0.9996158,1,1
+test\infected\image10141.jpg,image10141.jpg,infected,1,2678,0.99935114,1,1
+test\infected\image10149.jpg,image10149.jpg,infected,1,2686,0.9982818,1,1
+test\infected\image10153.jpg,image10153.jpg,infected,1,2690,0.99947184,1,1
+test\infected\image10168.jpg,image10168.jpg,infected,1,2705,0.99990726,1,1
+test\infected\image10175.jpg,image10175.jpg,infected,1,2712,0.99858814,1,1
+test\infected\image10189.jpg,image10189.jpg,infected,1,2726,0.99972963,1,1
+test\infected\image10194.jpg,image10194.jpg,infected,1,2731,0.99968517,1,1
+test\infected\image10199.jpg,image10199.jpg,infected,1,2736,0.9997573,1,1
+test\infected\image10205.jpg,image10205.jpg,infected,1,2742,0.99730283,1,1
+test\infected\image10212.jpg,image10212.jpg,infected,1,2749,0.98124266,1,1
+test\infected\image10213.jpg,image10213.jpg,infected,1,2750,0.9995644,1,1
+test\infected\image10216.jpg,image10216.jpg,infected,1,2753,0.978846,1,1
+test\infected\image10220.jpg,image10220.jpg,infected,1,2757,0.9998494,1,1
+test\infected\image10223.jpg,image10223.jpg,infected,1,2760,0.9998007,1,1
+test\infected\image10224.jpg,image10224.jpg,infected,1,2761,0.9993771,1,1
+test\infected\image10238.jpg,image10238.jpg,infected,1,2775,0.9994622,1,1
+test\infected\image10247.jpg,image10247.jpg,infected,1,2784,0.997819,1,1
+test\infected\image10252.jpg,image10252.jpg,infected,1,2789,0.66607344,1,1
+test\infected\image10253.jpg,image10253.jpg,infected,1,2790,0.9801638,1,1
+test\infected\image10279.jpg,image10279.jpg,infected,1,2816,0.8672324,1,1
+test\infected\image10289.jpg,image10289.jpg,infected,1,2826,0.99984777,1,1
+test\infected\image10297.jpg,image10297.jpg,infected,1,2834,0.99955374,1,1
+test\infected\image10304.jpg,image10304.jpg,infected,1,2841,0.9960244,1,1
+test\infected\image10314.jpg,image10314.jpg,infected,1,2851,0.9993723,1,1
+test\infected\image10317.jpg,image10317.jpg,infected,1,2854,0.999489,1,1
+test\infected\image10319.jpg,image10319.jpg,infected,1,2856,0.9999836,1,1
+test\infected\image10320.jpg,image10320.jpg,infected,1,2857,0.9992956,1,1
+test\infected\image10321.jpg,image10321.jpg,infected,1,2858,0.99961865,1,1
+test\infected\image10329.jpg,image10329.jpg,infected,1,2866,0.9999058,1,1
+test\infected\image10331.jpg,image10331.jpg,infected,1,2868,0.99990267,1,1
+test\infected\image10332.jpg,image10332.jpg,infected,1,2869,0.9995607,1,1
+test\infected\image10337.jpg,image10337.jpg,infected,1,2874,0.99793065,1,1
+test\infected\image10346.jpg,image10346.jpg,infected,1,2883,0.9999847,1,1
+test\infected\image10348.jpg,image10348.jpg,infected,1,2885,0.9973596,1,1
+test\infected\image10359.jpg,image10359.jpg,infected,1,2896,0.99993056,1,1
+test\infected\image10362.jpg,image10362.jpg,infected,1,2899,0.9990716,1,1
+test\infected\image10366.jpg,image10366.jpg,infected,1,2903,0.9989162,1,1
+test\infected\image10368.jpg,image10368.jpg,infected,1,2905,0.99983394,1,1
+test\infected\image10373.jpg,image10373.jpg,infected,1,2910,0.99854606,1,1
+test\infected\image10377.jpg,image10377.jpg,infected,1,2914,0.99735194,1,1
+test\infected\image10385.jpg,image10385.jpg,infected,1,2922,0.9996925,1,1
+test\infected\image10386.jpg,image10386.jpg,infected,1,2923,0.9983713,1,1
+test\infected\image10404.jpg,image10404.jpg,infected,1,2941,0.9998115,1,1
+test\infected\image10410.jpg,image10410.jpg,infected,1,2947,0.9972048,1,1
+test\infected\image10421.jpg,image10421.jpg,infected,1,2958,0.99953306,1,1
+test\infected\image10423.jpg,image10423.jpg,infected,1,2960,0.999641,1,1
+test\infected\image10436.jpg,image10436.jpg,infected,1,2973,0.99960697,1,1
+test\infected\image10438.jpg,image10438.jpg,infected,1,2975,0.10038759,0,0
+test\infected\image10439.jpg,image10439.jpg,infected,1,2976,0.8638944,1,1
+test\infected\image10446.jpg,image10446.jpg,infected,1,2983,0.41189247,0,0
+test\infected\image10467.jpg,image10467.jpg,infected,1,3004,0.3483604,0,0
+test\infected\image10481.jpg,image10481.jpg,infected,1,3018,0.48998,0,0
+test\infected\image10485.jpg,image10485.jpg,infected,1,3022,0.7299928,1,1
+test\infected\image10495.jpg,image10495.jpg,infected,1,3032,0.53634983,1,1
+test\infected\image10499.jpg,image10499.jpg,infected,1,3036,0.27843425,0,0
+test\infected\image10510.jpg,image10510.jpg,infected,1,3047,0.2826355,0,0
+test\infected\image10517.jpg,image10517.jpg,infected,1,3054,0.8681039,1,1
+test\infected\image10520.jpg,image10520.jpg,infected,1,752,0.62814957,1,1
+test\infected\image10529.jpg,image10529.jpg,infected,1,3066,0.7751047,1,1
+test\infected\image10538.jpg,image10538.jpg,infected,1,3075,0.073308244,0,0
+test\infected\image10545.jpg,image10545.jpg,infected,1,3082,0.30217326,0,0
+test\infected\image10549.jpg,image10549.jpg,infected,1,3086,0.10269572,0,0
+test\infected\image10563.jpg,image10563.jpg,infected,1,364,0.8499808,1,1
+test\infected\image10567.jpg,image10567.jpg,infected,1,3103,0.85224277,1,1
+test\infected\image10584.jpg,image10584.jpg,infected,1,3120,0.89840937,1,1
+test\infected\image10587.jpg,image10587.jpg,infected,1,3123,0.17497742,0,0
+test\infected\image10598.jpg,image10598.jpg,infected,1,3134,0.814768,1,1
+test\infected\image10623.jpg,image10623.jpg,infected,1,3158,0.8891049,1,1
+test\infected\image10634.jpg,image10634.jpg,infected,1,664,0.8389944,1,1
+test\infected\image10639.jpg,image10639.jpg,infected,1,704,0.6063147,1,1
+test\infected\image10640.jpg,image10640.jpg,infected,1,3175,0.92537534,1,1
+test\infected\image10650.jpg,image10650.jpg,infected,1,3185,0.6964521,1,1
+test\infected\image10654.jpg,image10654.jpg,infected,1,3189,0.18341412,0,0
+test\infected\image10663.jpg,image10663.jpg,infected,1,3198,0.9409973,1,1
+test\infected\image10670.jpg,image10670.jpg,infected,1,3205,0.90946776,1,1
+test\infected\image10688.jpg,image10688.jpg,infected,1,3223,0.9472053,1,1
+test\infected\image10697.jpg,image10697.jpg,infected,1,704,0.5417792,1,1
+test\infected\image10699.jpg,image10699.jpg,infected,1,405,0.8877119,1,1
+test\infected\image10707.jpg,image10707.jpg,infected,1,3240,0.859842,1,1
+test\infected\image10710.jpg,image10710.jpg,infected,1,3243,0.7613936,1,1
+test\infected\image10717.jpg,image10717.jpg,infected,1,427,0.7532638,1,1
+test\infected\image10722.jpg,image10722.jpg,infected,1,664,0.8902455,1,1
+test\infected\image10723.jpg,image10723.jpg,infected,1,3255,0.5950356,1,1
+test\infected\image10743.jpg,image10743.jpg,infected,1,3272,0.46692976,0,0
+test\infected\image10755.jpg,image10755.jpg,infected,1,461,0.95780265,1,1
+test\infected\image10758.jpg,image10758.jpg,infected,1,3286,0.9101181,1,1
+test\infected\image10761.jpg,image10761.jpg,infected,1,3289,0.18950967,0,0
+test\infected\image10764.jpg,image10764.jpg,infected,1,469,0.9645083,1,1
+test\infected\image10766.jpg,image10766.jpg,infected,1,471,0.85694724,1,1
+test\infected\image10779.jpg,image10779.jpg,infected,1,3306,0.697205,1,1
+test\infected\image10788.jpg,image10788.jpg,infected,1,410,0.82833403,1,1
+test\infected\image10808.jpg,image10808.jpg,infected,1,704,0.36282346,0,0
+test\infected\image10815.jpg,image10815.jpg,infected,1,3342,0.0001571176,0,0
+test\infected\image10819.jpg,image10819.jpg,infected,1,3346,0.83625686,1,1
+test\infected\image10824.jpg,image10824.jpg,infected,1,495,0.6587107,1,1
+test\infected\image10828.jpg,image10828.jpg,infected,1,689,0.80831826,1,1
+test\infected\image10833.jpg,image10833.jpg,infected,1,3360,0.98288244,1,1
+test\infected\image10837.jpg,image10837.jpg,infected,1,3364,0.22000143,0,0
+test\infected\image10842.jpg,image10842.jpg,infected,1,3369,0.91073406,1,1
+test\infected\image10851.jpg,image10851.jpg,infected,1,505,0.91794205,1,1
+test\infected\image10855.jpg,image10855.jpg,infected,1,3382,0.80478555,1,1
+test\infected\image10860.jpg,image10860.jpg,infected,1,3387,0.9858338,1,1
+test\infected\image10875.jpg,image10875.jpg,infected,1,3402,0.7853228,1,1
+test\infected\image10881.jpg,image10881.jpg,infected,1,3408,0.85830766,1,1
+test\infected\image10888.jpg,image10888.jpg,infected,1,441,0.55175054,1,1
+test\infected\image10903.jpg,image10903.jpg,infected,1,3198,0.9612531,1,1
+test\infected\image10904.jpg,image10904.jpg,infected,1,522,0.94168437,1,1
+test\infected\image10906.jpg,image10906.jpg,infected,1,3432,0.54961324,1,1
+test\infected\image10910.jpg,image10910.jpg,infected,1,527,0.942315,1,1
+test\infected\image10922.jpg,image10922.jpg,infected,1,3446,0.66841775,1,1
+test\infected\image10934.jpg,image10934.jpg,infected,1,3456,0.80574405,1,1
+test\infected\image10940.jpg,image10940.jpg,infected,1,3272,0.46692976,0,0
+test\infected\image10952.jpg,image10952.jpg,infected,1,461,0.95780265,1,1
+test\infected\image10955.jpg,image10955.jpg,infected,1,3286,0.9101181,1,1
+test\infected\image10958.jpg,image10958.jpg,infected,1,3289,0.18950967,0,0
+test\infected\image10961.jpg,image10961.jpg,infected,1,469,0.9645083,1,1
+test\infected\image10963.jpg,image10963.jpg,infected,1,471,0.85694724,1,1
+test\infected\image10976.jpg,image10976.jpg,infected,1,3306,0.697205,1,1
+test\infected\image10985.jpg,image10985.jpg,infected,1,410,0.82833403,1,1
+test\infected\image11005.jpg,image11005.jpg,infected,1,704,0.36282346,0,0
+test\infected\image11012.jpg,image11012.jpg,infected,1,3342,0.0001571176,0,0
+test\infected\image11016.jpg,image11016.jpg,infected,1,3346,0.83625686,1,1
+test\infected\image11021.jpg,image11021.jpg,infected,1,495,0.6587107,1,1
+test\infected\image11025.jpg,image11025.jpg,infected,1,689,0.80831826,1,1
+test\infected\image11030.jpg,image11030.jpg,infected,1,3360,0.98288244,1,1
+test\infected\image11034.jpg,image11034.jpg,infected,1,3364,0.22000143,0,0
+test\infected\image11039.jpg,image11039.jpg,infected,1,3369,0.91073406,1,1
+test\infected\image11048.jpg,image11048.jpg,infected,1,505,0.91794205,1,1
+test\infected\image11052.jpg,image11052.jpg,infected,1,3382,0.80478555,1,1
+test\infected\image11057.jpg,image11057.jpg,infected,1,3387,0.9858338,1,1
+test\infected\image11072.jpg,image11072.jpg,infected,1,3402,0.7853228,1,1
+test\infected\image11078.jpg,image11078.jpg,infected,1,3408,0.85830766,1,1
+test\infected\image11085.jpg,image11085.jpg,infected,1,441,0.55175054,1,1
+test\infected\image11104.jpg,image11104.jpg,infected,1,3198,0.9612531,1,1
+test\infected\image11105.jpg,image11105.jpg,infected,1,522,0.9416844,1,1
+test\infected\image11107.jpg,image11107.jpg,infected,1,3432,0.54961324,1,1
+test\infected\image11111.jpg,image11111.jpg,infected,1,527,0.942315,1,1
+test\infected\image11123.jpg,image11123.jpg,infected,1,3446,0.66841775,1,1
+test\infected\image11136.jpg,image11136.jpg,infected,1,3456,0.8057441,1,1
+test\infected\image11160.jpg,image11160.jpg,infected,1,410,0.88078076,1,1
+test\infected\image11163.jpg,image11163.jpg,infected,1,775,0.7933183,1,1
+test\infected\image11168.jpg,image11168.jpg,infected,1,664,0.88578486,1,1
+test\infected\image11173.jpg,image11173.jpg,infected,1,573,0.7112331,1,1
+test\infected\image11175.jpg,image11175.jpg,infected,1,574,0.9839093,1,1
+test\infected\image11176.jpg,image11176.jpg,infected,1,3360,0.9863428,1,1
+test\infected\image11191.jpg,image11191.jpg,infected,1,3511,0.97784066,1,1
+test\infected\image11193.jpg,image11193.jpg,infected,1,3513,0.9035121,1,1
+test\infected\image11195.jpg,image11195.jpg,infected,1,3515,0.6758831,1,1
+test\infected\image11201.jpg,image11201.jpg,infected,1,581,0.90971583,1,1
+test\infected\image11203.jpg,image11203.jpg,infected,1,3523,0.9275328,1,1
+test\infected\image11207.jpg,image11207.jpg,infected,1,3527,0.3617532,0,0
+test\infected\image11208.jpg,image11208.jpg,infected,1,3528,0.29417488,0,0
+test\infected\image11210.jpg,image11210.jpg,infected,1,689,0.6499211,1,1
+test\infected\image11221.jpg,image11221.jpg,infected,1,689,0.83332115,1,1
+test\infected\image11228.jpg,image11228.jpg,infected,1,3547,0.62445307,1,1
+test\infected\image11230.jpg,image11230.jpg,infected,1,689,0.8062748,1,1
+test\infected\image11233.jpg,image11233.jpg,infected,1,598,0.77670324,1,1
+test\infected\image11245.jpg,image11245.jpg,infected,1,3564,0.96668565,1,1
+test\infected\image11257.jpg,image11257.jpg,infected,1,689,0.7538787,1,1
+test\infected\image11262.jpg,image11262.jpg,infected,1,612,0.94924295,1,1
+test\infected\image11267.jpg,image11267.jpg,infected,1,3585,0.9636597,1,1
+test\infected\image11279.jpg,image11279.jpg,infected,1,3596,0.8665171,1,1
+test\infected\image11282.jpg,image11282.jpg,infected,1,2854,0.99968404,1,1
+test\infected\image11289.jpg,image11289.jpg,infected,1,689,0.7639246,1,1
+test\infected\image11292.jpg,image11292.jpg,infected,1,574,0.985718,1,1
+test\infected\image11306.jpg,image11306.jpg,infected,1,636,0.94422185,1,1
+test\infected\image11314.jpg,image11314.jpg,infected,1,3628,0.8802942,1,1
+test\infected\image11322.jpg,image11322.jpg,infected,1,689,0.88442236,1,1
+test\infected\image11334.jpg,image11334.jpg,infected,1,689,0.67797005,1,1
+test\infected\image11336.jpg,image11336.jpg,infected,1,3175,0.93591464,1,1
+test\infected\image11338.jpg,image11338.jpg,infected,1,3652,0.22231176,0,0
+test\infected\image11348.jpg,image11348.jpg,infected,1,689,0.8383277,1,1
+test\infected\image11353.jpg,image11353.jpg,infected,1,663,0.93279153,1,1
+test\infected\image11354.jpg,image11354.jpg,infected,1,664,0.908324,1,1
+test\infected\image11355.jpg,image11355.jpg,infected,1,665,0.23285183,0,0
+test\infected\image11358.jpg,image11358.jpg,infected,1,668,0.97355175,1,1
+test\infected\image11361.jpg,image11361.jpg,infected,1,3672,0.9363565,1,1
+test\infected\image11364.jpg,image11364.jpg,infected,1,689,0.78158885,1,1
+test\infected\image11370.jpg,image11370.jpg,infected,1,689,0.735631,1,1
+test\infected\image11373.jpg,image11373.jpg,infected,1,678,0.89652795,1,1
+test\infected\image11378.jpg,image11378.jpg,infected,1,3688,0.6641265,1,1
+test\infected\image11391.jpg,image11391.jpg,infected,1,3688,0.5516697,1,1
+test\infected\image11394.jpg,image11394.jpg,infected,1,3703,0.7959348,1,1
+test\infected\image11412.jpg,image11412.jpg,infected,1,3721,0.94526935,1,1
+test\infected\image11413.jpg,image11413.jpg,infected,1,689,0.45582062,0,0
+test\infected\image11416.jpg,image11416.jpg,infected,1,689,0.6492503,1,1
+test\infected\image11417.jpg,image11417.jpg,infected,1,705,0.63465005,1,1
+test\infected\image11420.jpg,image11420.jpg,infected,1,3729,0.9612671,1,1
+test\infected\image11425.jpg,image11425.jpg,infected,1,689,0.8187837,1,1
+test\infected\image11426.jpg,image11426.jpg,infected,1,713,0.8376559,1,1
+test\infected\image11431.jpg,image11431.jpg,infected,1,3739,0.9644179,1,1
+test\infected\image11435.jpg,image11435.jpg,infected,1,720,0.856649,1,1
+test\infected\image11445.jpg,image11445.jpg,infected,1,668,0.98505324,1,1
+test\infected\image11446.jpg,image11446.jpg,infected,1,3175,0.90072745,1,1
+test\infected\image11450.jpg,image11450.jpg,infected,1,689,0.66046226,1,1
+test\infected\image11458.jpg,image11458.jpg,infected,1,3729,0.91109407,1,1
+test\infected\image11461.jpg,image11461.jpg,infected,1,3768,0.047658607,0,0
+test\infected\image11463.jpg,image11463.jpg,infected,1,689,0.82010484,1,1
+test\infected\image11464.jpg,image11464.jpg,infected,1,745,0.6129723,1,1
+test\infected\image11472.jpg,image11472.jpg,infected,1,3779,0.97066355,1,1
+test\infected\image11474.jpg,image11474.jpg,infected,1,3240,0.89635366,1,1
+test\infected\image11477.jpg,image11477.jpg,infected,1,758,0.71480733,1,1
+test\infected\image11490.jpg,image11490.jpg,infected,1,664,0.9557442,1,1
+test\infected\image11500.jpg,image11500.jpg,infected,1,3672,0.93793184,1,1
+test\infected\image11502.jpg,image11502.jpg,infected,1,782,0.9618946,1,1
+test\infected\image11522.jpg,image11522.jpg,infected,1,801,0.8946395,1,1
+test\infected\image11525.jpg,image11525.jpg,infected,1,689,0.80752826,1,1
+test\infected\image11540.jpg,image11540.jpg,infected,1,3833,1.0,1,1
+test\infected\image11547.jpg,image11547.jpg,infected,1,3838,1.0,1,1
+test\infected\image11573.jpg,image11573.jpg,infected,1,3857,0.9999997,1,1
+test\infected\image11586.jpg,image11586.jpg,infected,1,3869,0.99999946,1,1
+test\infected\image11594.jpg,image11594.jpg,infected,1,3875,0.9999992,1,1
+test\infected\image11612.jpg,image11612.jpg,infected,1,3890,1.0,1,1
+test\infected\image11617.jpg,image11617.jpg,infected,1,1108,1.0,1,1
+test\infected\image11626.jpg,image11626.jpg,infected,1,121,0.9999996,1,1
+test\infected\image11640.jpg,image11640.jpg,infected,1,3913,0.99999964,1,1
+test\infected\image11649.jpg,image11649.jpg,infected,1,3922,0.9999997,1,1
+test\infected\image11652.jpg,image11652.jpg,infected,1,3925,0.9999999,1,1
+test\infected\image11683.jpg,image11683.jpg,infected,1,3942,0.99999994,1,1
+test\infected\image11693.jpg,image11693.jpg,infected,1,3948,1.0,1,1
+test\infected\image11756.jpg,image11756.jpg,infected,1,254,1.0,1,1
+test\infected\image11763.jpg,image11763.jpg,infected,1,3961,0.99999976,1,1
+test\infected\image11784.jpg,image11784.jpg,infected,1,3975,1.0,1,1
+test\infected\image11789.jpg,image11789.jpg,infected,1,3978,1.0,1,1
+test\infected\image11799.jpg,image11799.jpg,infected,1,285,0.999997,1,1
+test\infected\image11802.jpg,image11802.jpg,infected,1,3987,0.9999999,1,1
+test\non-infected\Image_SetA1007.jpg,Image_SetA1007.jpg,non-infected,0,1779,0.45356163,0,1
+test\non-infected\Image_SetA1008.jpg,Image_SetA1008.jpg,non-infected,0,1779,0.45356163,0,1
+test\non-infected\Image_SetA1011.jpg,Image_SetA1011.jpg,non-infected,0,1782,0.0046493164,0,1
+test\non-infected\Image_SetA1012.jpg,Image_SetA1012.jpg,non-infected,0,1782,0.0046493164,0,1
+test\non-infected\Image_SetA821.jpg,Image_SetA821.jpg,non-infected,0,2148,8.622967e-05,0,1
+test\non-infected\Image_SetA822.jpg,Image_SetA822.jpg,non-infected,0,2148,8.622967e-05,0,1
+test\non-infected\Image_SetA823.jpg,Image_SetA823.jpg,non-infected,0,2149,0.000114589995,0,1
+test\non-infected\Image_SetA824.jpg,Image_SetA824.jpg,non-infected,0,2149,0.000114589995,0,1
+test\non-infected\Image_SetA837.jpg,Image_SetA837.jpg,non-infected,0,2156,0.0015115385,0,1
+test\non-infected\Image_SetA838.jpg,Image_SetA838.jpg,non-infected,0,2156,0.0015115399,0,1
+test\non-infected\Image_SetA853.jpg,Image_SetA853.jpg,non-infected,0,2164,0.00013232473,0,1
+test\non-infected\Image_SetA854.jpg,Image_SetA854.jpg,non-infected,0,2164,0.00013232473,0,1
+test\non-infected\Image_SetA863.jpg,Image_SetA863.jpg,non-infected,0,2169,0.00094379904,0,1
+test\non-infected\Image_SetA864.jpg,Image_SetA864.jpg,non-infected,0,2169,0.00094379904,0,1
+test\non-infected\Image_SetA903.jpg,Image_SetA903.jpg,non-infected,0,2189,5.216015e-06,0,1
+test\non-infected\Image_SetA904.jpg,Image_SetA904.jpg,non-infected,0,2189,5.216015e-06,0,1
+test\non-infected\Image_SetA925.jpg,Image_SetA925.jpg,non-infected,0,2200,0.001124248,0,1
+test\non-infected\Image_SetA926.jpg,Image_SetA926.jpg,non-infected,0,2200,0.001124248,0,1
+test\non-infected\Image_SetA939.jpg,Image_SetA939.jpg,non-infected,0,2207,0.0020003812,0,1
+test\non-infected\Image_SetA940.jpg,Image_SetA940.jpg,non-infected,0,2207,0.0020003812,0,1
+test\non-infected\Image_SetA957.jpg,Image_SetA957.jpg,non-infected,0,2216,0.002326806,0,1
+test\non-infected\Image_SetA958.jpg,Image_SetA958.jpg,non-infected,0,2216,0.002326806,0,1
+test\non-infected\Image_SetA963.jpg,Image_SetA963.jpg,non-infected,0,2219,4.7474664e-06,0,1
+test\non-infected\Image_SetA964.jpg,Image_SetA964.jpg,non-infected,0,2219,4.7474664e-06,0,1
+test\non-infected\Image_SetA977.jpg,Image_SetA977.jpg,non-infected,0,2226,0.00071598723,0,1
+test\non-infected\Image_SetA978.jpg,Image_SetA978.jpg,non-infected,0,2226,0.00071598723,0,1
+test\non-infected\Image_SetA997.jpg,Image_SetA997.jpg,non-infected,0,2236,0.0025473225,0,1
+test\non-infected\Image_SetA998.jpg,Image_SetA998.jpg,non-infected,0,2236,0.0025473225,0,1
+test\non-infected\Image_SetB013.jpg,Image_SetB013.jpg,non-infected,0,1731,0.040367316,0,1
+test\non-infected\Image_SetB014.jpg,Image_SetB014.jpg,non-infected,0,1731,0.040367316,0,1
+test\non-infected\Image_SetB015.jpg,Image_SetB015.jpg,non-infected,0,1732,4.046385e-06,0,1
+test\non-infected\Image_SetB016.jpg,Image_SetB016.jpg,non-infected,0,1732,4.046385e-06,0,1
+test\non-infected\Image_SetB037.jpg,Image_SetB037.jpg,non-infected,0,1743,0.00058840495,0,1
+test\non-infected\Image_SetB038.jpg,Image_SetB038.jpg,non-infected,0,1743,0.00058840495,0,1
+test\non-infected\Image_SetB045.jpg,Image_SetB045.jpg,non-infected,0,1747,0.0003186103,0,1
+test\non-infected\Image_SetB046.jpg,Image_SetB046.jpg,non-infected,0,1747,0.0003186103,0,1
+test\non-infected\Image_SetB047.jpg,Image_SetB047.jpg,non-infected,0,1748,0.046765693,0,1
+test\non-infected\Image_SetB048.jpg,Image_SetB048.jpg,non-infected,0,1748,0.046765693,0,1
+test\non-infected\Image_SetB051.jpg,Image_SetB051.jpg,non-infected,0,1750,0.0046873046,0,1
+test\non-infected\Image_SetB052.jpg,Image_SetB052.jpg,non-infected,0,1750,0.0046873046,0,1
+test\non-infected\Image_SetB055.jpg,Image_SetB055.jpg,non-infected,0,1752,0.00045739012,0,1
+test\non-infected\Image_SetB056.jpg,Image_SetB056.jpg,non-infected,0,1752,0.00045739012,0,1
+test\non-infected\Image_SetB057.jpg,Image_SetB057.jpg,non-infected,0,1753,0.00014053013,0,1
+test\non-infected\Image_SetB058.jpg,Image_SetB058.jpg,non-infected,0,1753,0.00014053013,0,1
+test\non-infected\Image_SetB083.jpg,Image_SetB083.jpg,non-infected,0,1766,0.00029407538,0,1
+test\non-infected\Image_SetB084.jpg,Image_SetB084.jpg,non-infected,0,1766,0.00029407538,0,1
+test\non-infected\Image_SetB1007.jpg,Image_SetB1007.jpg,non-infected,0,1779,0.45356163,0,1
+test\non-infected\Image_SetB1008.jpg,Image_SetB1008.jpg,non-infected,0,1779,0.45356163,0,1
+test\non-infected\Image_SetB1011.jpg,Image_SetB1011.jpg,non-infected,0,1782,0.0046493164,0,1
+test\non-infected\Image_SetB1012.jpg,Image_SetB1012.jpg,non-infected,0,1782,0.0046493164,0,1
+test\non-infected\Image_SetB103.jpg,Image_SetB103.jpg,non-infected,0,1789,0.0052670087,0,1
+test\non-infected\Image_SetB104.jpg,Image_SetB104.jpg,non-infected,0,1789,0.0052670087,0,1
+test\non-infected\Image_SetB105.jpg,Image_SetB105.jpg,non-infected,0,1790,9.751295e-05,0,1
+test\non-infected\Image_SetB106.jpg,Image_SetB106.jpg,non-infected,0,1790,9.751295e-05,0,1
+test\non-infected\Image_SetB131.jpg,Image_SetB131.jpg,non-infected,0,1803,3.8943173e-05,0,1
+test\non-infected\Image_SetB132.jpg,Image_SetB132.jpg,non-infected,0,1803,3.8943173e-05,0,1
+test\non-infected\Image_SetB135.jpg,Image_SetB135.jpg,non-infected,0,1805,0.00028102534,0,1
+test\non-infected\Image_SetB136.jpg,Image_SetB136.jpg,non-infected,0,1805,0.00028102534,0,1
+test\non-infected\Image_SetB143.jpg,Image_SetB143.jpg,non-infected,0,1809,0.00026643949,0,1
+test\non-infected\Image_SetB144.jpg,Image_SetB144.jpg,non-infected,0,1809,0.00026643949,0,1
+test\non-infected\Image_SetB145.jpg,Image_SetB145.jpg,non-infected,0,1810,5.0735878e-05,0,1
+test\non-infected\Image_SetB146.jpg,Image_SetB146.jpg,non-infected,0,1810,5.0735878e-05,0,1
+test\non-infected\Image_SetB165.jpg,Image_SetB165.jpg,non-infected,0,1820,9.303116e-05,0,1
+test\non-infected\Image_SetB166.jpg,Image_SetB166.jpg,non-infected,0,1820,9.303116e-05,0,1
+test\non-infected\Image_SetB187.jpg,Image_SetB187.jpg,non-infected,0,1831,0.0014226134,0,1
+test\non-infected\Image_SetB188.jpg,Image_SetB188.jpg,non-infected,0,1831,0.0014226134,0,1
+test\non-infected\Image_SetB223.jpg,Image_SetB223.jpg,non-infected,0,1849,0.033228863,0,1
+test\non-infected\Image_SetB224.jpg,Image_SetB224.jpg,non-infected,0,1849,0.033228863,0,1
+test\non-infected\Image_SetB229.jpg,Image_SetB229.jpg,non-infected,0,1852,0.0023583928,0,1
+test\non-infected\Image_SetB230.jpg,Image_SetB230.jpg,non-infected,0,1852,0.0023583928,0,1
+test\non-infected\Image_SetB231.jpg,Image_SetB231.jpg,non-infected,0,1853,2.336078e-05,0,1
+test\non-infected\Image_SetB232.jpg,Image_SetB232.jpg,non-infected,0,1853,2.336078e-05,0,1
+test\non-infected\Image_SetB263.jpg,Image_SetB263.jpg,non-infected,0,1869,0.0005554832,0,1
+test\non-infected\Image_SetB264.jpg,Image_SetB264.jpg,non-infected,0,1869,0.000555483,0,1
+test\non-infected\Image_SetB271.jpg,Image_SetB271.jpg,non-infected,0,1873,0.060135663,0,1
+test\non-infected\Image_SetB272.jpg,Image_SetB272.jpg,non-infected,0,1873,0.060135663,0,1
+test\non-infected\Image_SetB295.jpg,Image_SetB295.jpg,non-infected,0,1885,0.0004371892,0,1
+test\non-infected\Image_SetB296.jpg,Image_SetB296.jpg,non-infected,0,1885,0.0004371892,0,1
+test\non-infected\Image_SetB299.jpg,Image_SetB299.jpg,non-infected,0,1887,6.0845305e-05,0,1
+test\non-infected\Image_SetB300.jpg,Image_SetB300.jpg,non-infected,0,1887,6.0845305e-05,0,1
+test\non-infected\Image_SetB301.jpg,Image_SetB301.jpg,non-infected,0,1888,0.0037911427,0,1
+test\non-infected\Image_SetB302.jpg,Image_SetB302.jpg,non-infected,0,1888,0.0037911427,0,1
+test\non-infected\Image_SetB303.jpg,Image_SetB303.jpg,non-infected,0,1889,0.0005074814,0,1
+test\non-infected\Image_SetB304.jpg,Image_SetB304.jpg,non-infected,0,1889,0.0005074814,0,1
+test\non-infected\Image_SetB323.jpg,Image_SetB323.jpg,non-infected,0,1899,0.0020838853,0,1
+test\non-infected\Image_SetB324.jpg,Image_SetB324.jpg,non-infected,0,1899,0.0020838853,0,1
+test\non-infected\Image_SetB347.jpg,Image_SetB347.jpg,non-infected,0,1911,5.9849845e-06,0,1
+test\non-infected\Image_SetB348.jpg,Image_SetB348.jpg,non-infected,0,1911,5.9849845e-06,0,1
+test\non-infected\Image_SetB367.jpg,Image_SetB367.jpg,non-infected,0,1921,1.3069248e-05,0,1
+test\non-infected\Image_SetB368.jpg,Image_SetB368.jpg,non-infected,0,1921,1.3069248e-05,0,1
+test\non-infected\Image_SetB387.jpg,Image_SetB387.jpg,non-infected,0,1931,7.471992e-05,0,1
+test\non-infected\Image_SetB388.jpg,Image_SetB388.jpg,non-infected,0,1931,7.471992e-05,0,1
+test\non-infected\Image_SetB411.jpg,Image_SetB411.jpg,non-infected,0,1943,0.011241681,0,1
+test\non-infected\Image_SetB412.jpg,Image_SetB412.jpg,non-infected,0,1943,0.011241681,0,1
+test\non-infected\Image_SetB445.jpg,Image_SetB445.jpg,non-infected,0,1960,0.0013444395,0,1
+test\non-infected\Image_SetB446.jpg,Image_SetB446.jpg,non-infected,0,1960,0.0013444395,0,1
+test\non-infected\Image_SetB457.jpg,Image_SetB457.jpg,non-infected,0,1966,2.8383151e-06,0,1
+test\non-infected\Image_SetB458.jpg,Image_SetB458.jpg,non-infected,0,1966,2.8383151e-06,0,1
+test\non-infected\Image_SetB477.jpg,Image_SetB477.jpg,non-infected,0,1976,5.3583477e-05,0,1
+test\non-infected\Image_SetB478.jpg,Image_SetB478.jpg,non-infected,0,1976,5.3583477e-05,0,1
+test\non-infected\Image_SetB485.jpg,Image_SetB485.jpg,non-infected,0,1980,0.000100752055,0,1
+test\non-infected\Image_SetB486.jpg,Image_SetB486.jpg,non-infected,0,1980,0.000100752055,0,1
+test\non-infected\Image_SetB529.jpg,Image_SetB529.jpg,non-infected,0,2002,0.10573591,0,1
+test\non-infected\Image_SetB530.jpg,Image_SetB530.jpg,non-infected,0,2002,0.10573591,0,1
+test\non-infected\Image_SetB563.jpg,Image_SetB563.jpg,non-infected,0,2019,0.0012200413,0,1
+test\non-infected\Image_SetB564.jpg,Image_SetB564.jpg,non-infected,0,2019,0.0012200413,0,1
+test\non-infected\Image_SetB569.jpg,Image_SetB569.jpg,non-infected,0,2022,0.0013491538,0,1
+test\non-infected\Image_SetB570.jpg,Image_SetB570.jpg,non-infected,0,2022,0.0013491538,0,1
+test\non-infected\Image_SetB573.jpg,Image_SetB573.jpg,non-infected,0,2024,9.501189e-05,0,1
+test\non-infected\Image_SetB574.jpg,Image_SetB574.jpg,non-infected,0,2024,9.501189e-05,0,1
+test\non-infected\Image_SetB589.jpg,Image_SetB589.jpg,non-infected,0,2032,0.00078597997,0,1
+test\non-infected\Image_SetB590.jpg,Image_SetB590.jpg,non-infected,0,2032,0.00078597997,0,1
+test\non-infected\Image_SetB615.jpg,Image_SetB615.jpg,non-infected,0,2045,0.07435851,0,1
+test\non-infected\Image_SetB616.jpg,Image_SetB616.jpg,non-infected,0,2045,0.07435851,0,1
+test\non-infected\Image_SetB631.jpg,Image_SetB631.jpg,non-infected,0,2053,6.474464e-05,0,1
+test\non-infected\Image_SetB632.jpg,Image_SetB632.jpg,non-infected,0,2053,6.474464e-05,0,1
+test\non-infected\Image_SetB641.jpg,Image_SetB641.jpg,non-infected,0,2058,0.0004128843,0,1
+test\non-infected\Image_SetB642.jpg,Image_SetB642.jpg,non-infected,0,2058,0.0004128843,0,1
+test\non-infected\Image_SetB645.jpg,Image_SetB645.jpg,non-infected,0,2060,0.00013985223,0,1
+test\non-infected\Image_SetB646.jpg,Image_SetB646.jpg,non-infected,0,2060,0.00013985223,0,1
+test\non-infected\Image_SetB687.jpg,Image_SetB687.jpg,non-infected,0,2081,0.0020705946,0,1
+test\non-infected\Image_SetB688.jpg,Image_SetB688.jpg,non-infected,0,2081,0.0020705946,0,1
+test\non-infected\Image_SetB713.jpg,Image_SetB713.jpg,non-infected,0,2094,5.557954e-05,0,1
+test\non-infected\Image_SetB714.jpg,Image_SetB714.jpg,non-infected,0,2094,5.557954e-05,0,1
+test\non-infected\Image_SetB723.jpg,Image_SetB723.jpg,non-infected,0,2099,0.0056372606,0,1
+test\non-infected\Image_SetB724.jpg,Image_SetB724.jpg,non-infected,0,2099,0.0056372606,0,1
+test\non-infected\Image_SetB733.jpg,Image_SetB733.jpg,non-infected,0,2104,8.7122484e-05,0,1
+test\non-infected\Image_SetB734.jpg,Image_SetB734.jpg,non-infected,0,2104,8.7122484e-05,0,1
+test\non-infected\Image_SetB777.jpg,Image_SetB777.jpg,non-infected,0,2126,0.0005029184,0,1
+test\non-infected\Image_SetB778.jpg,Image_SetB778.jpg,non-infected,0,2126,0.0005029184,0,1
+test\non-infected\Image_SetB791.jpg,Image_SetB791.jpg,non-infected,0,2133,2.6359255e-06,0,1
+test\non-infected\Image_SetB792.jpg,Image_SetB792.jpg,non-infected,0,2133,2.6359255e-06,0,1
+test\non-infected\Image_SetB793.jpg,Image_SetB793.jpg,non-infected,0,2134,0.00017832992,0,1
+test\non-infected\Image_SetB794.jpg,Image_SetB794.jpg,non-infected,0,2134,0.00017832992,0,1
+test\non-infected\Image_SetB795.jpg,Image_SetB795.jpg,non-infected,0,2135,0.005732376,0,1
+test\non-infected\Image_SetB796.jpg,Image_SetB796.jpg,non-infected,0,2135,0.005732376,0,1
+test\non-infected\Image_SetB797.jpg,Image_SetB797.jpg,non-infected,0,2136,0.00093461265,0,1
+test\non-infected\Image_SetB798.jpg,Image_SetB798.jpg,non-infected,0,2136,0.0009346122,0,1
+test\non-infected\Image_SetB821.jpg,Image_SetB821.jpg,non-infected,0,2148,8.622967e-05,0,1
+test\non-infected\Image_SetB822.jpg,Image_SetB822.jpg,non-infected,0,2148,8.622967e-05,0,1
+test\non-infected\Image_SetB823.jpg,Image_SetB823.jpg,non-infected,0,2149,0.000114589995,0,1
+test\non-infected\Image_SetB824.jpg,Image_SetB824.jpg,non-infected,0,2149,0.000114589995,0,1
+test\non-infected\Image_SetB837.jpg,Image_SetB837.jpg,non-infected,0,2156,0.0015115399,0,1
+test\non-infected\Image_SetB838.jpg,Image_SetB838.jpg,non-infected,0,2156,0.0015115399,0,1
+test\non-infected\Image_SetB853.jpg,Image_SetB853.jpg,non-infected,0,2164,0.00013232473,0,1
+test\non-infected\Image_SetB854.jpg,Image_SetB854.jpg,non-infected,0,2164,0.00013232473,0,1
+test\non-infected\Image_SetB863.jpg,Image_SetB863.jpg,non-infected,0,2169,0.00094379904,0,1
+test\non-infected\Image_SetB864.jpg,Image_SetB864.jpg,non-infected,0,2169,0.00094379904,0,1
+test\non-infected\Image_SetB903.jpg,Image_SetB903.jpg,non-infected,0,2189,5.216015e-06,0,1
+test\non-infected\Image_SetB904.jpg,Image_SetB904.jpg,non-infected,0,2189,5.216015e-06,0,1
+test\non-infected\Image_SetB925.jpg,Image_SetB925.jpg,non-infected,0,2200,0.001124248,0,1
+test\non-infected\Image_SetB926.jpg,Image_SetB926.jpg,non-infected,0,2200,0.001124248,0,1
+test\non-infected\Image_SetB939.jpg,Image_SetB939.jpg,non-infected,0,2207,0.0020003812,0,1
+test\non-infected\Image_SetB940.jpg,Image_SetB940.jpg,non-infected,0,2207,0.0020003812,0,1
+test\non-infected\Image_SetB957.jpg,Image_SetB957.jpg,non-infected,0,2216,0.002326806,0,1
+test\non-infected\Image_SetB958.jpg,Image_SetB958.jpg,non-infected,0,2216,0.002326806,0,1
+test\non-infected\Image_SetB963.jpg,Image_SetB963.jpg,non-infected,0,2219,4.7474664e-06,0,1
+test\non-infected\Image_SetB964.jpg,Image_SetB964.jpg,non-infected,0,2219,4.7474664e-06,0,1
+test\non-infected\Image_SetB977.jpg,Image_SetB977.jpg,non-infected,0,2226,0.00071598723,0,1
+test\non-infected\Image_SetB978.jpg,Image_SetB978.jpg,non-infected,0,2226,0.00071598723,0,1
+test\non-infected\Image_SetB997.jpg,Image_SetB997.jpg,non-infected,0,2236,0.0025473225,0,1
+test\non-infected\Image_SetB998.jpg,Image_SetB998.jpg,non-infected,0,2236,0.0025473235,0,1
