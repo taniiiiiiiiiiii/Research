@@ -1,0 +1,9 @@
+rel_path,filename,orig_class,label,strict_cluster,xception_prob,xception_pred,xception_correct,densenet121_prob,densenet121_pred,densenet121_correct,efficientnetv2b0_prob,efficientnetv2b0_pred,efficientnetv2b0_correct,num_correct,sample_role,sample_id
+train\infected\image11700.jpg,image11700.jpg,infected,1,3,0.99999994,1,1,0.9999976,1,1,0.99999887,1,1,3,correct_infected,sample_01_correct_infected
+train\infected\image11710.jpg,image11710.jpg,infected,1,10,0.9999999,1,1,1.0,1,1,1.0,1,1,3,correct_infected,sample_02_correct_infected
+train\infected\image11725.jpg,image11725.jpg,infected,1,24,0.99999976,1,1,0.9999999,1,1,1.0,1,1,3,correct_infected,sample_03_correct_infected
+train\non-infected\Image_013.jpg,Image_013.jpg,non-infected,0,1731,0.0111146495,0,1,0.040367316,0,1,0.019291775,0,1,3,correct_non_infected,sample_04_correct_non_infected
+train\non-infected\Image_015.jpg,Image_015.jpg,non-infected,0,1732,4.6528066e-06,0,1,4.046385e-06,0,1,4.207773e-05,0,1,3,correct_non_infected,sample_05_correct_non_infected
+train\non-infected\Image_037.jpg,Image_037.jpg,non-infected,0,1743,6.3003545e-06,0,1,0.00058840495,0,1,1.1218008e-05,0,1,3,correct_non_infected,sample_06_correct_non_infected
+train\infected\image12988.jpg,image12988.jpg,infected,1,665,0.06286276,0,0,0.23285183,0,0,0.17198849,0,0,0,misclassified_infected,sample_07_misclassified_infected
+train\non-infected\Image_1007.jpg,Image_1007.jpg,non-infected,0,1779,0.6370322,1,0,0.45356163,0,1,0.06332755,0,1,2,misclassified_non_infected,sample_08_misclassified_non_infected

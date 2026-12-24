@@ -1,0 +1,4 @@
+xai_method,deletion_auc,insertion_auc,top20_concentration,noise_robustness_corr,compute_time_sec
+Grad-CAM,0.8642,0.9098,0.3195,0.9116,0.5737
+Grad-CAM++,0.8673,0.8893,0.1566,0.8881,0.5987
+Score-CAM,0.8684,0.9084,0.3409,,7.0207

@@ -1,0 +1,10 @@
+architecture,xai_method,deletion_auc,insertion_auc,top20_concentration,noise_robustness_corr,compute_time_sec
+densenet121,Grad-CAM,0.8028,0.8827,0.3203,0.8955,0.823
+densenet121,Grad-CAM++,0.8187,0.8808,0.1414,0.8623,0.863
+densenet121,Score-CAM,0.8192,0.8817,0.3161,,8.9479
+efficientnetv2b0,Grad-CAM,0.8855,0.9154,0.376,0.9544,0.4605
+efficientnetv2b0,Grad-CAM++,0.8915,0.9557,0.2408,0.9439,0.5124
+efficientnetv2b0,Score-CAM,0.8844,0.965,0.3544,,4.294
+xception,Grad-CAM,0.9043,0.9314,0.2621,0.8848,0.4375
+xception,Grad-CAM++,0.8918,0.8315,0.0876,0.8582,0.4208
+xception,Score-CAM,0.9017,0.8784,0.3521,,7.8201
